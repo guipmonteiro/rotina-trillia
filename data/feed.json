@@ -1,23 +1,32 @@
 {
- "updatedAt": "2026-11-28T17:28:53.043895+00:00",
- "checkedAt": "2026-11-28T17:28:53.043895+00:00",
+ "updatedAt": "2026-11-29T17:43:00.811588+00:00",
+ "checkedAt": "2026-11-29T17:43:00.811588+00:00",
  "fontes": {
-  "Google Notícias": "ok (+80)",
+  "Google Notícias": "ok (+85)",
   "Banco Central": "ok (+0)",
   "Diário Oficial": "erro: https://www.in.gov.br/consulta/-/buscar/dou?q=gravame&s=todos&exactDate=ano&sortType=0… -> Remote end closed connection without response (+0)",
   "Câmara": "ok (+0)",
   "Senado": "ok (+0)",
   "Atos na imprensa": "ok (+0)",
-  "Banco Central SGS": "erro: https://api.bcb.gov.br/dados/serie/bcdata.sgs.4389/dados/ultimos/1?formato=json… -> HTTP Error 304: Not Modified"
+  "Banco Central SGS": "ok (6)"
  },
  "news": [
   {
-   "title": "Minha Casa, Minha Vida atrai Itaú, Bradesco e Santander",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNOEpDQ2dOUWNneUdibkFxdExtSjlSbVV2RkRzXzV3Q3ljSHh3eEZ3OUxVb3pick9Zb3lXbzl5VGdkNXRTdGxTZFVEdjRHT3F0M1p6ZnJ0amxLZDAzSERlSk5vNHJLVzN3eUxKUWVMd1AwelZXYmpoZzZQVE5QMW9iUVN6dUNwUQ?oc=5",
-   "source": "Seu Crédito Digital",
-   "date": "2026-11-28T15:00:00+00:00",
+   "title": "Santander estuda entrar no Minha Casa, Minha Vida após avanço do Itaú",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdDF6QjNtb2RZekJYZUVOUjc1WHgzZlpKei1aQmlMdXYxQjZBUkdBc3ZuekpoNU1OeVRzOU56VjFSVGw5c0Z1YS1yWlhZbXdwQ2F5aURFQ3lrR0cxRFJsb0Q2U0MtTzA2Y1llUE9mVm5XUUg0V2VuUTlvME03NmVOYk5qeWg0Uk5keklfVDBTQW5rRHBKQkZ1ZENDQTRlRURmSHc?oc=5",
+   "source": "Paraíba Business",
+   "date": "2026-11-29T15:00:00+00:00",
    "summary": "",
-   "id": "1b2736087274c9",
+   "id": "498bbf3b6b0ac1",
+   "topic": "imoveis"
+  },
+  {
+   "title": "Justiça condena empresas por vender consórcio como financiamento e determina devolução de R$ 54 mil",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbmZMYWw3cHctUGFpdW5UUm1tMHhhdmlSQVB4WE9qME9YX2R3RHljVXZJTmdGSUx3N01jc3hKVVp4OFFGMFBzWXB0cGt4VmJFQmFxME1RSG8tNXdBZ090TUFsTkRkZVFDWmhpMTQ3WmxjbnJDRndIUUk5eVZqMXZnLXVBWkJ5NFBramZUYUszUk5vNmt1TDBpUml6eG55NkdEOHE0SGVqaTYtRmlUT0hKNkR3U3JiVkQ4blcxU09jYnRIRm1UNkVJWU1R?oc=5",
+   "source": "Por Dentro de Tudo",
+   "date": "2026-11-29T08:00:00+00:00",
+   "summary": "",
+   "id": "019f6a4ad59329",
    "topic": "imoveis"
   },
   {
@@ -189,6 +198,15 @@
    "date": "2026-11-26T21:00:00+00:00",
    "summary": "",
    "id": "0a5a8dfefd68e4",
+   "topic": "imoveis"
+  },
+  {
+   "title": "A Caixa que se cuide: Bradesco (BBDC4) e Santander (SANB11) avaliam entrar na disputa pelo Minha Casa Minha Vida",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNaFc4U3hWVVFfQ2M5a0ZUTl9SR1U2T04xVU9td0NVMUVsaXd0SFVHeGZOZVlmeTRtaVRrZEgwN2p1RFhQWWtHdTRieU9WcDd3NktqZGJ0T1BQREl1Nm9VMjBFRlFyR3pHVHZfb3gzZGRUZ1BjbXB6czVxZUwxOFNCb1ZubDktNnJ5TTFzUE1rM2tYQ0NnNHkwRkIwbXRBczlnUkwwaW1JRkR5VnVUSkVQVGRMMmRIODNSTnl6V1d3MXFWbnBRcE1SQjV3?oc=5",
+   "source": "Seu Dinheiro",
+   "date": "2026-11-26T19:41:25+00:00",
+   "summary": "",
+   "id": "24b58373e75088",
    "topic": "imoveis"
   },
   {
@@ -1972,24 +1990,6 @@
    "summary": "",
    "id": "47a0ddf6311d07",
    "topic": "imoveis"
-  },
-  {
-   "title": "Construtoras desabam na Bolsa após reeleição de Lula e financiamento imobiliário entra no radar",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVmhkLTgyaERIMTV3eW9zcFlpNkdKY0JDWWoyRGx4eXJSTWp3WlNUVWYxRjFhRDc2dDNUX0JwUEdjS0daVzk4V1dKbGo3enJhYUx4MDdKNXpmMllCTHlqRGs4YkRmNVJhbGw1b0dKNXMtTXhsbTRWR0tCaXJSUElnZUZXWlV2RTdGUllhZWNVVXdXZnM5eXB5MnFBeDE5VEY1WUNHV2VRckNjbkZVdU1aMldMRllmczJxcDU3U2U0STZCalBURF9iM0lESHpzMGpUbS1ERGN4OGs0VG9Q?oc=5",
-   "source": "Folha do Estado",
-   "date": "2026-10-31T17:28:00+00:00",
-   "summary": "",
-   "id": "937f2f96a1586f",
-   "topic": "imoveis"
-  },
-  {
-   "title": "Santander segue Bradesco e Itaú e eleva juros do crédito imobiliário",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxON19TTmstWDNpc25kckp1SXJVeVFzb0FUdlY4bzNwSThldFpqZDJPMU00ZGNvWlI5Vkt2cnhYSWdfdm5CZWZLaml3UW9NbDh1dzM1X2twd1JXYjdONXQ1dXNic3hZbmZqMURfNEpGRzhjMzhUQzE1VW1zQ2xGRV9ndGhqSVRmZXVVYlBmMDdnbml1U01hWUxlR3BIWXAzbHJVTXY1TGs2WFpDSzI1eDFQRUlydw?oc=5",
-   "source": "VEJA",
-   "date": "2026-10-31T07:00:00+00:00",
-   "summary": "",
-   "id": "b4bc3571c7c2b5",
-   "topic": "imoveis"
   }
  ],
  "normas": [
@@ -2322,6 +2322,14 @@
    "unit": "%",
    "date": "01/10/2026",
    "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/telaCvsSelecionarSeries.paint?serie=13522"
+  },
+  {
+   "id": "sgs-4389",
+   "label": "CDI anualizado",
+   "value": "13,65",
+   "unit": "% a.a.",
+   "date": "26/11/2026",
+   "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/telaCvsSelecionarSeries.paint?serie=4389"
   },
   {
    "id": "sgs-226",
