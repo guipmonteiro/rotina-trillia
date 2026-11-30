@@ -1,16 +1,79 @@
 {
- "updatedAt": "2026-11-30T00:00:02.753272+00:00",
- "checkedAt": "2026-11-30T00:00:02.753272+00:00",
+ "updatedAt": "2026-11-30T22:23:40.274686+00:00",
+ "checkedAt": "2026-11-30T22:23:40.274686+00:00",
  "fontes": {
-  "Google Notícias": "ok (+68)",
+  "Google Notícias": "ok (+87)",
   "Banco Central": "ok (+0)",
   "Diário Oficial": "erro: https://www.in.gov.br/consulta/-/buscar/dou?q=gravame&s=todos&exactDate=ano&sortType=0… -> Remote end closed connection without response (+0)",
   "Câmara": "ok (+0)",
   "Senado": "ok (+0)",
   "Atos na imprensa": "ok (+0)",
-  "Banco Central SGS": "erro: https://api.bcb.gov.br/dados/serie/bcdata.sgs.226/dados/ultimos/1?formato=json… -> HTTP Error 304: Not Modified"
+  "Banco Central SGS": "ok (6)"
  },
  "news": [
+  {
+   "title": "Financiamento imobiliário movimenta R$ 15,14 bilhões em outubro e mantém alta no ano",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOEd4Y25vT2dnS0k0bkJOR25ub21EVmtZT291VFlSZUQxRGRRd0otanhZbDBRbzBYZ0NOZHJ5Y2lLdms4cWwyRVdQaTBENkliRGVyNG40U18yZXVfSEp4dXp6NFVCNTB4X3d5d3o2dXY2Nmowekd6dS1MbWJKNkdtTm9WNEVPak9ubUUyOVpUTklHVG5FczdBXzdzQWdMcTUteXNiOTJBQml0QQ?oc=5",
+   "source": "Paraíba Business",
+   "date": "2026-11-30T20:00:00+00:00",
+   "summary": "",
+   "id": "bee49474f08355",
+   "topic": "imoveis"
+  },
+  {
+   "title": "Crédito imobiliário com recursos da poupança cresce 11,1% em outubro e soma R$ 15,1 bi, diz Abecip",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMXpEY3NvUGlNR29XSFpEMUNkeVpmTFhiWGNiYTJVUXhaejBNMHFEanJxUURGazRqWVgtNFYwekllNDN6NjJKXzNDb2RkaWdoMUs3Rzg1T1lxN19lOXBOLW1kU3I2SDdhUHR6MGpzWFhTSjJlRkNIWHdVY1BuYVVhVGl6cTdvem9LelE5Q1pKY0ZkV3BJWmF0TklZYkhhQlo2dzVkc25CazBUenF4Qjc4T2RNT2YxNDE0eWFyMnpSRDJneHM?oc=5",
+   "source": "portas.com.br",
+   "date": "2026-11-30T17:17:22+00:00",
+   "summary": "",
+   "id": "3836d0a842b757",
+   "topic": "imoveis"
+  },
+  {
+   "title": "CashMe oferece crédito imobiliário para consolidar dívidas",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOS3plcURFcjFwbXRsY1R0aEdlNU8waXNLSTk0LTZLYV9fc0FUSmpZeVowa2FnUENoYkVzUV9lRWxWME1RTUM3VUZiNjJSdE9RWm52QWFGSkRWXzZxLUFfeGFWR1BnSzFZVUk0YXZScnhJVkIyZmNqSE1HZ2c3RzRjMnA1OEVKRGE2aVZSdHk2X25sNnpiZ1o2NFdzbUNUdGluTTBsazFDWQ?oc=5",
+   "source": "Portal ABC News",
+   "date": "2026-11-30T17:10:00+00:00",
+   "summary": "",
+   "id": "dbd42ed55f5b32",
+   "topic": "imoveis"
+  },
+  {
+   "title": "Alta dos juros encarece financiamento imobiliário e exige planejamento",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQUM4eFVsNGNZQ0JvVzY3V1JzWjdMMEs0R0lOVjBQTzNHeC1OSFpzVTNvSjNmUjNBSlppQllYclViZWFaUmh5U1dFb0RQdjZqQ2R0VGxKX3lnNWtLZ0xqNjBMcC1fQjl3Rzd6ZXpOWVVJandDM08xNnN3eVpvQjluWjgwa2hoVWVMM2lwQXpyUFJhWU9TWXlGcDIzakpMN2p5?oc=5",
+   "source": "virgula.me",
+   "date": "2026-11-30T17:04:47+00:00",
+   "summary": "",
+   "id": "f0742f8c0cb8b2",
+   "topic": "imoveis"
+  },
+  {
+   "title": "Detran-MS dá 10 dias para retirar veículos apreendidos em cinco municípios antes de leilão",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbm5sLWhnV0IyczVrRmlhTnl1N1hvRGdyWUVLMW04TU5BLXp1ZVVfSUF5TzZXT2drcklXcjZXRXNzUFpraTFHQTNVdHh6RUthUXBIVURKbTlJVWhEaHJ4eGtHa2xWZUYzaFZpeDZPVmVha3JQMnc5Qm5GS3BoaFBRRE1ib3pkc19JTV80ejdJUzVLS04tRlEzNmtPcldnTG92OTF6VXN6VjRaVDZUSGpwSEtTdUh5a0U?oc=5",
+   "source": "Midiamax",
+   "date": "2026-11-30T13:16:00+00:00",
+   "summary": "",
+   "id": "3329f86956958a",
+   "topic": "veiculos"
+  },
+  {
+   "title": "ONR usa IA para desenhar imóveis e apontar sobreposições no Mapa 2.0",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZnd5WGdPXzF4ejhYLUNHbkI5QWM0ajcxcmFtSE1nRmQ3dXFJTE16Qzg5aWlTd2ZlN0poWXNuWVR0SGQ3SkFyQVM1RWEzLVhCM3dmZWF3V0trdFpjZnpxOFM1ZTI2dDVhVjFTMGg0R0Jtb0FUOXdYYVhHN3BURHBHMFlncnJETTJDMG1oaFZCbEdsX2RPT2c?oc=5",
+   "source": "Geocracia",
+   "date": "2026-11-30T12:00:00+00:00",
+   "summary": "",
+   "id": "792d2a4d5d0912",
+   "topic": "imoveis"
+  },
+  {
+   "title": "Com juros altos, veja quando vale a pena usar o 13º para amortizar financiamento da casa ou investir",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxORkxnSDM3LXdCQzg0V2dkR2RselpiUkNLbjJUcnFnYURMb1FuQ081Rkt3T0NiS0ZyaXBrYlItSnlwRDFSLTVDVUlINDk4YlNVTVJER3ZlX2JpWVFscENrRWRuRVljMDZQZWVDM01SRmVtM2ZOLUcyN2Q3WjJkOTFvUS0zYWJyeVF3cXZTbFdsMjJHXzJoMklWTzVvel9JdVFTWU8zSlZOdldNTGtaV1AtekxnNjJhYjhpc3JndzRpODcyZTJYOHZFczd3VjhvWFVmOG9qZEw1cmladGF0MzNsZlRhZlRKdw?oc=5",
+   "source": "Folha de S.Paulo",
+   "date": "2026-11-30T02:00:00+00:00",
+   "summary": "",
+   "id": "5f90f0f2500664",
+   "topic": "credito"
+  },
   {
    "title": "Santander estuda entrar no Minha Casa, Minha Vida após avanço do Itaú",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdDF6QjNtb2RZekJYZUVOUjc1WHgzZlpKei1aQmlMdXYxQjZBUkdBc3ZuekpoNU1OeVRzOU56VjFSVGw5c0Z1YS1yWlhZbXdwQ2F5aURFQ3lrR0cxRFJsb0Q2U0MtTzA2Y1llUE9mVm5XUUg0V2VuUTlvME03NmVOYk5qeWg0Uk5keklfVDBTQW5rRHBKQkZ1ZENDQTRlRURmSHc?oc=5",
@@ -99,6 +162,15 @@
    "date": "2026-11-27T15:20:52+00:00",
    "summary": "",
    "id": "ce324c1965ca22",
+   "topic": "imoveis"
+  },
+  {
+   "title": "Quanto rende R$ 500.000 na poupança em 2026? Descubra",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5WWWV1QUZUZHJpWktlQkhHU01zcWo4UW96YjZMeTBOR0pXWkZ2bVgxSG1QQWpKT2EydkswcVBDTnFmU3g0X0VyQ1c2akZjUkgxQTBaRk9ZbXZ5aXJYNTRrZl9xTl9CWnlDWlk1Y3VHTE1QU0V4T3N3X3djWVE?oc=5",
+   "source": "Serasa",
+   "date": "2026-11-27T14:15:00+00:00",
+   "summary": "",
+   "id": "cfb90e19378588",
    "topic": "imoveis"
   },
   {
@@ -588,15 +660,6 @@
    "topic": "imoveis"
   },
   {
-   "title": "Detran-MS dá 10 dias para retirar veículos apreendidos antes de leilão",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcWl2NmRxcXhJdzZ3bXJmMWN2VmtFcDdmdUQ3eGE2Vl9QYnpqRm5tMkI4RmpLNkxheWJ0Tkg5YTBiMGVfeHg5VkxtcXZ2cERjUk9jTjdXb0RHRGJmZmItMm82MzNvenE4d0RDYTNXSUM5b0FYREhoUDB6cDMyeFhXNHIybHRGQmxjNkp6b3JhWnBaSnBCZnAxU2Q1Z1M5TV9n?oc=5",
-   "source": "Midiamax",
-   "date": "2026-11-23T18:35:00+00:00",
-   "summary": "",
-   "id": "c7ec351d788f88",
-   "topic": "veiculos"
-  },
-  {
    "title": "Rádio Cultura - Advogado Leonardo Rafael Fornara Lemos explica diferenças entre compra e venda direta e financiamento bancário com alienação fiduciária de imóveis",
    "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxQclJGaGY4OEFINUJSQ3pMS1A4Vmx0NlZybFlZaThjWHA5TWJaZEkwRnVxWVdTVkloZ2huUVBwSmtZX2hxalkzX1JnTmVHTEtDcGhqUU1sTHZpOHpMX1pqRklHR0xlbGtvZXk4TW9OaDlJeWxObmtMNkhMRGNoRWZ0QWdzWE5WbHNOWkUzX2F0QmhxZkx3RXZIX2NQa2dyOElxYUdwaklTTm40OXJQVjB4NHJuVkNBajU2Wi11SEFBRUtXN2ljQ21URDBDRXhaLTZha0xCaGJ0MERJN1B5b3IyLWlxODRycjVBQURJb3E0OXhMV2tGSzBLdzhLak9WWXJQZEhzeTByZU5ObmJWYi1CS09DaHl2NHpKQjBWZm5B?oc=5",
    "source": "Rádio Cultura Campos Novos",
@@ -648,15 +711,6 @@
    "date": "2026-11-23T15:30:25+00:00",
    "summary": "",
    "id": "5cefb638745549",
-   "topic": "imoveis"
-  },
-  {
-   "title": "Agência de Comunicação - CashMe recomenda consolidar dívidas com crédito imobiliário",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdFFMenB4OGhpbDhVM1dHNzFXOGYyUWtNaExsWU5KV1Z5aklKZ29LMFp1Ym5zS2k2dXhPbmRSemE2RWctRjUxNkhoZTBOR3Njek1PdHhER3gyWDhGdWlVLXVCZHRoTVRZS1RlUXlULXduSWVFNWxoNXpwV01WSE85SUZzcVBXc1VaTU9pUE51Y2hldTA1WDI3NjdmcnUxOXhncFBGZk1mdDFERDNRVkdYTVFfaUg4b0gtT3dMOUYyRlNGZ0ZNWWd6Vw?oc=5",
-   "source": "Estadão Blue Studio",
-   "date": "2026-11-23T14:49:22+00:00",
-   "summary": "",
-   "id": "d3ebca622f0ef8",
    "topic": "imoveis"
   },
   {
@@ -1936,60 +1990,6 @@
    "summary": "",
    "id": "bf49e04c42927b",
    "topic": "credito"
-  },
-  {
-   "title": "Crédito imobiliário deve crescer 25% em 2026, mesmo com juros altos",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZjZ4bHVsQ0FkX21ZVVk5b3FpMzV4WDBURzFoWWgxSndhV2NXTWN4d0k5VXlBZzF4TzhzeU1fM1NZOVJkVEk1SlJ3ZHJJcmJITXZfTmFtZlQ0MExSYTgtdHFQQm9KRi1XTVlYSFlsSnc2Z20wWU9taXd0ODlFWUtKZTM2aWdUai1NQjhnWHRoaFR3S1ZpMFhQSmhjcw?oc=5",
-   "source": "Jornal do Commercio do Amazonas",
-   "date": "2026-11-02T15:55:59+00:00",
-   "summary": "",
-   "id": "69859aa1c1e7fd",
-   "topic": "imoveis"
-  },
-  {
-   "title": "Crédito imobiliário cresce 37,5% no ano e soma R$ 132,5 bilhões até agosto",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMDRUZXIyM1ZENEh0cnhWcWI0WmhYY1hYaGE3ZjduMjhXS3F1TDdiRmhGTUJUTVhnb09pSV9EdkYzU044TXVBZWhIUjZ2WmVoY29ySENrdnVjenNyZjJUZjQ0M3NzT0ZaeG1Nb3ltR29vWG11WHhsYWo3SDR1UDVHX0NaQ2s0RGRWc3c4TlVJS21ET2FFM3VOLUp0ZEJNbExTb1loNWcwd2ZudFVvRDVrcS1Cdi1rMnYzWHFEU1JuSF9KaWxTYkE?oc=5",
-   "source": "Folha de Alphaville",
-   "date": "2026-11-02T12:00:00+00:00",
-   "summary": "",
-   "id": "f48b4b402950a4",
-   "topic": "imoveis"
-  },
-  {
-   "title": "Juros do financiamento imobiliário sobem e encarecem a compra da casa própria",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdHhNdGd2UlcwMlBCLW1RRE8tYnJiV2FvSGViY0Q0TWNpMDI1ZGVWeTh0dkZQdV9wVDc5aEZYc2NtUkt2ZW5kTjdKYTVmX3BCNExNbkF6MVBmOVVkSWgwUW9EY1FqSFdaNUJXdmYwSkNpb1NpUEt6amhWQk9VeWZ0TjREekdkaHc?oc=5",
-   "source": "Economic News Brasil",
-   "date": "2026-11-02T08:00:00+00:00",
-   "summary": "",
-   "id": "dd36d67373d84e",
-   "topic": "imoveis"
-  },
-  {
-   "title": "Trillia é apoiadora Inovação Premium do CQCS Inovação 2026",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPeURyUko5SkhWTDFrU2g2a1FTS2tvOV9wVHJpUzFDMWdsTlpqUkliUFNfWUR5Rm9OX1c4UC1BNFVTNERscHNaZkVUUk90bUJKNmJUR1B3alpKZnpZdkRxeUNJYXpoQWE4a3Q3Tkl3bnVmOUNPRFhqaG5sZ2FPZDVYMFlhdHRwU3A5UE1KUURnM0s?oc=5",
-   "source": "CQCS",
-   "date": "2026-11-01T07:00:00+00:00",
-   "summary": "",
-   "id": "63905eddc9f595",
-   "topic": "trillia"
-  },
-  {
-   "title": "Bancos privados disputam crédito imobiliário com juros a partir de 11,69% e financiamento de até 90%",
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNNEFEdkFVV1VmU3ZIelF1amVXdTBKQ215UUZBRE0tZjhscWxlb1J5alZxRDZmSm9tajBCV1Z6dElrclViOUFSX3FLQmE2X2FIeTJPSXFneF9WcHZVUkxGc1Q5Q1Y0WlB3ZU9PMk8tLVRDbkN0SjVnekpxVFZ4UUpqQVpPbzJ1RzBLbjVvV0ZxSnV0YVV6YkZZdmpHeXNWdWdyUXE3bjFtSXZhRzNXSEtkRHFIdzNhaExrUmZQcXRmaW9xcmFVTG15TlM5cng5ZENXN0d5UGMtV25vQU0xUTNhUTYycGNTNVQ2NDdJLWVR?oc=5",
-   "source": "A Tribuna",
-   "date": "2026-10-31T20:18:00+00:00",
-   "summary": "",
-   "id": "e2c56d5f58b776",
-   "topic": "imoveis"
-  },
-  {
-   "title": "Bancos elevam juros do crédito imobiliário e pressionam custo da casa própria",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNOXVrdVBlYVlKSi1rdjlaYWl0N2hCMnphVG1UYXVLVkVWamRSbWJ6R2JudGdZb1hhMHREUkNNcW44bl9mQ2hicC03OGxLSzNvMnhpczZ4dllnOHVMVENBNjRvQjFacmVKOTBhbmtXRHVhRUZEaVYwN2VyTWtyb2RTUXI2cnBGZ3VaMjE2dkM4R1UyMXdpSU1uZWdVYTB1V1VMNHRBXzdCay01WnhTM1l5TTVoYWNqLUtaM0V1Ulp3?oc=5",
-   "source": "ContilNet Notícias",
-   "date": "2026-10-31T18:16:29+00:00",
-   "summary": "",
-   "id": "47a0ddf6311d07",
-   "topic": "imoveis"
   }
  ],
  "normas": [
@@ -2328,8 +2328,16 @@
    "label": "CDI anualizado",
    "value": "13,65",
    "unit": "% a.a.",
-   "date": "26/11/2026",
+   "date": "27/11/2026",
    "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/telaCvsSelecionarSeries.paint?serie=4389"
+  },
+  {
+   "id": "sgs-226",
+   "label": "TR (diária)",
+   "value": "0,1445",
+   "unit": "% a.m.",
+   "date": "27/11/2026",
+   "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/telaCvsSelecionarSeries.paint?serie=226"
   },
   {
    "id": "sgs-20749",
