@@ -1,16 +1,88 @@
 {
- "updatedAt": "2026-11-30T22:23:40.274686+00:00",
- "checkedAt": "2026-11-30T22:23:40.274686+00:00",
+ "updatedAt": "2026-12-02T06:48:24.133649+00:00",
+ "checkedAt": "2026-12-02T06:48:24.133649+00:00",
  "fontes": {
-  "Google Notícias": "ok (+87)",
+  "Google Notícias": "ok (+82)",
   "Banco Central": "ok (+0)",
   "Diário Oficial": "erro: https://www.in.gov.br/consulta/-/buscar/dou?q=gravame&s=todos&exactDate=ano&sortType=0… -> Remote end closed connection without response (+0)",
   "Câmara": "ok (+0)",
   "Senado": "ok (+0)",
   "Atos na imprensa": "ok (+0)",
-  "Banco Central SGS": "ok (6)"
+  "Banco Central SGS": "erro: https://api.bcb.gov.br/dados/serie/bcdata.sgs.4389/dados/ultimos/1?formato=json… -> HTTP Error 304: Not Modified"
  },
  "news": [
+  {
+   "title": "Financiamento de veículos no Ceará cresce 4,9% em outubro",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8xangwQ1lfVHJEdnVfeS11YmMtYkpQblBFRFN3WTlVT2FQbjJkRlNpNElrQXk4cFE1ZS1ZWXN0Z0otZEw3eWxGVUg0QlM2SEY5M3B6QVcxejVGV0xHRXEwYzRIN1gwRU5ldHNTLUJ3T250UmM?oc=5",
+   "source": "Sobral Online",
+   "date": "2026-12-02T02:34:15+00:00",
+   "summary": "",
+   "id": "5e7fc217b111ca",
+   "topic": "veiculos"
+  },
+  {
+   "title": "Crédito automotivo pode alcançar R$ 1,5 trilhão e movimentar setor cegonheiro",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUjZUazliTzl6UElqaGEwS3NhTF9mQkU4SWE0U3BSaV9FSHROUXlWY250emNUTElOR19qcnE3X3l3anhQX25Kc0drTWhxVWlFMTdIRE9XQUhVQUppSmFBWjV5SnpOYTZNQVVLWGhVNEE4RG1zbFdtaFJIWFR5TXVVOFpSUHpUMGdpNkxXQlQxRQ?oc=5",
+   "source": "Mobilidade Sampa",
+   "date": "2026-12-01T21:26:51+00:00",
+   "summary": "",
+   "id": "24a92ede39f8ce",
+   "topic": "veiculos"
+  },
+  {
+   "title": "Financiamento de motos flex de até 165 cilindradas para entregadores tem juros de até 0,99% ao mês",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZEFlb0ljeWVhWHUzeUo5c2N3UWJfcGtVWjRkTFAwUXplU2NyVzVFR2VDLWZYUkxiMmtvX0UxYWpqZTVrOWRRaDRXMTBYN1lwOFFJbVhtWVg1c2xHaGI3NWt1SEFrTFlJUTJEcWI4N1VDdGNyRzdvSzVHaXl5Zms2Z2I4RnUxYUh1VXlkaG9aWWd4WHNVQ3BnN21VRkwwN0ppZjBFRlFWbzRBUUw5NjA0ejN5RV9wVEY4UzMtZE9lNTM?oc=5",
+   "source": "garagem 360",
+   "date": "2026-12-01T20:50:52+00:00",
+   "summary": "",
+   "id": "ff1528d2f2311f",
+   "topic": "veiculos"
+  },
+  {
+   "title": "Itaú entra no Minha Casa, Minha Vida e amplia opções de financiamento da casa própria",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcWNOQXlpNzB6aFRaeWZ6bXNNQzkzc0otSVg0b2tPY1Zvd1RraThqZEI2SlJiNHVTUFY4VHpzbG5WTWtCNTBtYkh1OUxuZVJNdXE5Y3hoZDEyMXI2TThYTHFCMDQ0NUg3OW5xcUVMUVU3Yy1ySXZ5SUEzeWJxdl9GaGdoNWlDMlF3dmNBMkJwekx4WFRXNC0ySF9JYnJrMURreGxkd2dqQVREeWZLbXJKMjByUEVYMXM?oc=5",
+   "source": "difusoramossoro.com.br",
+   "date": "2026-12-01T18:48:24+00:00",
+   "summary": "",
+   "id": "f264a3bdb0029c",
+   "topic": "imoveis"
+  },
+  {
+   "title": "Reputação passa a pesar no preço do crédito com garantia de veículo, avalia Nexus Credi",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUnVieFRnNXZ0UlJtRmp1VWVIWVpXdzlPUUZncmZzOWdFejI4c18tLUItSXgwV0diN2lJYUYtekp0bUtnNTEzQ28ySFFleTl5WWdlN2Zvb3VRRWxZaGM0cHM5UlhRcnhwRC1xWml2bS1ZMkNabG9Wb2t4T1lsSjU0TjZLUWFOQ2FHdW1UbUhHd0k0QlJXUjdZNWprbzI5OWtJWWcycHNkLUIwMkk0SzY4THo4LWNMWEVBeU5JUnlIVi0yUQ?oc=5",
+   "source": "panoramagocomunicacao.com.br",
+   "date": "2026-12-01T17:14:05+00:00",
+   "summary": "",
+   "id": "d4d193e990fda8",
+   "topic": "veiculos"
+  },
+  {
+   "title": "Levantamento: Ranking dos juros de financiamento de carro em novembro tem taxas entre 0,63% e 3,43%",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOQkM3REliMXo3S3hjWjVOeVJXR2ZtZ3RxbDlYcnYxWVlxU3BNRWI4NWhyZy1STExxR0t2TkkwYnNZVWdmUktkSzdOME5BYkhiZXROaXhWWjJWaExnN1k5V0pUN29PdDVtczBmS2FGbEl5SkpSU3BsX3FIWG5HVzZxdlMtc00xbGZoTlprSWRja050dE0tUXhJN2JiMmJBbHN0LVkwSHVVR3BJei15ajY0ZVRWcFRXSXdRLUlGLWdSQ21aUk9nVmFISDJFSVdkdk0?oc=5",
+   "source": "Notícias Automotivas",
+   "date": "2026-12-01T10:00:05+00:00",
+   "summary": "",
+   "id": "cc518645b58660",
+   "topic": "veiculos"
+  },
+  {
+   "title": "Itaú entra no Minha Casa, Minha Vida e passa a financiar imóveis usados da Faixa 3",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTUctUzNqYmFYcThiTF9JMlBfclNsN2tja0VvMThJWVRVRWRlWG1IOWFrSFVrTzhGODA5ZlNpNWNMSFhNOU9WbjBTU3VsVXV3Y0p0bE4yaFVBUldXSlRLdkpybmtGVUhzS051cnhva0MzN3pfdVgtYzF6ZEJXVHZXMW9YdC1vT3dOYVFuZA?oc=5",
+   "source": "portas.com.br",
+   "date": "2026-12-01T09:00:00+00:00",
+   "summary": "",
+   "id": "ab1d344bce1599",
+   "topic": "imoveis"
+  },
+  {
+   "title": "Financiamento imobiliário: dois bancos elevam juros variáveis no Japão",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTkNNZHNKa3padVkwV3NiZEx4TUp2ZWZFSmlCa29BLWpuUk5jNmJSZGJ5blBneUwyNUhrUHlJNFN3aFVBZGtGQnNTaVkzckJOV3BUNDZ6d2FfYTBTX3F3NmpjOHhHZzV1NERObmFtc3U2UlU0LUNqdEllaVFiay12QzZaMUU5NkdJOVFCeGlDNTY5eUkxT1Y3M09MSmVZdXRvaVBVWUdSQ3BEb095OEhCeg?oc=5",
+   "source": "Portal Mie",
+   "date": "2026-12-01T02:20:51+00:00",
+   "summary": "",
+   "id": "fd5d0bb424e6bb",
+   "topic": "imoveis"
+  },
   {
    "title": "Financiamento imobiliário movimenta R$ 15,14 bilhões em outubro e mantém alta no ano",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOEd4Y25vT2dnS0k0bkJOR25ub21EVmtZT291VFlSZUQxRGRRd0otanhZbDBRbzBYZ0NOZHJ5Y2lLdms4cWwyRVdQaTBENkliRGVyNG40U18yZXVfSEp4dXp6NFVCNTB4X3d5d3o2dXY2Nmowekd6dS1MbWJKNkdtTm9WNEVPak9ubUUyOVpUTklHVG5FczdBXzdzQWdMcTUteXNiOTJBQml0QQ?oc=5",
@@ -18,6 +90,15 @@
    "date": "2026-11-30T20:00:00+00:00",
    "summary": "",
    "id": "bee49474f08355",
+   "topic": "imoveis"
+  },
+  {
+   "title": "Preços dos imóveis desaceleram pelo 7º mês no Brasil, diz Abecip",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVy05b2ZwU1lrdl84X1lzOWJXMmQzQkN6VkNveTdnT3lZeHRVMTVpNElycUVQOEJIM1dCQUNrWGZSZW51dWN4Vzkxa1lfTU56dmhrRFA5QUVTNm5UNy1VNHAyNGFHRzc2TEx3dk9YTTNfQWthNng5QU1xWElTQm90QkI0VTdweFA1eW5sYzRuRHdaWDhGMDJXcGFocEd4MlNIWFQza09WdFlYZG5zUFg0b0Nn?oc=5",
+   "source": "Monitor do Mercado",
+   "date": "2026-11-30T17:49:49+00:00",
+   "summary": "",
+   "id": "4c6355d15781b0",
    "topic": "imoveis"
   },
   {
@@ -55,6 +136,15 @@
    "summary": "",
    "id": "3329f86956958a",
    "topic": "veiculos"
+  },
+  {
+   "title": "Aprovações de hipotecas no Reino Unido chegam a 54.400 em outubro",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZnRBMDV4UlpUYjVXZlo3QXR6b1hvbFlBR2ZZRWRpLW5Da0dCUGJCSkdGVk1xcXo1U1ptc3loZmhDZUtPa2JyeW8zeDNWR2FXbUJzdkxWTG1Wb2lSV3RTSnc1ZkdIQWU0YThRRkpNSDZickhWMm5iaTRBR3FiZERCUmZRYm1zU3JxX2N1Zm1RLWtmNjBETGFfNEVicTRnUU9RdF80?oc=5",
+   "source": "ADVFN",
+   "date": "2026-11-30T13:10:35+00:00",
+   "summary": "",
+   "id": "3d4f168a020ada",
+   "topic": "garantias"
   },
   {
    "title": "ONR usa IA para desenhar imóveis e apontar sobreposições no Mapa 2.0",
@@ -111,15 +201,6 @@
    "topic": "veiculos"
   },
   {
-   "title": "Itaú passa a financiar imóveis usados pelo programa Minha Casa, Minha Vida para famílias da Faixa 3",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQUFJVdEUyZDlwUzgwbXFXOVNJbkd4TERXWTBRWXBDTkZPZjZRODVFRjdmNlZicWhrV0lyRjBta2RnVjNDUzhHZ2JYZGVFY2REc1VVclhwYlFIMXNCT0k1WnFFRTMxNjBudWExVTBEMHhVOC11ZE5YM1ZPY1Z6QnQtN011amQxWmFKQlg1WHlkdTREWGlqRTdhOW51RG1oR3dyMjN1TTR0SlRIWDVWblp6cEM4c29vTU9HeFpWWTVvUHpZT2V1b1ZDVHo2R2J2M0VYSHN4SWNnNGp0eERN?oc=5",
-   "source": "www.jornalcruzeiro.com.br",
-   "date": "2026-11-27T21:34:00+00:00",
-   "summary": "",
-   "id": "9e0d18122836f8",
-   "topic": "imoveis"
-  },
-  {
    "title": "Empresa de Porto Alegre oferece consultoria para quem enfrenta dificuldades com financiamento de veículos",
    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQcFRhSy1lWE03S1FiODBibF9RdTk3cjZzekNFVm9jYTl1SGlVWlFLejhXYUszX1h5dXcwcndjU24wRGxfMjBobHVTZVBfcDB6cFlrNlFGRmJlWWV0Nk14a1prYkY5cFg1bWN6RURwQ1o5VWxreWlpYmtpN3NubHVhX0JSck8zbDJUUkczelpEQmdEaVlIVE1YVHlmWS03NmVsTjdlaUg5MXllOHNPelRFemMxRU9NSm1zaURIbnNaZHBHSEdwTm0wSVJxTFFRVWpSOFBtd2RQUGoyTk1qTVg2T2ctMA?oc=5",
    "source": "Porto Alegre 24 Horas",
@@ -156,6 +237,15 @@
    "topic": "imoveis"
   },
   {
+   "title": "Martin Lewis: esquema de compensação do financiamento de veículos sofre novo adiamento",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUDN4ZFlYOHU1cktDUHhLNVJLanNicGpoVjBxdWZ2VTZJQUEtQXJfOElyeEMyZFJ5bEgwalplQUF6aFZ1QUdsOXdwdXBOd19kWEZiRDFHekQ1bnpxUUl5VDNsQ1FzNkotRlRVTFhpSFNjTjdpb1c0bmVfYncteDJzdEJqaC1fb05LdmdRVWVR?oc=5",
+   "source": "Traders Union",
+   "date": "2026-11-27T16:10:22+00:00",
+   "summary": "",
+   "id": "8d1eb9fe8c7baf",
+   "topic": "veiculos"
+  },
+  {
    "title": "Dois bancos privados têm interesse em oferecer financiamentos para o programa Minha Casa, Minha Vida, diz jornal",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ZbkM4WVAzMWRhbzMzWi1oX2VfRUFGWEtWTUp1cTlocGJpNy1ob3o2WkgtNlhacUdFR0hFazBFWHhvWlNESjBPNU5FdUpqd0FyY1J3Q0FZVmVzM0tTbmpqZmZ3ZjNrS3o3VzRHaWRXLTlzUQ?oc=5",
    "source": "Revista Fórum",
@@ -172,6 +262,15 @@
    "summary": "",
    "id": "cfb90e19378588",
    "topic": "imoveis"
+  },
+  {
+   "title": "Financiamento de veículos Itaú: conheça os prós e contras",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9QeWo1VnVLbHVkTUNqVFVUWUFHcEl2MVlQX0RuZkUzV0o4ODBGdi03RmlYSjNldUY2SENEaWVoalBSR1VSaVFicDlnRUc2RGpxRDZLajJMVmp6ZkJGNnRBaGhtWlRqYXNtX3c?oc=5",
+   "source": "Serasa",
+   "date": "2026-11-27T14:15:00+00:00",
+   "summary": "",
+   "id": "59fb1e75dcbacd",
+   "topic": "veiculos"
   },
   {
    "title": "Justiça anula consórcio vendido como financiamento imobiliário e condena empresas em BH",
@@ -228,30 +327,12 @@
    "topic": "imoveis"
   },
   {
-   "title": "Itaú Unibanco entra no Minha Casa, Minha Vida com financiamento para imóveis usados, ampliando concorrência na habitação popular no Brasil.",
-   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQYVZLblpCTG40bzBNRkNGMGpvZDJTVHhwX3hnQWU1ZUNJWEtiNkRxTlI5RlhqMWdkRVRpLXdWcjdpOWFhQnBYXzBuY2VZdWhMMTE5azNXZllWZnRCMW9raGd3eGdSNE50bVBOdTBieTVXVkp1OGZHZElETG1oT0FEWERBcHNBZmI2cmtaOVpSWGRjM2lQOWJZUXFSaFNLTHlIdWJ4MERVVFRIT0Z0Yklkc3dhY21UckFwUm05Wk1qMjdQYldLZExVdzUzeEMyNzFlbFBaTGlGTmNsMnBsakd6SnNGbGJWaklBUm5ieGdBTTNsalprQVhNM1BHTQ?oc=5",
-   "source": "Repórter Maceió",
-   "date": "2026-11-26T22:50:00+00:00",
-   "summary": "",
-   "id": "140235430458f7",
-   "topic": "imoveis"
-  },
-  {
    "title": "Com menos recursos da poupança, fundos de crédito ampliam o financiamento de empreendimentos imobiliários",
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWTd1cTFKQ05HZWtqX2xUWlk1MF9vYkMyY2pNSW1JR2toUGJoSW9qVWhvR1ZtcUx6d0lYSzZXcFIzQnJrdzRRN2kxX1ZpclJsWTJrVEFReHJKYVhMUUV3TjVEbG5RSmpOLUVGOGdvLXR4NEthMlJlOEVHQnZFbnFEdEx4TDJSVkNCS3M1TFFYTlZrVGVndkFyOWRvUFBZRTVCWWVv?oc=5",
    "source": "A Crítica de Campo Grande",
    "date": "2026-11-26T22:15:00+00:00",
    "summary": "",
    "id": "63f3cff31cbe8c",
-   "topic": "imoveis"
-  },
-  {
-   "title": "Itaú Unibanco entra no programa Minha Casa, Minha Vida, trazendo novas opções de financiamento para imóveis usados na faixa de renda de R$ 5 mil a R$ 9,6 mil.",
-   "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOaUh2UWFKZElydUNlVWx4emdiTHhucXJGNDhIa0pVOU1SdFl2YXlEREFNaXdrZzRDNm43S2diRHdnN1p5dTgxSTNvVUcyb0txMURUVTA4ZzhiZXZRY3pTSWpsR3BQU1ZfaF9TQVl2bVRtWkc4T2JCV0tuY3VFWWllVTNaR3VvQ2hTaFlnY2UzYTMySXhuUy1OTER3ZnJ5WmhodXliNUJNWmJTQW1JVjIyNUo5OE9LdVhxRUdBMzdPUG5xaHdfRHlGeHNfUUloRHdUYm42Y3QtMUxRYURYblA5NDVBSy15QjFYbUNnUXpJOFREeFlHWXNjSDd1NEpzdlZiYkZ1UlRHR3NyVEVwY0tvVg?oc=5",
-   "source": "Repórter Maceió",
-   "date": "2026-11-26T22:05:00+00:00",
-   "summary": "",
-   "id": "d39037f49685e5",
    "topic": "imoveis"
   },
   {
@@ -361,24 +442,6 @@
    "summary": "",
    "id": "00ef2be85951d0",
    "topic": "veiculos"
-  },
-  {
-   "title": "Financiamento de veículos cresce 4,9% no Ceará e supera 220 mil operações realizadas em 2026",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSnk3TldjQmpWYjRNRTdCRkVRSXRXb3ExQ2xyOUZIVllkbkJrQUJzSlVTWjN1aWdmV1JZblFza0RfWXF2dnZjamtucjNnSFNzYl85Ulg3QVdwMk5WYkJxdXdpTE5tdmZVdVRHZUc3N3QxMnlic25MbUJ5LW5PLVVVZWJtdHFfb3VYSld0eUtDUGRNdE15UTJxTVRwR3p1NURTeGg5akZVb3g5SjdaM0YxbFE1SjBnNWtPR1UxSzhlN25aU29yM3RB?oc=5",
-   "source": "Portal IN - Pompeu Vasconcelos",
-   "date": "2026-11-25T20:15:00+00:00",
-   "summary": "",
-   "id": "381306a6a69399",
-   "topic": "veiculos"
-  },
-  {
-   "title": "Itaú vai financiar imóveis pelo Minha Casa, Minha Vida, começando pela Faixa 3 e pelo Pró-Cotista",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNaFRJZmU2R2FtTFJHaXJkeUZVYTRLVFBFTDBBVng0R2F4a0xydG11bFVBZ0lGYnhUUnlhdWZOSkhSQkRoclNPM1Y2c2RfZE1UUU85enRwU1hSQkpIMXllVWdmbVR2aFhhNmY0ZEhnbHc4YWpzNE5Vd3BGT0dfRkgwUkVmaTZUYUw2SXRVMXd2RGZEZFgyaGljVXJPdERGM1NRSDhiUEpTV2NIRVdma2x2VTZhVUxHZlZRX2JiWllHS3hvRjg?oc=5",
-   "source": "Diário do Pará",
-   "date": "2026-11-25T20:12:11+00:00",
-   "summary": "",
-   "id": "3c7b8e2488097a",
-   "topic": "imoveis"
   },
   {
    "title": "Recuperação de crédito imobiliário: Impactos da alienação fiduciária e a proteção das cooperativas",
@@ -1072,6 +1135,15 @@
    "summary": "",
    "id": "8d58efaa974840",
    "topic": "credito"
+  },
+  {
+   "title": "Crédito imobiliário reage com FGTS, mas juro impõe cautela às construtoras",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRUpoWGktSDg3QlRIX3hQOENFalVIODdRTHZ3N1RrcEJtVDItMzNZdmNZbzZ0YXJzejI5RkFtT3VLUWh3QnVzbktmUEx4MGhicHh1QnloOE5mT1RBMUJCQkdTZW5KaXl3Y1JJQXhWTnVyaTZRN1BwS0J0YVZfV0pkMlFBVQ?oc=5",
+   "source": "Safra",
+   "date": "2026-11-17T08:00:00+00:00",
+   "summary": "",
+   "id": "814c9161551e0b",
+   "topic": "imoveis"
   },
   {
    "title": "Quais são as taxas de juros de hipoteca vigentes em novembro de 2026?",
@@ -1918,78 +1990,6 @@
    "summary": "",
    "id": "8457b76d2e0fc5",
    "topic": "veiculos"
-  },
-  {
-   "title": "Fim do aluguel: prefeituras vão doar 14 mil apartamentos populares do Minha Casa, Minha Vida e abrem inscrições",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPV0lCaEk1am5iYmlGSUZKRy1XaTdtUjFtUURLcmhnUnlQMGdqS3dWTE14M01GRUhrTVdwaVZzUDl0bnZiRWYtMzc5NHVYNkYtN1NhWW5EczlHOGxyWW13cDRlbndfYlVFeHdpVXRqeG1JQThKTEVtb1FwOV91M2VDVF9PWmFrRFJDemtWcFQtam5YdFUtVUdmQ0FzOFJyUXhpNURYclFpbTdwRWZJT0taOA?oc=5",
-   "source": "Portal Tempo Novo",
-   "date": "2026-11-03T10:43:00+00:00",
-   "summary": "",
-   "id": "992c23363da1f7",
-   "topic": "imoveis"
-  },
-  {
-   "title": "Tributação de LCI e LIG pode elevar juros do crédito imobiliário",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQY1VEYm9PRnhQWUxpSllmVzFNRE5tM0ZvUldKbDY1c0VEWFIteXItOU9wWTU4SGlMTlU4Q3BFZlpjdTJ2TThENnlBakhwWllLeW5oMEtwU1BSbVFtOFpYRFVjd1pkN2d4VWNJMDcwd2twNjBKcWVtWF9xWVJzd0hSUjJkZW9DSDBuSV9BZXhhOFQ5ZFRGNmkweFVyTFc?oc=5",
-   "source": "portas.com.br",
-   "date": "2026-11-03T10:33:04+00:00",
-   "summary": "",
-   "id": "d1236bb0944a04",
-   "topic": "imoveis"
-  },
-  {
-   "title": "Juros maiores elevam risco no repasse de imóveis comprados na planta",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPM2pXV05BUnlPSGR5MkM3SUlPQUx6aDE1cG1ZR0FQYUJjcFBZTE5ybWI0b21CNkhoMGxsVGdBXzk3cjdJdXlINjNOYVhMYW83TXA3dk5OWF9OOEFobXBCY1M2Zk5TaERxd25xcFJZV3pTN3lMdTR3NVdTdDg1UmVLRGVsRnFHaWU1azdJVVBsYzNJb2R4RUw0ODlQQWU1b2E5THc?oc=5",
-   "source": "portas.com.br",
-   "date": "2026-11-03T10:32:23+00:00",
-   "summary": "",
-   "id": "66d3f273956e2e",
-   "topic": "imoveis"
-  },
-  {
-   "title": "TJGO suspende liminar que interrompia cobranças em contrato de imóvel com alienação fiduciária",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRUdkWXY2T2drV3JobHhPLURTUnBEWXpERFlyR0R3WTh5dXZYWURLQ0g1WHMyczVYYzJmd2VSaEFwY294OVFfazhPcUl0ZWU3M2MyNUtUekM3bFliWTNzVkgwTFpDYnpxRHVuZFdYQnVfQVZZVExTZWlyTURLbXBSeWZjZUU4ZDF0QUUyM2I5cmhuYmlGd1RRUG95QTU5aG45NU5ZNmh3bV9qcVBpNUY3MTZ2WGs3NXR0Ymp1dnBRc2N2SVViekE?oc=5",
-   "source": "Rota Jurídica",
-   "date": "2026-11-03T10:09:10+00:00",
-   "summary": "",
-   "id": "4bcbc428a0afaa",
-   "topic": "imoveis"
-  },
-  {
-   "title": "Crédito imobiliário cresce apesar dos saques de poupança e FGTS",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPanNQYWJFc1ZfaUZ0a0pBdDBqbDN4bnZGcXJLbFZGR1otd2hFUzRKdGRyMk5OenMzSGRDU2RGOXNTOTJwT19wOXZhM2w4SlhBR2JlRVd4Z25YdUNIanZrR0JqSnN5dE5XeFV2ZV85clA0cGdSSHFYanIybWxvZGNUNVNpRm43N0FFWXJHNFZONkpidjFLdC1KeTZXaHlOd3hGQ2JQQUhLLTlrVGkxZVoyTQ?oc=5",
-   "source": "Imobi Report",
-   "date": "2026-11-03T08:00:00+00:00",
-   "summary": "",
-   "id": "c00e85a4770372",
-   "topic": "imoveis"
-  },
-  {
-   "title": "Alta dos juros empurra crédito para o SFI e trava uso do FGTS na casa própria",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNM19pQ1U4RVQ5RWc0SDc1dkUwUUZqQWNLZXVId0Nwd3EwM19oWXRJbUpnMFVVZElXaTBGY0RDWU1PR2hMTkR3Q0kwMDBTbGtYc0k1VWJfdGxBak4tN0lxYUppOVFsNEVvSXNWNEx2UEtXY1BVWnNmQjNfSlFWZkZwSXB1UDFFVkV0T25GRGpvc3hWOGJ0U1NadzF4aWtyNUhmSm9VXzBpLU9IYjZSZXp2NFRjbnNqcEJOMDRmUHYwbTVZbnRXOWd2NEJMZzA0dmxyOW5CNQ?oc=5",
-   "source": "JC",
-   "date": "2026-11-03T07:34:21+00:00",
-   "summary": "",
-   "id": "ecc4fd85437e06",
-   "topic": "imoveis"
-  },
-  {
-   "title": "Crédito imobiliário avança mais de 20% neste ano, segundo levantamento",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNV2VOUE1rdGNBNnRQSlg3XzU1dWtrTmVmNGw2S2tHb2dvTnd1elM4Tmw4WDdSLTgxU2NuYzF5V0FLR0VKU2ljSVo1TDRMRXJTTVdPRElXbnd4dUF2U0RxbXFfWXpCREJLNjdpcE5Fb2dZaW5nRVNaYTMwVnE3d2dWaDVfeDNRQ01pX25yYzJheUZVcTdiS2ZZSi1Ta0tINm9xaTVOSEdaZFVzaTdFeGtFS1ZOS3BBdER3?oc=5",
-   "source": "R7",
-   "date": "2026-11-02T23:39:25+00:00",
-   "summary": "",
-   "id": "f21153b9115b31",
-   "topic": "imoveis"
-  },
-  {
-   "title": "Juros do financiamento subiram, mas conta também pode chegar aos atuais condôminos",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdmxwNXEtckhiRzh4NmNDaWhtNjFhM0NjWWgzV3hBRTZjMUx4Nm9MdlR5YzlkTDlhaF9neEctU3BVazJuMjFTblU5ekxJeVdfTE1pU2gzTHdUSDJxLUczcWU4YjVKejNEbkROa0VGRE1Jb2t0NUctR0NGOHZyUGptaWg4STVaS1dTeUNUQnNhbzNaa2NXRTJJVG5MUDB1TUhubG9lQ3ozVkNNZ1RQelNJTnlTaDViMmlqUFotR0pxMGlFUkk?oc=5",
-   "source": "O Antagonista",
-   "date": "2026-11-02T18:48:00+00:00",
-   "summary": "",
-   "id": "bf49e04c42927b",
-   "topic": "credito"
   }
  ],
  "normas": [
@@ -2324,19 +2324,11 @@
    "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/telaCvsSelecionarSeries.paint?serie=13522"
   },
   {
-   "id": "sgs-4389",
-   "label": "CDI anualizado",
-   "value": "13,65",
-   "unit": "% a.a.",
-   "date": "27/11/2026",
-   "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/telaCvsSelecionarSeries.paint?serie=4389"
-  },
-  {
    "id": "sgs-226",
    "label": "TR (diária)",
-   "value": "0,1445",
+   "value": "0,1690",
    "unit": "% a.m.",
-   "date": "27/11/2026",
+   "date": "30/11/2026",
    "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/telaCvsSelecionarSeries.paint?serie=226"
   },
   {
