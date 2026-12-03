@@ -1,16 +1,79 @@
 {
- "updatedAt": "2026-12-02T06:48:24.133649+00:00",
- "checkedAt": "2026-12-02T06:48:24.133649+00:00",
+ "updatedAt": "2026-12-03T11:22:26.953653+00:00",
+ "checkedAt": "2026-12-03T11:22:26.953653+00:00",
  "fontes": {
-  "Google Notícias": "ok (+82)",
+  "Google Notícias": "ok (+88)",
   "Banco Central": "ok (+0)",
   "Diário Oficial": "erro: https://www.in.gov.br/consulta/-/buscar/dou?q=gravame&s=todos&exactDate=ano&sortType=0… -> Remote end closed connection without response (+0)",
-  "Câmara": "ok (+0)",
+  "Câmara": "ok (+1)",
   "Senado": "ok (+0)",
   "Atos na imprensa": "ok (+0)",
-  "Banco Central SGS": "erro: https://api.bcb.gov.br/dados/serie/bcdata.sgs.4389/dados/ultimos/1?formato=json… -> HTTP Error 304: Not Modified"
+  "Banco Central SGS": "ok (6)"
  },
  "news": [
+  {
+   "title": "TJGO garante à FGR validade de contrato com alienação fiduciária não registrado e afasta devolução de 90% a comprador",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNT2U4UFJJcks0eVVJektITU83V0NndzdNbUJpZC1GOFF3VjJwVkJYUG1XSjFuYUtQbUNYTGc5SVlvSWJTRUc4YjkxWXo3MEZBdW13OThqTW94S01nS1JUdGdSeU9UejRhX0NlN1pWQkZoM1l1QWpOR1NqTFV0UjZpX3FfSVZVaThxN2ZnZU8weUdjQXl1V24xQlZsQm1jc3dxV21BY1ZMTFZIVzRYcEd0RjduTW1sV29NRHJnYVUyMklEVEZ5WXU5eEpYRVVaV1cxaGVoYV9fQnhwV2Z6Ni1MZkJzVQ?oc=5",
+   "source": "Rota Jurídica",
+   "date": "2026-12-03T10:21:49+00:00",
+   "summary": "",
+   "id": "f34f42089fd41a",
+   "topic": "garantias"
+  },
+  {
+   "title": "O que pode mudar no Minha Casa, Minha Vida em 2026?",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0zMW5RcmlNLXBSU0xkdXhSMjJqRi1ydlRuQTJLaGUyRm1VV2lJdTdqLTJRcWt0X2FSQ2VSWERBRTNiWDAwOU1GM0VRVXhXd2ZFU1JiNW5DSlRtOXhla0pSdDZGX0MxMDE2WU9QUXQ5TWk3TGFSb0F2RENR?oc=5",
+   "source": "Seu Crédito Digital",
+   "date": "2026-12-03T04:00:00+00:00",
+   "summary": "",
+   "id": "66f1da622c1ab1",
+   "topic": "imoveis"
+  },
+  {
+   "title": "Grupo Pilar mira R$ 3 bilhões em fundos de crédito imobiliário até 2027",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcFdVX3VRWE40Wl84YkxXbGNaenRhUmZvSjd1VTk5RFRfa2pMdzJMS1lCVVJtY2NzYjM0Yk01NjFPZktzQV9wdUd1aEh6UjZjY1V2TmpwbXBJOW5MVlhrZnpHX0JyQVA3eWV6d1RDMnJtQUIzMHh5Wl9tZ3MwOFRnLUZ1TWQ5SDh1MWVkWWFTbzgzQ1MxX0NhVVYwUmI?oc=5",
+   "source": "Acionista.com.br",
+   "date": "2026-12-02T21:45:01+00:00",
+   "summary": "",
+   "id": "72d824b0482188",
+   "topic": "imoveis"
+  },
+  {
+   "title": "Financiamento de veículos pesados cresce 424,9% em Minas Gerais",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUXlvOTFRN1pXTEVOVktRMEZ4bnQ2TjdOVXdLSEF6aGlib2ZLSG02S0JtSnRfTjAybHd3N2lGTU1Qa19waHF6c0hJSkJQRmNBa1B3M3c3b21UaElCRk5aLWJqVVlrRVJpLU92b1Q2ekM0WXEydWpib084T08tT2NCVUhaS3RFY3FRenBST1FFRmR1ZUtVamZsNS1VLTB4Z0dWNDlMdTIycjNPam1BSU9nNzlKeW9fZw?oc=5",
+   "source": "Vrum",
+   "date": "2026-12-02T18:18:00+00:00",
+   "summary": "",
+   "id": "10a6e976961a5b",
+   "topic": "veiculos"
+  },
+  {
+   "title": "Crédito automotivo pode chegar a R$ 1,5 trilhão e impulsionar transporte de veículos, diz Acrefi",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQenZkMHh3ZWN3WEdfbE1wZ2dsaVBHWmJLLUM1VFlpdWxUUDBuZ2Mya0xpWTRiU1ZNUFdnU1FvZ3Y3Q1lkRHRMTFJrZDROM2lBaUNiZ1NlR0syeXVZbl96dFNRelhwUEZkWndhWUluMFlHekFLeXlPUGhFTjdyS3MzWkdlSm9yaTZJZHR6d2hmYjZRVXQ1VU82UDBQRDhjRFlNOFR3a2lOWG5uZWZsd0tZbHlyWXV5WDU4c295cm1mbkdQbEVLMzk5TkdUbjAwM0N3RWpFTA?oc=5",
+   "source": "Transporte Moderno",
+   "date": "2026-12-02T13:00:00+00:00",
+   "summary": "",
+   "id": "5ba3c1ad121d4c",
+   "topic": "veiculos"
+  },
+  {
+   "title": "Financiamento de veículos pesados avança no RS e supera 30 mil operações em outubro, aponta Trillia",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUERod0NfeFVwNVFuWXJ1emRGajlGQ2RCNFlIWHE0azZmeWVJUWdYR1R5b0dEZUlRRkJaejBOaUs2dnFhb0RUUFNtUnVWQUw4VTNRR3BkU0tZd2lOTmRjbmdZZFFsTXV5UkVCNG5XRXNENUctSzg5c0NPVUp4LVIwWTRNUjRNM0gzQlJWVzc2a1V6WnJUZE5tY255ZWpXbEU2ZUhyWUplQU41NFl6OVdZbjc3c2d0VzVkSlQ4NnBR?oc=5",
+   "source": "Rádio Guaíba",
+   "date": "2026-12-02T11:45:00+00:00",
+   "summary": "",
+   "id": "2e7a84d8addddf",
+   "topic": "trillia"
+  },
+  {
+   "title": "Ampliado subsídio para financiamento de veículos a motoristas de aplicativos",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNc2dfWEpKRV9GbVpJSlBYWE0zU2RwODFfUXAzZ2hFaXk2ZW5YNVBDZC05RVlHMkNFeG14LUtkX0hzOExDZnFvXzM5ZGhNQUk3SVFKNWtXM2hFc21ONWptSWh4UE5wTkMwakVFQ0t0OVJEZkVUaVlJRHRaazlEdDZIZUpDb19pdWJkb3lUVnJGdVlMLTB2TTNKVHBMMmJremYwZWlzeEw4d3IySmtpdlE?oc=5",
+   "source": "Agência Goiás de Notícias",
+   "date": "2026-12-02T10:45:00+00:00",
+   "summary": "",
+   "id": "36a77f7759911a",
+   "topic": "veiculos"
+  },
   {
    "title": "Financiamento de veículos no Ceará cresce 4,9% em outubro",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8xangwQ1lfVHJEdnVfeS11YmMtYkpQblBFRFN3WTlVT2FQbjJkRlNpNElrQXk4cFE1ZS1ZWXN0Z0otZEw3eWxGVUg0QlM2SEY5M3B6QVcxejVGV0xHRXEwYzRIN1gwRU5ldHNTLUJ3T250UmM?oc=5",
@@ -1927,72 +1990,21 @@
    "summary": "",
    "id": "339dd7a7ec3ba7",
    "topic": "imoveis"
-  },
-  {
-   "title": "Experian no simpósio automotivo: financiamento de veículos segue resiliente",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOb0VMa3RHMWlIMWExRHh5RTk0TllCUHFHUzZ4S3lRSk9RQXFaRTNPRXFib2RBanNORTNzY0M4R1pER1ZCTFdWODhTa2xfNmpjbnJDOFViQWV6QkU0dVlHWV9MZVd0NzdXR0VPX3dwUFNiMDFHTlJvU0xWOTc2emZhaDBiZDlkNmtVXzk5NGNHUU13Zm4zdkhmNS1NaE82NG1UTXpReEFqaE50ejdSRzREZzRlSTBTeW5lTVBsOXlBNmlMOGNTZUZ0WA?oc=5",
-   "source": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-   "date": "2026-11-03T18:17:00+00:00",
-   "summary": "",
-   "id": "ac0f941ed8f464",
-   "topic": "veiculos"
-  },
-  {
-   "title": "Consórcio estratégico impulsiona crescimento patrimonial",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNUGRXN1YwS2hXMDMyT3liYW1JVTU4b2RGVmhRRnhDbGtxRDlPbE9zNTVwUkdHZjZjMnBuU0ZQNVV3aVBzbE56MHJubFA0NDNUOHB2ZGNvM2swdS1yTUxEWUVOLVc2OGpwMU5vWVRXM3NhempvNVllSm8tTm16MG9Pcmp1TjZlemMwVWJpdkNwWWNPd3ltS0hnRXRkcnIweUJlaWg4ak9SeHA4TlE1UHVVcVB2TUlfR1JWcUYweHNPQjJuQTV0aC1XZU5CWmcyb1pHaFE?oc=5",
-   "source": "Terra",
-   "date": "2026-11-03T18:08:00+00:00",
-   "summary": "",
-   "id": "ef320bea4151c1",
-   "topic": "imoveis"
-  },
-  {
-   "title": "Sicredi orienta consumidores sobre consórcio e financiamento de veículos",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORGp0a1oxR3V2VEtyaGgtLXhwaGhtMXVXdXotbHo5OHdNSzhKQjJLbmhKMzhuTEdjMDV2Z2ZmWGY1YXZoUmpJN1ZjZ1NmTlozZ3FmeGJpMDhndzNNOHYxVkF1X1VyTXFnOE1GR0g5MGpIU3RidnhselhxR2RzVmQ2anJPMkFUUFl2amdEMmQtU2xURHRIZjVpZ1pxQzVWeUtmdXVuNUlvRGw4eVZsMjJCWlp1Rnd1bV84?oc=5",
-   "source": "RCN 67",
-   "date": "2026-11-03T16:31:00+00:00",
-   "summary": "",
-   "id": "5f95d7fc8212c5",
-   "topic": "veiculos"
-  },
-  {
-   "title": "Poupança perde R$ 9,3 bi em setembro e R$ 66 bi no ano",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNd2ZNN3JSRUtmQzJDXzRJMFF2bU8zN2ZyTFJGTGFVTmI4S0J3aldpMUI0VDItS2hIajRjSmk3c3IxWUpLZG9yUFhUYW8zY0liMGcyMEZMdlNmRnU3UVB1RjhobEgzVS13cWdNZUFYeGwydzV3U1d1VkczeW1ySlBIa2RJZzJKQm1NN3JneUxNenB1VjRBUVNVSXdCY3hfZkdTWHFZ?oc=5",
-   "source": "VEJA",
-   "date": "2026-11-03T14:49:26+00:00",
-   "summary": "",
-   "id": "6b1240c7b0c095",
-   "topic": "imoveis"
-  },
-  {
-   "title": "Novo crédito imobiliário 2025: entenda como vai funcionar",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBsQXo1QUEwVGpYd0F5ckczdHFKWHZRakExN3NQZXRUYnp1aWZjRHhjelQtczM1Ym9iZ3VDSzFCV2ppOVhiU1R5VzVxSTlkV19iNE15c0N6SGNmdy03c3pneTZDOEVBR0Y2Z1JQS2JaanZaZw?oc=5",
-   "source": "Serasa",
-   "date": "2026-11-03T14:00:00+00:00",
-   "summary": "",
-   "id": "71b5c75e4bde15",
-   "topic": "imoveis"
-  },
-  {
-   "title": "SFH: entenda como funciona o Sistema Financeiro de Habitação",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5rNG84dWZFM3dwNjhCbHZMZXJCQXJ5dWItRlJNcHBwbS1BSnFKU1I2LVBYUDRyUUNPS0FnOVo1X2p5MURyWmN1LUczZjBXcmx1ZVBrUDhn?oc=5",
-   "source": "Serasa",
-   "date": "2026-11-03T14:00:00+00:00",
-   "summary": "",
-   "id": "0fbf75244a8053",
-   "topic": "imoveis"
-  },
-  {
-   "title": "Vale a pena fazer consórcio de carro? Entenda as taxas, lances e sorteios",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdjJHeEF1MzVsaWtMYWdsaUhLNHdjWTZDVW5jX1FwdnduZkFVTnVRdW9NRzBCajNrOXV6azhJdXVpNXNjeGQ5U2F4V0hDcHVVR3FPa0YyQVNuTC00WUZzMm9yMTNfTkR1clk3Vkl2UVBaelhNVDdqaHBNRDdkcnpZRXJZNmsxaEJ2RDk4U3I5QUhiUQ?oc=5",
-   "source": "Quatro Rodas",
-   "date": "2026-11-03T13:30:00+00:00",
-   "summary": "",
-   "id": "8457b76d2e0fc5",
-   "topic": "veiculos"
   }
  ],
  "normas": [
+  {
+   "id": "camara-2661156",
+   "kind": "PL",
+   "number": "6055/2026",
+   "title": "Altera a Lei nº 8.078, de 11 de setembro de 1990 (Código de Defesa do Consumidor), e a Lei nº 8.692, de 28 de julho de 1993, para proibir a exigência de valor mínimo na amortização extraordinária de operações de crédito e financiamentos imobiliários.",
+   "date": "2026-12-02",
+   "status": "",
+   "url": "https://www.camara.leg.br/propostas-legislativas/2661156",
+   "source": "Câmara dos Deputados",
+   "topic": "imoveis",
+   "firstSeen": "2026-12-03T11:22:26.953653+00:00"
+  },
   {
    "kind": "Resolução CMN",
    "number": "5350",
@@ -2324,11 +2336,19 @@
    "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/telaCvsSelecionarSeries.paint?serie=13522"
   },
   {
+   "id": "sgs-4389",
+   "label": "CDI anualizado",
+   "value": "13,65",
+   "unit": "% a.a.",
+   "date": "01/12/2026",
+   "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/telaCvsSelecionarSeries.paint?serie=4389"
+  },
+  {
    "id": "sgs-226",
    "label": "TR (diária)",
-   "value": "0,1690",
+   "value": "0,1705",
    "unit": "% a.m.",
-   "date": "30/11/2026",
+   "date": "01/12/2026",
    "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/telaCvsSelecionarSeries.paint?serie=226"
   },
   {
