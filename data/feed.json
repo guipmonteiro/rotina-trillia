@@ -1,8 +1,8 @@
 {
- "updatedAt": "2026-12-04T07:49:00.410971+00:00",
- "checkedAt": "2026-12-04T07:49:00.410971+00:00",
+ "updatedAt": "2026-12-04T17:52:57.667556+00:00",
+ "checkedAt": "2026-12-04T17:52:57.667556+00:00",
  "fontes": {
-  "Google Notícias": "ok (+79)",
+  "Google Notícias": "ok (+84)",
   "Banco Central": "ok (+0)",
   "Diário Oficial": "erro: https://www.in.gov.br/consulta/-/buscar/dou?q=gravame&s=todos&exactDate=ano&sortType=0… -> Remote end closed connection without response (+0)",
   "Câmara": "ok (+0)",
@@ -12,6 +12,15 @@
  },
  "news": [
   {
+   "title": "Decisão TJGO mantém contrato de compra de imóvel com alienação fiduciária",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWGN3LTV3R19kYXNKWm03dDdZSnF5TFNscHBZV1hlUmlHYndvdGMtYUwtNF9MVnZrUzBQWDFZYzZIVUVISDhaeVZQUk5Pajl2YTN4RjdUZ0J0NW9VY01QdHBfVmdVUzVxNkp4eFFOWWdYOU1TRXR2Vi1DRWplRlNFc0hfeUIyMkJRN2pDT19mN3FuSWlKN20wSG5XanRhLXdZUlhjc003RFBZQWhkbU5rdWJhUDI1UVNCbFdOYg?oc=5",
+   "source": "Jornal Opção",
+   "date": "2026-12-04T15:27:00+00:00",
+   "summary": "",
+   "id": "b0512eafb2b700",
+   "topic": "imoveis"
+  },
+  {
    "title": "Financiamento de imóveis usados ganha força em Curitiba",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeTR2ZUpKaUtxei01bHlYNlI3Qlo3OTN3SUNUME9qZGF1ekFGZ2EtX2lnS21vdHQ5ZWk0RFF0YWh3X1AzWXBpb0JIeDlqbXEzR19VaGs0WmlqTGtvcUpFVENsUUJqMFJwbDZCakNUbWlhWE02QXY5QjR5WGNuTkFZdWd0bFlpeks1UUg2UGZfNFNXdEwwRzh4MlFtMUMwMzZuUjhkctIBqgFBVV95cUxOcHBvaFRwVVNobmt6V2wyVjlWLTRTV21JNGJUeHRhRDZ6SnFBdk1LZ0d5bkNvTXpMT2k3SFBsR0hJLW1ocXl3WWRSdERJekJrYnc0RTV1YmpOZjBoRlJMMlFLa0pObFpxNDVQNllfTXdiQ3VSUGNRdEtPSHhOV2wtX2ZYcXFpXzQ2eDlJSFFTaDREOVBwT0lkQktwQlltVjVxQk96X1NISXdyQQ?oc=5",
    "source": "Bem Paraná",
@@ -19,6 +28,15 @@
    "summary": "",
    "id": "61b49b192fac85",
    "topic": "imoveis"
+  },
+  {
+   "title": "Financiamento de veículos: sonho não pode virar pesadelo financeiro",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNU5MSm00RGdJT0dJTVJtay1CZkRjQnhET2lLaHlHMHRvVF83QzdLYXplMllkNEZ3NllOOGxjc1d5X0M5TXZwaWlPWHJaNnlZUXJRc1dpemFsd0cyVDRpYnBzRUllOU1HSlBYYVp5ZUlFdWkxVXQ1eFNKaXdMV1g4cGNnRjdnRXQzNHEwdlFGeUJmNm1WMHNIdzdkZW9POWhVMTB5V1NIUUNvaVpxb2l4VWhkTDZrNWRER1ozdWNRV3M?oc=5",
+   "source": "Sim Notícias",
+   "date": "2026-12-03T22:03:00+00:00",
+   "summary": "",
+   "id": "71b67d99d3ae79",
+   "topic": "veiculos"
   },
   {
    "title": "Caixa Econômica Federal quer alterar regras de financiamento imobiliário e dificultar aprovação para empresários que trocaram de CNPJ",
@@ -82,6 +100,15 @@
    "summary": "",
    "id": "10a6e976961a5b",
    "topic": "veiculos"
+  },
+  {
+   "title": "SFH: entenda como funciona o Sistema Financeiro de Habitação",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5rNG84dWZFM3dwNjhCbHZMZXJCQXJ5dWItRlJNcHBwbS1BSnFKU1I2LVBYUDRyUUNPS0FnOVo1X2p5MURyWmN1LUczZjBXcmx1ZVBrUDhn?oc=5",
+   "source": "Serasa",
+   "date": "2026-12-02T14:00:00+00:00",
+   "summary": "",
+   "id": "0fbf75244a8053",
+   "topic": "imoveis"
   },
   {
    "title": "Crédito automotivo pode chegar a R$ 1,5 trilhão e impulsionar transporte de veículos, diz Acrefi",
@@ -1963,33 +1990,6 @@
    "summary": "",
    "id": "b7acb019d62aa5",
    "topic": "veiculos"
-  },
-  {
-   "title": "Fenabrave eleva previsão de alta nas vendas de veículos em 2026",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWUFlbVA0RlJTbGZjN2pBUWZtQ3FJYmlHWGJ5UlZTSlU3WGFhQWxXWHhOd1ZHakNxd3lIbzVCMFd4dHBteVlQb2xDLXBYT3dlanVWRDZfX1p5SVM0ZnhrVk95SVdObEc5LVRHc2QxMTZUR3NrTk9meGJFM1ZnOTRQRkJXeXctaXdBUm55clZfRXludmRoM3VTMW1SNXZFSDBlcXEzdHFKSFVRcHJ2ejE1ZjRXVWxWVHM?oc=5",
-   "source": "Times Brasil | CNBC",
-   "date": "2026-11-04T22:36:00+00:00",
-   "summary": "",
-   "id": "124358e31ffb8f",
-   "topic": "veiculos"
-  },
-  {
-   "title": "Minha Casa, Minha Vida 2026: veja quem pode participar, renda exigida, subsídios e como conseguir a casa própria",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPbS1tQmZVeHpZWVhoLWl0amhBQWFaZHFiX0NYQXN1b2M0a2YzSlBhaGdCYzNVS0NBOGt5TFUtejloRW1UeXE3bEVTTTltRW93OTVTckhOV2U1SHBHT2RlNTRIN2ZXcUdiZmZrRW1wX2JQbGxZUVU1ZUtGZkd5UERtTWl5cTkzVDk5TGRhb2tOOHpxVmFMYzhFaGNQd2ZmTjZJMXdaV05HZHBZVEZjRngxRFBBSVdlRWkyQ0NXSGNKeXZNSWkycDZXVDJLX1dQZ1NCbzNhZERiTnY?oc=5",
-   "source": "auxilioconcursos.com.br",
-   "date": "2026-11-04T20:16:00+00:00",
-   "summary": "",
-   "id": "55a659b3671597",
-   "topic": "imoveis"
-  },
-  {
-   "title": "IOF sobre LCI, LCA, CRI e CRA pode encarecer crédito imobiliário e rural",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQM3czTzdQUE1lbmlPUVdIUlVnNGFsa1gyMVJKNWVzZGRmS2R2d3pDNjNDRGtCcFFwRkpFTEdvdTgwV21IYzBMMmc1LXF0ZTZkZGFpVVp5NzJjaGIwb1FYa3NGN0ZTWGdfTGJxSFlhZDFmZ25mYlA5ZXJzSUwtTlIzVi1icXBtdmFSSVUtWFE5TjNYRjlrcVZ0N0k5UTN6QVFPU0psdi13?oc=5",
-   "source": "Monitor Mercantil",
-   "date": "2026-11-04T18:26:00+00:00",
-   "summary": "",
-   "id": "2333fada917bc2",
-   "topic": "imoveis"
   }
  ],
  "normas": [
@@ -2340,15 +2340,15 @@
    "label": "CDI anualizado",
    "value": "13,65",
    "unit": "% a.a.",
-   "date": "02/12/2026",
+   "date": "03/12/2026",
    "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/telaCvsSelecionarSeries.paint?serie=4389"
   },
   {
    "id": "sgs-226",
    "label": "TR (diária)",
-   "value": "0,1688",
+   "value": "0,1388",
    "unit": "% a.m.",
-   "date": "02/12/2026",
+   "date": "03/12/2026",
    "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/telaCvsSelecionarSeries.paint?serie=226"
   },
   {
