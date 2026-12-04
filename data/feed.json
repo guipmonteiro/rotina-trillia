@@ -1,16 +1,52 @@
 {
- "updatedAt": "2026-12-03T11:22:26.953653+00:00",
- "checkedAt": "2026-12-03T11:22:26.953653+00:00",
+ "updatedAt": "2026-12-04T07:49:00.410971+00:00",
+ "checkedAt": "2026-12-04T07:49:00.410971+00:00",
  "fontes": {
-  "Google Notícias": "ok (+88)",
+  "Google Notícias": "ok (+79)",
   "Banco Central": "ok (+0)",
   "Diário Oficial": "erro: https://www.in.gov.br/consulta/-/buscar/dou?q=gravame&s=todos&exactDate=ano&sortType=0… -> Remote end closed connection without response (+0)",
-  "Câmara": "ok (+1)",
+  "Câmara": "ok (+0)",
   "Senado": "ok (+0)",
   "Atos na imprensa": "ok (+0)",
   "Banco Central SGS": "ok (6)"
  },
  "news": [
+  {
+   "title": "Financiamento de imóveis usados ganha força em Curitiba",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeTR2ZUpKaUtxei01bHlYNlI3Qlo3OTN3SUNUME9qZGF1ekFGZ2EtX2lnS21vdHQ5ZWk0RFF0YWh3X1AzWXBpb0JIeDlqbXEzR19VaGs0WmlqTGtvcUpFVENsUUJqMFJwbDZCakNUbWlhWE02QXY5QjR5WGNuTkFZdWd0bFlpeks1UUg2UGZfNFNXdEwwRzh4MlFtMUMwMzZuUjhkctIBqgFBVV95cUxOcHBvaFRwVVNobmt6V2wyVjlWLTRTV21JNGJUeHRhRDZ6SnFBdk1LZ0d5bkNvTXpMT2k3SFBsR0hJLW1ocXl3WWRSdERJekJrYnc0RTV1YmpOZjBoRlJMMlFLa0pObFpxNDVQNllfTXdiQ3VSUGNRdEtPSHhOV2wtX2ZYcXFpXzQ2eDlJSFFTaDREOVBwT0lkQktwQlltVjVxQk96X1NISXdyQQ?oc=5",
+   "source": "Bem Paraná",
+   "date": "2026-12-04T01:00:00+00:00",
+   "summary": "",
+   "id": "61b49b192fac85",
+   "topic": "imoveis"
+  },
+  {
+   "title": "Caixa Econômica Federal quer alterar regras de financiamento imobiliário e dificultar aprovação para empresários que trocaram de CNPJ",
+   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPRWRjMGV1Wk5lbkQ5eE9heThQR0NFT1YyZm96R0h3Sm5SUTdMSTV0dXpfLU9wM01RZzFPWWhiWDEzczQxbVgyOVZDQ1hoSk5ibk8tb09VbzBiUHJ1Z3FvTTJiLUFXeXU3cHdkdjUwUC1xMzV6a3Z6czQwa015UzctUEZfRGluZUl6eHFjbWdjSW5TaVo4TVBoOEVtUTBwbXhBZEpEal9FNUJNeGVSejB6dWdxVG1sYWNxV3hLdHlXOVdLck9hZGVydUFvbk1weW8zXzkyWGJTcnRFTm05dklaelQ3Q0NzYmJQckFHSV9tdmNKQWhUS1Y3dTZ5OXVNLU5Cc2ZwT3B5SQ?oc=5",
+   "source": "Diário do Litoral",
+   "date": "2026-12-03T20:59:00+00:00",
+   "summary": "",
+   "id": "ca811bcd52540a",
+   "topic": "imoveis"
+  },
+  {
+   "title": "Crédito imobiliário terá R$ 15,8 bilhões do Orçamento da União em 2027",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPeWp1UlJ0N1Z0NDRZV0lDTlJpbnBrX0JxVXVtaG9VcUVXdDV3dU5tejFRaVBMT2xiazhhUEs1TnQxc3ItUTk0cUNjQkFBc2xxRzZmQmdYdVdGeVItbE92SEN5Nm9nM24yTDdnMW1JcnJ2OEk3SG5tQUh3YVlrMXFEaEhyQUhUaWsxc0swRFNvMG5rODBHQW1idTlha3d5S0tOakhiWFg2SUxSNFU2Tk1icERaWDRYTmVJRzZHaWNBb1J4dw?oc=5",
+   "source": "Movimento Econômico",
+   "date": "2026-12-03T20:49:44+00:00",
+   "summary": "",
+   "id": "39b22cbf031e56",
+   "topic": "imoveis"
+  },
+  {
+   "title": "Grant Thornton traça cenário do crédito imobiliário em 2027",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNc2xxbGI1M2Y0Y0NVYlh1VmtSQXctLW9HNEJlUzlPLWs2XzNzZVN1bHpOaTY4dm12eXJaeF9scXBEZXNlbWJNUUtzQTVTYTExYW1QcWpJOHhqLVJTMkphNk9zWnZmT1FaWVJTcEVPRk5uMnhZY1JUM19BaEg4ZS14clZMLXRYb1MyNWlHSkdLOHo5U2NCR0hFWF83RVZsaHFEMjJ3SQ?oc=5",
+   "source": "Conectado News",
+   "date": "2026-12-03T13:24:37+00:00",
+   "summary": "",
+   "id": "86d51b794d7e0f",
+   "topic": "imoveis"
+  },
   {
    "title": "TJGO garante à FGR validade de contrato com alienação fiduciária não registrado e afasta devolução de 90% a comprador",
    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNT2U4UFJJcks0eVVJektITU83V0NndzdNbUJpZC1GOFF3VjJwVkJYUG1XSjFuYUtQbUNYTGc5SVlvSWJTRUc4YjkxWXo3MEZBdW13OThqTW94S01nS1JUdGdSeU9UejRhX0NlN1pWQkZoM1l1QWpOR1NqTFV0UjZpX3FfSVZVaThxN2ZnZU8weUdjQXl1V24xQlZsQm1jc3dxV21BY1ZMTFZIVzRYcEd0RjduTW1sV29NRHJnYVUyMklEVEZ5WXU5eEpYRVVaV1cxaGVoYV9fQnhwV2Z6Ni1MZkJzVQ?oc=5",
@@ -298,6 +334,15 @@
    "summary": "",
    "id": "6babba829afa37",
    "topic": "imoveis"
+  },
+  {
+   "title": "Carros cada vez mais caros. Faz sentido prolongar o crédito automóvel?",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSWFVcldjWk45d0E2R1l6amdWTm1MVTRjR0xpYTlTVTRPbjZZSTh6YmVWODhUaHJ1Sl91WE5Qd1U0RUZKRHNhU2JxSGdiV2llNl9kUFpKUW5XN3hOenI4M1F4YzNvbzdYaW1tTXppX3NSY1lnUDZwbG1FblZtVWd1UnhZNW4zZUxUcWxEVHNfY21kQ2lVOVpsQVF2R29vaFpKTXFFbklR?oc=5",
+   "source": "Razão Automóvel",
+   "date": "2026-11-27T16:46:07+00:00",
+   "summary": "",
+   "id": "b59590ddf48645",
+   "topic": "veiculos"
   },
   {
    "title": "Martin Lewis: esquema de compensação do financiamento de veículos sofre novo adiamento",
@@ -1945,51 +1990,6 @@
    "summary": "",
    "id": "2333fada917bc2",
    "topic": "imoveis"
-  },
-  {
-   "title": "O que muda no financiamento de imóveis com o novo modelo de crédito imobiliário",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObFlSNTdfUUQwbzlxYzczMEpLZmhPaTBrWExsQktZdVluREZ2VzNPa2EwWTU5Y0Q5YkxDVzJrMWJHaTd2M1lpMFVwdThZdzh1a1o0MnZpcFBaaG9vV0d4YTdkWkl1SFNsWmdIa1BDaGViMVdXQUFsNHdwcmtoSkR1Q0YydUNoaE42ZzVNVkpWSmhidDA0NzAtRjh2YTdRYXc5WUFrZ0d3MVlmYzdqVlduTnZMZWJBaHhEWlMxLTRoMFo?oc=5",
-   "source": "O Liberal",
-   "date": "2026-11-04T17:36:36+00:00",
-   "summary": "",
-   "id": "9dec84922f5e1a",
-   "topic": "imoveis"
-  },
-  {
-   "title": "Trillia leva inteligência de dados da B3 à análise de risco e precificação de seguros no CQCS Inovação",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQcWxTVmEtcGUzWjViTEdQRE93cVFWcExEZ214VzFGSkUxSDJpZTVmMnlVc2EtWEJKSHc1cGtlcXNQT3BZcjNFSHNhMG41blE2MnRJRDhnczZRa2pQcnRmVllwZ1paaWU5OXQxekw1N0stWW1ZN0swZlV1R2RtUUQyNFJuWVdIMXYweW5VY1VYMFl1WUpwcC1SZnFtZkM5TW9GMm93UElqOF9selhxS05CbDN1RGIzMVczbHhKZ3RXOTF6bUNjNVpxaHVBMA?oc=5",
-   "source": "CQCS",
-   "date": "2026-11-04T14:33:39+00:00",
-   "summary": "",
-   "id": "5475b024ff3a54",
-   "topic": "trillia"
-  },
-  {
-   "title": "Loft cresce como ponte de crédito imobiliário",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcng5Sjk0UldtS2pLcmg4NHk0ZlVNcGNtVGJkSVJaVjMzTnBJZTJoNUZkajlHLUJOekpubFhfYXdGXzg4cm9abk8xdnY4WVp6UWpLbVk0STBaNlhoNzl0QkRQRjdOTnBfOTZQZ0FXS0JUaFdyTFVCTVlueUpRcDc5aksyeHRoMVFONGxZQXVBTXVnc2xrLWhTTkxmVDZUQkhtbzVtSzdNY1hveTVQSTM2VGhNOWlOLUR0bHNlWdIBwgFBVV95cUxQSjY0Smk1MkZwdGdZMHhlTlllbHV4RENzNHpwTDl4d01BZkE4bjBZUU9JNVdEeld3RHRHRm04aHpkdzZENFJNTDdITlU1cW1rVkt0bUh0dGRzMDFiVjFqZXBBcUNJMC1vaG9hcjBQSzNfVDJpZzRUTVJYYmVwVERnbEpoZWZXR1lodGZwcDFQMWtkX0xobm5RN1VJUktjY29GYVl4d184LXZQem9QV2Fsa0IxdFhLTWhxVUM3NlZzdHA1QQ?oc=5",
-   "source": "Estado de Minas",
-   "date": "2026-11-04T11:16:00+00:00",
-   "summary": "",
-   "id": "aec290c015a32a",
-   "topic": "imoveis"
-  },
-  {
-   "title": "Minha Casa, Minha Vida: como funciona, quem tem direito e como participar em 2027",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9HRkZLSE55UTZRRlpkTmpoNGFOaXAyQmJIQWJONWphTkwyVVgtM0JkQUNIMUlyTHFwNjRra3dZS0JJUVNYMEFBQ3ZJUG9aeV9PajdxSXdweXpnYWEyMEY4TVQ5QmFZOEcyT0ZqWTBzZWhTNS1jMmNtLVl0a3Y?oc=5",
-   "source": "QuintoAndar",
-   "date": "2026-11-04T08:00:00+00:00",
-   "summary": "",
-   "id": "63fc2bafd32621",
-   "topic": "imoveis"
-  },
-  {
-   "title": "Recursos da poupança na casa própria superam R$ 13 bilhões no país",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMFdlclBITWZobnJkNnBGNnh2Ul9yZ0tBTVZvY09HRXpCbmZMRm5BTnBHQXB3OWY1ejR4VkxTVlBrM2RNNy03YmJhZG1PVkZrU2VvWm1fT2dlVk0xel9VSVNsYURrR0tHRVpra29wVjhfRnRRV3RMSlZvclBNRlBDMk9hbEZncnJSWjU3RWpMV0YxZ0lFLU12emxBUUYycndyUTJYV05xMllZMjdMdkVJODJBTC1CdXhPd3hIWDJmdVV5R214eS16LXNydW51RGZnWjFRenZB0gHbAUFVX3lxTE01MDhSWG5WbVltWXpnVFQyLUhkSUI1ZFBKeWRPN2pzQ3Rqby11bUxFNXpldF95WFhmY1RIajVFdnl0a2Z2R0g5TlNLenlDb2pKSGJMNEpxUEhzUTdmLVNCNVFjeDFKcG5ibXFzUzd3WEdqYWlwUkJaLXJLeGx0Z0tBOEZlUUlqQTBrZmo5ZGJHTjllcV9fQ0dfNUlkWFdMNk1EeVl0MUt6V1A4Y1hpcXhhc2d0LWRsNWxUUDNXYmNZUWRKbi1MbThzT1c1R0o3RlFJRHlFTXg5Nzk2VQ?oc=5",
-   "source": "O Dia",
-   "date": "2026-11-03T22:54:09+00:00",
-   "summary": "",
-   "id": "339dd7a7ec3ba7",
-   "topic": "imoveis"
   }
  ],
  "normas": [
@@ -2340,15 +2340,15 @@
    "label": "CDI anualizado",
    "value": "13,65",
    "unit": "% a.a.",
-   "date": "01/12/2026",
+   "date": "02/12/2026",
    "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/telaCvsSelecionarSeries.paint?serie=4389"
   },
   {
    "id": "sgs-226",
    "label": "TR (diária)",
-   "value": "0,1705",
+   "value": "0,1688",
    "unit": "% a.m.",
-   "date": "01/12/2026",
+   "date": "02/12/2026",
    "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/telaCvsSelecionarSeries.paint?serie=226"
   },
   {
