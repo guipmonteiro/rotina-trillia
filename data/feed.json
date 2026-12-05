@@ -1,16 +1,25 @@
 {
- "updatedAt": "2026-12-04T17:52:57.667556+00:00",
- "checkedAt": "2026-12-04T17:52:57.667556+00:00",
+ "updatedAt": "2026-12-05T00:52:15.771824+00:00",
+ "checkedAt": "2026-12-05T00:52:15.771824+00:00",
  "fontes": {
-  "Google Notícias": "ok (+84)",
+  "Google Notícias": "ok (+88)",
   "Banco Central": "ok (+0)",
   "Diário Oficial": "erro: https://www.in.gov.br/consulta/-/buscar/dou?q=gravame&s=todos&exactDate=ano&sortType=0… -> Remote end closed connection without response (+0)",
   "Câmara": "ok (+0)",
   "Senado": "ok (+0)",
   "Atos na imprensa": "ok (+0)",
-  "Banco Central SGS": "ok (6)"
+  "Banco Central SGS": "erro: https://api.bcb.gov.br/dados/serie/bcdata.sgs.13522/dados/ultimos/1?formato=json… -> HTTP Error 304: Not Modified"
  },
  "news": [
+  {
+   "title": "99 e Watty firmam parceria para facilitar financiamento de carros elétricos",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbHI2b2FUOGFNLU8tYXE5SWFqOTFQNjJfTVBybDVNQWRHU3lMWl8wbE1XeGt4RFNCTHZCV3BRTnVqdUFJMDZhZU1ITkJqSjlrVVE2ck5yM3kxY3RLTlBoeWwxUWttb29xX3U3RzFVNk1JVlVTdmdhUXlCODNFMnlIZ1E2ZllVMGFaTjBSaG50eXZEMlk?oc=5",
+   "source": "Canal VE",
+   "date": "2026-12-04T18:03:05+00:00",
+   "summary": "",
+   "id": "f679bdec62fe52",
+   "topic": "veiculos"
+  },
   {
    "title": "Decisão TJGO mantém contrato de compra de imóvel com alienação fiduciária",
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWGN3LTV3R19kYXNKWm03dDdZSnF5TFNscHBZV1hlUmlHYndvdGMtYUwtNF9MVnZrUzBQWDFZYzZIVUVISDhaeVZQUk5Pajl2YTN4RjdUZ0J0NW9VY01QdHBfVmdVUzVxNkp4eFFOWWdYOU1TRXR2Vi1DRWplRlNFc0hfeUIyMkJRN2pDT19mN3FuSWlKN20wSG5XanRhLXdZUlhjc003RFBZQWhkbU5rdWJhUDI1UVNCbFdOYg?oc=5",
@@ -1981,15 +1990,6 @@
    "summary": "",
    "id": "ec7654951951fb",
    "topic": "veiculos"
-  },
-  {
-   "title": "PF investiga esquema de fraude em financiamento de veículos no MA",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQVnNNOG9ER201ZVAzLVoyR01EZjd3TjdTUVZZWkxYWlFKZk1IN05YWmc3TXkyc0VlTEY4OVMxWXdlSk81VkM3VW5oTmd2SE5yLTJRYWpXUm9TVjV5YXJoQV9CWDljTkpteG51a24taGZqcklZWEttYU96ZGFtcEJsSEJPSU9iaDRHVHBaZ0ZZbEtzTmFpYlRrVDFjc29Nd2NyZ3J5ZVExNnROQ1VZRFdzMldibG9yajNnYXVzYXRNVW1qbXdNVk1fdg?oc=5",
-   "source": "G1",
-   "date": "2026-11-05T08:00:00+00:00",
-   "summary": "",
-   "id": "b7acb019d62aa5",
-   "topic": "veiculos"
   }
  ],
  "normas": [
@@ -2326,14 +2326,6 @@
    "unit": "% a.a.",
    "date": "09/12/2026",
    "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/telaCvsSelecionarSeries.paint?serie=432"
-  },
-  {
-   "id": "sgs-13522",
-   "label": "IPCA 12 meses",
-   "value": "4,63",
-   "unit": "%",
-   "date": "01/10/2026",
-   "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/telaCvsSelecionarSeries.paint?serie=13522"
   },
   {
    "id": "sgs-4389",
