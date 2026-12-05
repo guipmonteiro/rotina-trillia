@@ -1,16 +1,34 @@
 {
- "updatedAt": "2026-12-05T00:52:15.771824+00:00",
- "checkedAt": "2026-12-05T00:52:15.771824+00:00",
+ "updatedAt": "2026-12-05T17:54:46.677824+00:00",
+ "checkedAt": "2026-12-05T17:54:46.677824+00:00",
  "fontes": {
-  "Google Notícias": "ok (+88)",
+  "Google Notícias": "ok (+84)",
   "Banco Central": "ok (+0)",
   "Diário Oficial": "erro: https://www.in.gov.br/consulta/-/buscar/dou?q=gravame&s=todos&exactDate=ano&sortType=0… -> Remote end closed connection without response (+0)",
   "Câmara": "ok (+0)",
   "Senado": "ok (+0)",
   "Atos na imprensa": "ok (+0)",
-  "Banco Central SGS": "erro: https://api.bcb.gov.br/dados/serie/bcdata.sgs.13522/dados/ultimos/1?formato=json… -> HTTP Error 304: Not Modified"
+  "Banco Central SGS": "ok (6)"
  },
  "news": [
+  {
+   "title": "Grupo Pilar mira R$ 3 bilhões em crédito imobiliário até 2027",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaXpVWVVfZ0NFOTZfMm8tanJ5dDZBU3N2ZW1NbUFXTjM3b0lTOVhyc29qN2lWd2I3RVQydlVtWUFiOUhsQVI1S1JZNUI3TVhXWmp5Y2lkQk5SNjhXNVVXNEpNQlVFM3JUUGFyeUpTRGNlYWt4eWZUcEVlMVBFeTRiSTU4MWZldG5jMG5BRThPR2pwOTF6RUdkSS1GeERiZGxUa3NacWQ2MmRWdmdG?oc=5",
+   "source": "TV Sim Brasil",
+   "date": "2026-12-05T09:24:00+00:00",
+   "summary": "",
+   "id": "98b81182136bd4",
+   "topic": "imoveis"
+  },
+  {
+   "title": "Financiamento de veículos: você pode estar gastando mais e nem sabe",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNOW50cmlsWkdGWVdHbTlacm90cEdZRnFpVld4VndJVW1YdC10ZHU1MlVGMmZSZmNyMDFpaXdPcU5ETFpiM2taTnlIOXVVYmJUTjZ3SlNNVmJlcFFPcHM1dmpHMGszTDJDb0xTaThpZmZJdzRJREJwVGFVb1dGNzlOamY4ODJqbWwyNDlqajNkcEpkZ3ItWTl4Zl9VQzV4YTlRcWUxaG5RV1lYb3h5dHdMOWtTeFJpNHU0SDVfX0ttOFY?oc=5",
+   "source": "Sim Notícias",
+   "date": "2026-12-05T09:00:00+00:00",
+   "summary": "",
+   "id": "fb887ccfdc5fb4",
+   "topic": "veiculos"
+  },
   {
    "title": "99 e Watty firmam parceria para facilitar financiamento de carros elétricos",
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbHI2b2FUOGFNLU8tYXE5SWFqOTFQNjJfTVBybDVNQWRHU3lMWl8wbE1XeGt4RFNCTHZCV3BRTnVqdUFJMDZhZU1ITkJqSjlrVVE2ck5yM3kxY3RLTlBoeWwxUWttb29xX3U3RzFVNk1JVlVTdmdhUXlCODNFMnlIZ1E2ZllVMGFaTjBSaG50eXZEMlk?oc=5",
@@ -90,15 +108,6 @@
    "date": "2026-12-03T04:00:00+00:00",
    "summary": "",
    "id": "66f1da622c1ab1",
-   "topic": "imoveis"
-  },
-  {
-   "title": "Grupo Pilar mira R$ 3 bilhões em fundos de crédito imobiliário até 2027",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcFdVX3VRWE40Wl84YkxXbGNaenRhUmZvSjd1VTk5RFRfa2pMdzJMS1lCVVJtY2NzYjM0Yk01NjFPZktzQV9wdUd1aEh6UjZjY1V2TmpwbXBJOW5MVlhrZnpHX0JyQVA3eWV6d1RDMnJtQUIzMHh5Wl9tZ3MwOFRnLUZ1TWQ5SDh1MWVkWWFTbzgzQ1MxX0NhVVYwUmI?oc=5",
-   "source": "Acionista.com.br",
-   "date": "2026-12-02T21:45:01+00:00",
-   "summary": "",
-   "id": "72d824b0482188",
    "topic": "imoveis"
   },
   {
@@ -1981,15 +1990,6 @@
    "summary": "",
    "id": "0184e57de2e698",
    "topic": "veiculos"
-  },
-  {
-   "title": "Melhor Consórcio de Carros | Compare Opções [2026]",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE95VDc4YWNGSFlzb252YWdFOTkyYWdmQTZtM3BrUlpkbE1ucWRicmxRMTdXMnRITUtGMlVtdEllNXJHNW5iZnFLVkNoU2VqZUNvMmpuMm5iVlo3RnZTVEw2T1pURHB3NUxBN0lsRW1lN295MFlFNFpVRnlOSnlFVFE?oc=5",
-   "source": "iDinheiro",
-   "date": "2026-11-05T08:00:00+00:00",
-   "summary": "",
-   "id": "ec7654951951fb",
-   "topic": "veiculos"
   }
  ],
  "normas": [
@@ -2326,6 +2326,14 @@
    "unit": "% a.a.",
    "date": "09/12/2026",
    "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/telaCvsSelecionarSeries.paint?serie=432"
+  },
+  {
+   "id": "sgs-13522",
+   "label": "IPCA 12 meses",
+   "value": "4,63",
+   "unit": "%",
+   "date": "01/10/2026",
+   "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/telaCvsSelecionarSeries.paint?serie=13522"
   },
   {
    "id": "sgs-4389",
