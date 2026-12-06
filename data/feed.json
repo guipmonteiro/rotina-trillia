@@ -1,16 +1,34 @@
 {
- "updatedAt": "2026-12-05T23:58:29.999383+00:00",
- "checkedAt": "2026-12-05T23:58:29.999383+00:00",
+ "updatedAt": "2026-12-06T17:48:49.456750+00:00",
+ "checkedAt": "2026-12-06T17:48:49.456750+00:00",
  "fontes": {
-  "Google Notícias": "ok (+81)",
+  "Google Notícias": "ok (+78)",
   "Banco Central": "ok (+0)",
   "Diário Oficial": "erro: https://www.in.gov.br/consulta/-/buscar/dou?q=gravame&s=todos&exactDate=ano&sortType=0… -> Remote end closed connection without response (+0)",
   "Câmara": "ok (+0)",
   "Senado": "ok (+0)",
   "Atos na imprensa": "ok (+0)",
-  "Banco Central SGS": "erro: https://api.bcb.gov.br/dados/serie/bcdata.sgs.4389/dados/ultimos/1?formato=json… -> HTTP Error 304: Not Modified"
+  "Banco Central SGS": "ok (6)"
  },
  "news": [
+  {
+   "title": "Detrans ganham espaço em processos de retomada de carros",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUU91MkY2a1RfYW40OG9lUzhPWmo5Vm10UHFweVJsdEtUallkSVRVM3VWSEw0OFVQMWgxYjFJcC1BN1pqRXpJUXZna0FCYTNESDg3Umk4MHJTMHZ6bXdBOGdvVzI4V1haVThJb1FFTmRPTFlpR1IxWGw2Y3NPb2R6NUdfZ3JPU09QckI2LXFFUVkzMGNMUmZUcFc3NzRNZUhfaHk4MlVUOXE1OElUMlRsNzFZZE11OUJ0LVNBM29BcUpwQdIBxwFBVV95cUxPY3pVREZNV3MwcUV5aHBkRUVmY3BGUGNFOTVBZTE4Ukl5UVBaeHdYZnNvTVphVXJBdklfdllOY29YVC1pSHp2cE0zQzRvc1JSZUhDcGdrZ2V4N1haZHZ1TnlLSVlRaFpYQ2c0MTlDOFBmbE5sbHB1YzJEWjVmdTMzVXQxT2pyUnZ2RGpSNFlsdDF0VXg2NEVmNS15VW16N0FUUTBDNkV3RVBLQWR0cGc0dWdfY0VPdmk3QVJWZEM2NXEtMF9zX1Bj?oc=5",
+   "source": "Correio Braziliense",
+   "date": "2026-12-06T08:00:00+00:00",
+   "summary": "",
+   "id": "26e87c84cd83b0",
+   "topic": "veiculos"
+  },
+  {
+   "title": "Juiz mantém leilão de imóvel de personal presa por elo com CV",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOM1UtY2V2dTEzVWRiMTRGOXVUU2hCVExQZ2RRU3lNcC1ieWlCNmxKTnFIbE9uZjctMFMtSFV4cVRsZUE5VFZiZ0Vzei0wcy1GdlRrVkpuaVVjelJDM2h4bmwwVlVFc1NwTVctdlFad3lmdTNrTjFGV2pXVFI3eWl4Y0RLV0VvdGZDUXFGYjlkazlGNUo4cTVqYkllMnVUVGtOd1ZyMnQxMGc?oc=5",
+   "source": "FOLHAMAX",
+   "date": "2026-12-05T16:06:38+00:00",
+   "summary": "",
+   "id": "4277f253dc67ab",
+   "topic": "imoveis"
+  },
   {
    "title": "Grupo Pilar mira R$ 3 bilhões em crédito imobiliário até 2027",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaXpVWVVfZ0NFOTZfMm8tanJ5dDZBU3N2ZW1NbUFXTjM3b0lTOVhyc29qN2lWd2I3RVQydlVtWUFiOUhsQVI1S1JZNUI3TVhXWmp5Y2lkQk5SNjhXNVVXNEpNQlVFM3JUUGFyeUpTRGNlYWt4eWZUcEVlMVBFeTRiSTU4MWZldG5jMG5BRThPR2pwOTF6RUdkSS1GeERiZGxUa3NacWQ2MmRWdmdG?oc=5",
@@ -111,6 +129,15 @@
    "topic": "imoveis"
   },
   {
+   "title": "Daniel Vilela amplia subsídio para financiamento de veículos a motoristas de aplicativos",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQUFfVDRsWFNOTzBZeW9OVDItdE1PQldQb0FjU3BSU3p4dzdIZHZkYzQzYlNKdEFxTVFkRklELW9YdDNSMm1FUXE4eml6clNXNkl6Y1p3dTROWWxkMFFUT1NLQUl0NVZJU3dpT2M0S1hHZDBiSldkSnBVa2JVUm04R3BldjNlWkJUc01MWlg2dF9YZnd5NUdodU5BLVRKMG5OVjJBYjE4U1BSZHpsUzQtQ21IMWxJZzdfVXc?oc=5",
+   "source": "Diário da Manhã",
+   "date": "2026-12-02T22:01:00+00:00",
+   "summary": "",
+   "id": "487988535adc0c",
+   "topic": "veiculos"
+  },
+  {
    "title": "Financiamento de veículos pesados cresce 424,9% em Minas Gerais",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUXlvOTFRN1pXTEVOVktRMEZ4bnQ2TjdOVXdLSEF6aGlib2ZLSG02S0JtSnRfTjAybHd3N2lGTU1Qa19waHF6c0hJSkJQRmNBa1B3M3c3b21UaElCRk5aLWJqVVlrRVJpLU92b1Q2ekM0WXEydWpib084T08tT2NCVUhaS3RFY3FRenBST1FFRmR1ZUtVamZsNS1VLTB4Z0dWNDlMdTIycjNPam1BSU9nNzlKeW9fZw?oc=5",
    "source": "Vrum",
@@ -145,15 +172,6 @@
    "summary": "",
    "id": "2e7a84d8addddf",
    "topic": "trillia"
-  },
-  {
-   "title": "Ampliado subsídio para financiamento de veículos a motoristas de aplicativos",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNc2dfWEpKRV9GbVpJSlBYWE0zU2RwODFfUXAzZ2hFaXk2ZW5YNVBDZC05RVlHMkNFeG14LUtkX0hzOExDZnFvXzM5ZGhNQUk3SVFKNWtXM2hFc21ONWptSWh4UE5wTkMwakVFQ0t0OVJEZkVUaVlJRHRaazlEdDZIZUpDb19pdWJkb3lUVnJGdVlMLTB2TTNKVHBMMmJremYwZWlzeEw4d3IySmtpdlE?oc=5",
-   "source": "Agência Goiás de Notícias",
-   "date": "2026-12-02T10:45:00+00:00",
-   "summary": "",
-   "id": "36a77f7759911a",
-   "topic": "veiculos"
   },
   {
    "title": "Financiamento de veículos no Ceará cresce 4,9% em outubro",
@@ -1972,24 +1990,6 @@
    "summary": "",
    "id": "ffa27984d300d2",
    "topic": "imoveis"
-  },
-  {
-   "title": "Financiamento imobiliário encarece antes mesmo da decisão do Copom",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTXlFTGdLdDVPN2padDZudElpam5QSHRJWU1oaGprd0haMWlkQVpCR05MMVlfSm11UG1FMGRST0xDcWF6dlhHbEt3RDZfVjRkd1c1WE9xSUFySm9pNmV4M2ZkUnFRRllCZ0xwdmFUbDlVdzBmd2E5eV92Q2owRFNqcVM0SVk2cDM3TWNmcV84RVAySzNxcnozTDB4U1p4ajA?oc=5",
-   "source": "Paraíba Business",
-   "date": "2026-11-05T09:00:00+00:00",
-   "summary": "",
-   "id": "e1433db5afbf23",
-   "topic": "imoveis"
-  },
-  {
-   "title": "Sicredi promove ação para financiamento de veículos em São Sebastião do Paraíso",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE16aXpIRWRuWVNpSm5zbWlqb2pzek52dFRkRzNnTUc1Rm1QOTRhMmhUWW93NE1oX0cyakswbEdSQ1I4STZhRUFSMHQtbnNGQXdIY19kanF4ZF9fUmlEb1d5OWNveGhaY2I5OFVPbWdB?oc=5",
-   "source": "Jornal do Sudoeste",
-   "date": "2026-11-05T08:00:00+00:00",
-   "summary": "",
-   "id": "0184e57de2e698",
-   "topic": "veiculos"
   }
  ],
  "normas": [
@@ -2334,6 +2334,14 @@
    "unit": "%",
    "date": "01/10/2026",
    "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/telaCvsSelecionarSeries.paint?serie=13522"
+  },
+  {
+   "id": "sgs-4389",
+   "label": "CDI anualizado",
+   "value": "13,65",
+   "unit": "% a.a.",
+   "date": "03/12/2026",
+   "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/telaCvsSelecionarSeries.paint?serie=4389"
   },
   {
    "id": "sgs-226",
