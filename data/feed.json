@@ -1,8 +1,8 @@
 {
- "updatedAt": "2026-12-07T00:07:01.162389+00:00",
- "checkedAt": "2026-12-07T00:07:01.162389+00:00",
+ "updatedAt": "2026-12-07T22:44:58.262068+00:00",
+ "checkedAt": "2026-12-07T22:44:58.262068+00:00",
  "fontes": {
-  "Google Notícias": "ok (+75)",
+  "Google Notícias": "ok (+80)",
   "Banco Central": "ok (+0)",
   "Diário Oficial": "erro: https://www.in.gov.br/consulta/-/buscar/dou?q=gravame&s=todos&exactDate=ano&sortType=0… -> Remote end closed connection without response (+0)",
   "Câmara": "ok (+0)",
@@ -11,6 +11,69 @@
   "Banco Central SGS": "erro: https://api.bcb.gov.br/dados/serie/bcdata.sgs.226/dados/ultimos/1?formato=json… -> HTTP Error 304: Not Modified"
  },
  "news": [
+  {
+   "title": "Financiamento de veículos cresce 114% no interior de MT em um ano",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUWVCbk9pZE1Cc3hoMUtESTQ5YjlRREsyaFRyUWc3SGJiV1RrUGVpOFhJQjZoQnVCMDRiZ29rQzdPaWszVG9mdjZ5WmF0azhLdEZmdk82UDgtZDEzSDVJaWxRU2JlYTBjM1VOMTdWTkY4eC1weW15VUpxZ0hmbWJCQl8ySEN2TXNmWkNrc0xfNENvZERabER1a214eXo1Njhrd3R1SEVWdlVoUDNlU0E?oc=5",
+   "source": "MT Econômico",
+   "date": "2026-12-07T19:51:08+00:00",
+   "summary": "",
+   "id": "222cdfa1ac13b4",
+   "topic": "veiculos"
+  },
+  {
+   "title": "Justiça não reconhece venda casada na contratação de seguro junto com financiamento de veículo",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeTZGNXBBMVlabU1lMmhWemtIeUFkYXZJeEJ3UHMyLW5QVUNkSnpWaGJ2RHEwaklXSFZKRkpxY3VHMGNYX205Xy01NzZNRGdxS3NxbEZ5cXRMZDRMVXlGcjExREJHZExPZEhqbG1QbkFkZDh0d18zeGVPSDJlamktNEQtSEh3cE8zcnBSWE1IREU0UFVudjF3Q0MxaW1CbGFTemllWWVzTE9jUnltdVd5UWktUnI2eVVGckVOM0htV0w?oc=5",
+   "source": "CQCS",
+   "date": "2026-12-07T18:39:08+00:00",
+   "summary": "",
+   "id": "078830797f2385",
+   "topic": "veiculos"
+  },
+  {
+   "title": "Amortizar crédito habitação vale a pena antes de 31 de dezembro?",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWUpiVFNwOE9wbDluTXFGekhvdmZsWDJFUm5JblBLZzdEUVFIU3VuYm1hSWVmb0lMcUpWeFVKY3RFUTkwVWw0dkpqaUVCQUtoVTFsOEVKWVNySnRlNUhBTW9UZjk0U3VZMGs4UjU1NkJUY2JwNVFVUEJzWHRwdlgzbFhCTUV2Nm5MbnROQTJHcHVzdFpZTHhOX3NhTEVOeTVsU29UTnJ5SENjM19aQjRDZ0F3a0NwVXJYdU9FZWFR?oc=5",
+   "source": "Doutor Finanças",
+   "date": "2026-12-07T16:15:25+00:00",
+   "summary": "",
+   "id": "6b10dfe6c1540d",
+   "topic": "imoveis"
+  },
+  {
+   "title": "Patrulha do Consumidor: Loja não paga financiamentos de carros deixados em consignação",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQVDJ3S0dhbTRBLVZjdGFhNVpqaEtSc2gzeVNlS29GWi15VHNsVUR5aWdla3g0MWNWU2dHM09UMTg3ZS1NRl90UGdTZjlpb3QxNU55aU50MUVsbjVzdFM3bEg5anF3WE1reTByZ2dWR2VqR0RFbWtGNlhUVkdRVXZxNUozbjlmdENjdDYyZG5TRUpsb3E2b05LdTRNc0oxUEs2TGYxV043UmlVRUZ5R3ZaSXlPLXNqN0pfXzRHaVNYUVgxamotcnpicmdpVnNyVmxONlZmYXk5aVJHQ29wWjVqandIZXNjYVptekU2WW1xYw?oc=5",
+   "source": "R7",
+   "date": "2026-12-07T13:57:15+00:00",
+   "summary": "",
+   "id": "cf8a34026a8f31",
+   "topic": "veiculos"
+  },
+  {
+   "title": "CashMe oferece crédito com garantia de imóvel a empresas",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTmJ3MzlNWC1LZUt4RTZfb2Q1OHh6N1VvS3NUOTBneHBtSVBMX0JybWd2YkpPdTIzdFA5MlBDR2NPTzdXQ2tnVE5Rb2pmNkY4MGtwUzNTUjliT1k4TjJpNlBoVGF4Y2tEdkJuUkhadGdPRGdhUjZGYlFyUTJxSHlIZEtyX2o2RlN6VTdMcW1hS2JQOFFVSVBZT3dtd1FRdG10alVyUXowZ3lvdkR3SFlQU2hzX2FJRHB1cW5yU0NhMXRjd9IB0AFBVV95cUxPTWtXaDVNdGN2andMY29PSzF4aFJGWjZsdE1INTE3TkZKWXNUQmlCTmdaRHRDUDhCSkh5bkRYR2VOdGZhYzByQ3plSmd6c0p3aElaTXdRYWI0aWFsMW80bkd4Ykxtc0FrNzhhcUVlZUh2QklKTk83S08tTVNyR2tUTU94bmlfNTBDb0ZhWC00QUNtWnRxSWhUUHJHX01pX01LOEdMVDJtN1EzQzlaM0JidllSYXVQVDJzZ1ZaaFItOWppSGs0TF9OX01raUpnV1ZL?oc=5",
+   "source": "Valor Econômico",
+   "date": "2026-12-07T13:08:50+00:00",
+   "summary": "",
+   "id": "c2e3d0577891f7",
+   "topic": "imoveis"
+  },
+  {
+   "title": "Daycoval cresce 50% no financiamento de veículo usado em apenas um ano — e agora vai atrás do carro zero",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPMDc5X25nVkdPVzJhVGtvdlliWlNaTGpUMDJVMXJOSlFzTENLVTE2VllYSXVReWc3VFc2akwwUFFScUthT295dlhqb2ZYNFd2V3ZtdU5HaGZ3OU5xM3JfYk9RNmozX3RRVE50TVg5WWNHMEZDdFoyUkFoSnJqMmd4ZkNqZjRTUnNWbW9OUkNFekwxcnpKbGJjOVI0YXFWUFNkSzdjUVNiVWNBZEhWLUpyRTlIN2wtak5OOGlaU2xEUE9lQXZ4RFhfeEhfYzd5emxjejNuQVJCVGUtQ21QZklSSUNSbC1MVks3U1ZZWUgtR2htVGNadzJOcWJn?oc=5",
+   "source": "O GLOBO",
+   "date": "2026-12-07T10:00:02+00:00",
+   "summary": "",
+   "id": "dfb047bf459b78",
+   "topic": "veiculos"
+  },
+  {
+   "title": "Recursos da poupança financiam R$ 16,9 bilhões no Nordeste no setor imobiliário",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOdmpzbzRrN0xULU44aWNYNjdjcVA1WjBBUXEwbzROR3JJUzhUYlh5bzhMcXFrRmpuNUtlb1c3Nmgyb3NxV3NXeDduLTZTNGQ4MFg4eHF2cWpKQ1M3UndGWC1GMGV6bkNzMm9GYVV3VDVULVJ6SzhBT2lJZFp3TVQzT2R2ODV6LWxrTlhNRFZ1ZDczS3dpa2ducGtDaVNYQmhJQ0oxWTJrTFNLd1ctOW1nUWVqVWl2Q0pwc2pFYVJTTzBrMVFfZXJYclF2QUlFYmZfdjlWejhRVQ?oc=5",
+   "source": "Movimento Econômico",
+   "date": "2026-12-07T08:14:00+00:00",
+   "summary": "",
+   "id": "71e654ce0584cb",
+   "topic": "imoveis"
+  },
   {
    "title": "Detrans ganham espaço em processos de retomada de carros",
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUU91MkY2a1RfYW40OG9lUzhPWmo5Vm10UHFweVJsdEtUallkSVRVM3VWSEw0OFVQMWgxYjFJcC1BN1pqRXpJUXZna0FCYTNESDg3Umk4MHJTMHZ6bXdBOGdvVzI4V1haVThJb1FFTmRPTFlpR1IxWGw2Y3NPb2R6NUdfZ3JPU09QckI2LXFFUVkzMGNMUmZUcFc3NzRNZUhfaHk4MlVUOXE1OElUMlRsNzFZZE11OUJ0LVNBM29BcUpwQdIBxwFBVV95cUxPY3pVREZNV3MwcUV5aHBkRUVmY3BGUGNFOTVBZTE4Ukl5UVBaeHdYZnNvTVphVXJBdklfdllOY29YVC1pSHp2cE0zQzRvc1JSZUhDcGdrZ2V4N1haZHZ1TnlLSVlRaFpYQ2c0MTlDOFBmbE5sbHB1YzJEWjVmdTMzVXQxT2pyUnZ2RGpSNFlsdDF0VXg2NEVmNS15VW16N0FUUTBDNkV3RVBLQWR0cGc0dWdfY0VPdmk3QVJWZEM2NXEtMF9zX1Bj?oc=5",
@@ -784,6 +847,15 @@
    "summary": "",
    "id": "112bde674185f0",
    "topic": "imoveis"
+  },
+  {
+   "title": "Dívida rural: como proteger máquinas da busca e apreensão",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOLVNTeXlQR1RDZzBRMERmbFBzcmlKVzljc2QweFlrNWI4SHVvVnNSeWxMdHhCZFctdzVsX0JWRE0wazRSV1JTZi1PWlQ2T3hRU2V3N01qTThqT1RiWk1YNlk2dy1INjlhNUl5eDl1c21uZjUxdlphcWVjVWZfNzd1T0hwaWc0V0VDUjZ3bml6MFVJWkpWY3NtZWgzbjhKNDR2Z2Y4WWtsM19GWkk2YnN6NTdRNjI5blh5YS1CdVY0YnlIdjZoc3NHTEx30gHKAUFVX3lxTE5ENzVEdGRDY2lFTGJnS1R5Rmo3MEhzOTNKWExBMFl3NmdCd2lOWUlWR09xbk9Jb3dFZV9NMUx1enpVZmhoYUZVOXlON1NWLXAyREJFMFFkOGpQMkp5VUEzYm80Z2VibnZRT3YxZUgwUWtGazdqdE5xa284SHp6VkdwdF9GbldJUHJra1A2a3d3N0dNV2hBbE9qZEZXakxYV08yaVR1RFltbHRlN1F1YXVORk9ZVmJIcTE4enBOX1pWQ3Q4S2VkZFN2cnc?oc=5",
+   "source": "Campo Grande News",
+   "date": "2026-11-25T08:00:00+00:00",
+   "summary": "",
+   "id": "540ee1f2e8b990",
+   "topic": "garantias"
   },
   {
    "title": "Financiamento de veículos pode saltar para r$ 1,5 trilhão no país",
@@ -1918,78 +1990,6 @@
    "summary": "",
    "id": "913840dd47a236",
    "topic": "trillia"
-  },
-  {
-   "title": "Move Brasil: veja o prazo do financiamento de carros flex, elétricos e híbridos a etanol",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQkFvdVdldVJhQm5PbHlHUUNpekhEY1J3X0trblJXcGoxYVFxT21TeXBlUEk3UE0yQnJ1S05zSTMxZ0FoLTQwTXZvdDhpakdvSVdpejE5SjJ6d0YxOExodVdTeThEdzFTSU5NY3V0S3NQeWktcG8ydWxRRV9oTXJkVHl3c1RoSkR4azRXdFhKY0V1NnVpNWt2YmNQLVpzMW15MnhBRkVhSXBxZw?oc=5",
-   "source": "Fast Company Brasil",
-   "date": "2026-11-05T21:08:31+00:00",
-   "summary": "",
-   "id": "dd8977724369aa",
-   "topic": "veiculos"
-  },
-  {
-   "title": "Bradesco, Itaú e Santander elevam taxas de financiamento imobiliário",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOR2hybEU2RjQ4MDdyaTRwNGJzS25mMEp1MnlOSU1rNm1Rajg1U1gxcVZGVi04R0NabE83eGNQOWZBVXlCdUY3Z2thclRjRUR0b25JOXJDNUZwS05jQUhqeUowdk9MNE5XQ3ZWUkVTMG9DaFFLZFo4YTc2QTNhQkxra2swZTM2Q0dfNTNiRkdvQlNycS03Vnc?oc=5",
-   "source": "boca.com.br",
-   "date": "2026-11-05T18:04:44+00:00",
-   "summary": "",
-   "id": "f4d2284249f9aa",
-   "topic": "imoveis"
-  },
-  {
-   "title": "PF no Maranhão: operação mira fraude em financiamento de veículos",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPc0JlUVRaUE5INVVZTFBaaERoVFM1NWVRWWpaMjFNMWcxNjlSRVM5UlNWMmtwd2p5ZWpFcmJMbXZqbmpPUUt2UHhzdUoxblh6WHM4YW9FbUdodzVfYjBnanlBaFh2Rkowa0xfdVFOY3FIc2dDTHd5QTh2SW1wd2ZXaV8zdGhrLTIwdTNYaS1iVXV2NVVJb2Vob0ZISHFKRk01bFdjX2IxTFZnTmVrN09qSXNhUE1zS3ViZE1WSlN2UQ?oc=5",
-   "source": "Diário de Balsas",
-   "date": "2026-11-05T17:04:00+00:00",
-   "summary": "",
-   "id": "2c19c3699ca9a5",
-   "topic": "veiculos"
-  },
-  {
-   "title": "Polícia Federal combate fraudes em financiamentos de veículos em São Luís",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQWkgyTk5RUWZWNjQ2eVQwSmlROHpFemh5b3hjbzd5dFNoWnlWOElWOVJ5b0lPdS1RZUZvWFhlN0ZKaDJKcEhLTlNrOGdKcjYyOUo3N1NYRjY5QTIzN0lINHBrVmdFMkhDTUJ3Sk1XMG5MT1ZtSWh5QlBIX3NhWlRTaElMSjczVkR1VEVYOTFuckpZYmgwMVFDa0RmSjIwVzd5am1tajB1bEJxZU1faEdlRWlNSUN5TU9yMDViQzVuNWRGNXczWmEyNUpwWFVza1hpT0ZCbnFlS0REWEFKYWd2V3hR0gHwAUFVX3lxTFA2bDNSM3FVbk93RTdYeWRCRms3VzN0TmZqN0pMMjNZUGxmaDlQd1VfMnQxVWZkYlAtT0JlVFJ5MXlRMXFCWnE3SmZCTHlySDNuR2s5S2s3ZkR3WlB1Y1RVcnFNZ3Zobno2VVBMODdOcmRJcFJNXzB4YUZFVGtjZzFqdlk5WVU5QXJfdzBLcTFKck5PSFUwcGw0bGZrSjZReHdJalZUeE5oY2xOZzVLQlEzZFlZMFFleEhzUEJjZ213LS1ZU1RoNk1yeEpxcm9FU3JEWWI3WlY4MmV3X2E5eHZNcjVzcUk3S1pISzRORThpWQ?oc=5",
-   "source": "G1",
-   "date": "2026-11-05T16:07:12+00:00",
-   "summary": "",
-   "id": "72013b151e7c46",
-   "topic": "veiculos"
-  },
-  {
-   "title": "PF faz buscas contra suspeito de fraudes em financiamento de veículos em São Luís",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMTFObTVyb0lUNGNLWFBtaHFnOENObXhWWTZDSThsUnNUMFRDM2RBY2taQ1E2TndvUHE5RkpQYmhlbFd3OWhuM1B6VkluclNOb3JXaXNuS1kzWUNpNV9udWZ6c3huOWhtLXEwMzJrRk9wZ0xaRmRVeXdPVnFwa0s5b3pMSlQxMzRZbXA3Mk9ibGRNV21BY1Fzem1pRHIyV2JsT0dSRUJKUFJzdVYxQ3JraW1ncjU0QQ?oc=5",
-   "source": "Neto Ferreira",
-   "date": "2026-11-05T14:29:00+00:00",
-   "summary": "",
-   "id": "14c83c27dc6756",
-   "topic": "veiculos"
-  },
-  {
-   "title": "PF cumpre mandado em São Luís contra golpe do financiamento de veículos; falso brinde era usado para roubar biometria",
-   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNbXd1aEhiWG5RbndQUkFfbG5zOFZOVzZ5M0ZNQXFoUThZOFZDRS01QlJULV9uQnB3anI3ZEdUSFVDRHJHanBaUFliRTFHS3hVeWl3RkR6aHBnY19LTjREY1ROengybGlRa1lJWGpwTUlveTNreXhOc2FfZk9NdnUyelJsajVRVWtQV1hVVUs2S0dEY1E5aF9sanNUaTBJOC04cF9hMXFXU3dhZzUzdTRtTU9SU0sxLXk2Qlp1T0l1NkJKSUdycmtJQXlSMm1ObnhwQTVUYk8weVpXRExQZkZpaVJWT1M0ZEE1aGxWNWR4NVU?oc=5",
-   "source": "O Imparcial",
-   "date": "2026-11-05T14:21:00+00:00",
-   "summary": "",
-   "id": "477f9e727768c9",
-   "topic": "veiculos"
-  },
-  {
-   "title": "Selic parada em 13,75% não barateia o crédito imobiliário",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZl9NOHRJei1SUVZYNE5FUEQ5RjhrN1VleG8yNFoxZ2h1UTRLclRZVWZWX2pHajFkYjRMT0d0SlJHQXY2ZElCRzdCLVNjR3VxcFlmUGJDcUJVZWhLTEgwRXJackZMLVJteGhiQ3MyVnJnR2U5YXY3cG1wT0ZpUmx3eWtnWjJjckVNQ3NlM2tQZ3dLTXc?oc=5",
-   "source": "SpaceMoney",
-   "date": "2026-11-05T09:19:30+00:00",
-   "summary": "",
-   "id": "e42c374aa1d4d6",
-   "topic": "imoveis"
-  },
-  {
-   "title": "Selic fica em 13,75%, mas não deve baratear o financiamento imobiliário; entenda",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZWNBZnVuRnFjS3Rpb01UVU5ySTExTVVjUnZXR204T3NUall3R2Vab1RDYlFDRUMtWUF2dG1Fa1V2VG5kQnIycExuNDdNdTA5MnZiemxlX0Rjd254TVJ5UHB6QkVBcGRyRE5BSlV5Mk1TVzZzRWxLdUF1bTNkbEgyaG1UQ3lCcU5aY3FzU1FydmFOUC1Wc3NBY1dWOVV4b19CbkxnR0dQckhhZzFYX0ZLWkVFR000YXVzY1Vua0dod9IBxAFBVV95cUxOXy1tN1hsRDhudjBfdlFQNDJwVEVNZ01aTlNfRmozWXNsRFVqd29MRXhfdFJISDRmUHdBeEpXTTh4dTZsYVloUV9Sc1ViS1hNV3pTSEhPXzB5QmpjNEtFNGRfa2FaSElmOFN0RGdNMTZYaFVQbEpLNDJSdkRNUTNRTUlqd2VhNzcyMVpKckZHdVFOOHBEZ0pXdGZLb0R2UTVEVVpPZUllYzhQVlJRTmNMZW5kRW52YkVLYVhTRlBLOWhFSDk0?oc=5",
-   "source": "InfoMoney",
-   "date": "2026-11-05T09:00:00+00:00",
-   "summary": "",
-   "id": "ffa27984d300d2",
-   "topic": "imoveis"
   }
  ],
  "normas": [
@@ -2340,7 +2340,7 @@
    "label": "CDI anualizado",
    "value": "13,65",
    "unit": "% a.a.",
-   "date": "03/12/2026",
+   "date": "04/12/2026",
    "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/telaCvsSelecionarSeries.paint?serie=4389"
   },
   {
