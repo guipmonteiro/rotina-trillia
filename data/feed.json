@@ -1,14 +1,14 @@
 {
- "updatedAt": "2026-12-06T17:48:49.456750+00:00",
- "checkedAt": "2026-12-06T17:48:49.456750+00:00",
+ "updatedAt": "2026-12-07T00:07:01.162389+00:00",
+ "checkedAt": "2026-12-07T00:07:01.162389+00:00",
  "fontes": {
-  "Google Notícias": "ok (+78)",
+  "Google Notícias": "ok (+75)",
   "Banco Central": "ok (+0)",
   "Diário Oficial": "erro: https://www.in.gov.br/consulta/-/buscar/dou?q=gravame&s=todos&exactDate=ano&sortType=0… -> Remote end closed connection without response (+0)",
   "Câmara": "ok (+0)",
   "Senado": "ok (+0)",
   "Atos na imprensa": "ok (+0)",
-  "Banco Central SGS": "ok (6)"
+  "Banco Central SGS": "erro: https://api.bcb.gov.br/dados/serie/bcdata.sgs.226/dados/ultimos/1?formato=json… -> HTTP Error 304: Not Modified"
  },
  "news": [
   {
@@ -2342,14 +2342,6 @@
    "unit": "% a.a.",
    "date": "03/12/2026",
    "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/telaCvsSelecionarSeries.paint?serie=4389"
-  },
-  {
-   "id": "sgs-226",
-   "label": "TR (diária)",
-   "value": "0,1388",
-   "unit": "% a.m.",
-   "date": "03/12/2026",
-   "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/telaCvsSelecionarSeries.paint?serie=226"
   },
   {
    "id": "sgs-20749",
