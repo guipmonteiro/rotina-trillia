@@ -1,16 +1,88 @@
 {
- "updatedAt": "2026-12-07T22:44:58.262068+00:00",
- "checkedAt": "2026-12-07T22:44:58.262068+00:00",
+ "updatedAt": "2026-12-08T21:17:37.246139+00:00",
+ "checkedAt": "2026-12-08T21:17:37.246139+00:00",
  "fontes": {
-  "Google Notícias": "ok (+80)",
+  "Google Notícias": "ok (+86)",
   "Banco Central": "ok (+0)",
   "Diário Oficial": "erro: https://www.in.gov.br/consulta/-/buscar/dou?q=gravame&s=todos&exactDate=ano&sortType=0… -> Remote end closed connection without response (+0)",
   "Câmara": "ok (+0)",
   "Senado": "ok (+0)",
   "Atos na imprensa": "ok (+0)",
-  "Banco Central SGS": "erro: https://api.bcb.gov.br/dados/serie/bcdata.sgs.226/dados/ultimos/1?formato=json… -> HTTP Error 304: Not Modified"
+  "Banco Central SGS": "ok (6)"
  },
  "news": [
+  {
+   "title": "Imposto sobre LCI pode criar novo obstáculo para quem planeja comprar um imóvel",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOYV9EQ1liRS1ubDVzSU1VN2F2S2FVM2dXVFludUkzM2tJelFKdENJVl9xTjk3czVxT3JBUkNXNnhIZkdtdlBJQVdfdURTcWFrRW9zQ0hjQldqdVpSTUR4RV9QNk1xNjctcFBwcEk5TWU3YjExLTdZS2J5TU9GRWw4QXRHQkRjZE52bW8xdmJSVFFaRmVlcnQ0VnZFYjNmR3lYcEh2SXdvdEhYaFZDQXhjb3E1TWFDR3hIdi1pbFVTMzliYWtDa3EzNVliNjhWV08zcTJZ0gHYAUFVX3lxTE1aYVdrYU1tQ3JOQi10WW1CRjlCNHlXMlg1dFU3bkw0b3NkZjQySUFpVC11R2dVTFdCTW8zWV9tWTNjeTc4VG80QkQtWktldC1oalc2TUpaX0VabjFvMmI3UVV5ajA2RkRhaExScTF4MWZ1SWR3RXBkakNqeFBRcWhJdVhFT0lxczlVVEk3LXZpX0xuY1pKa2FDQjF0S25PMHo1RDFDRlRJbTI1REdTbDFoUUhzajQxV1dzc192eUhCSjZrekQ4RWJOQ2Q5Y0NmckFHZm94cmN2QQ?oc=5",
+   "source": "Estadão",
+   "date": "2026-12-08T18:26:41+00:00",
+   "summary": "",
+   "id": "b8e84eca395d1e",
+   "topic": "imoveis"
+  },
+  {
+   "title": "Família termina de pagar o apartamento à construtora e descobre que a hipoteca que a empresa deu ao banco não vale contra o comprador, pela Súmula 308 do STJ",
+   "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxPUjlDcG43U0hxdWJIdkE5X1d2dEsyZW9xMXFvSVVsSjZvTC12ZjZKaWdtQ1F6UmE0YUNzTncwRllaNHZOYTRvRVZ1S1gycDNVeVVUVW1McWZlaDNoaXNLNklvSWJNbmM3YjV3V2ttV0Nyc2kxelpYWXJWS3F1REM5ZmZaVEFxai1XbTgxWTNQcFNORGppQWRwTEliMGNHUnFKUzNFclJuSDRWbTRBTjlZc2ZrX1lmdENNakNSaTFEN1ZsSUJxUDZ1LVRvVkxaSThSTVVuLWpnc3M2d1dQeDJfSF9ETWdHZElFS3FtNEtqUW5fb1V6Z044bGxuUGRJMFdlV2RrWEdISHFNUTVJVzdzdGN3bmhjM2g4bjBTUWQySXh0YnRtUnUtOEE4VjV2bTlk?oc=5",
+   "source": "O Antagonista",
+   "date": "2026-12-08T15:13:00+00:00",
+   "summary": "",
+   "id": "069fd316481efb",
+   "topic": "garantias"
+  },
+  {
+   "title": "O VPBank firmou parceria com a Ford Vietnam, oferecendo incentivos para financiamento de veículos com taxa de juros de 6,9%.",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNXBmbzRpQTN0dGVXdXpvcGRCdV9XbnhyZzl6cHZmMW5aOWRkdXVEZEtsaTRial9pZWF1NU9zenV6bkE3aWFQdkREV3g2VVlqYXhNZTZsN3Y1a2w0TVB1VTFnX1hKZy1Yb2phX1dKWDFJckhNSFh3LXZUZmxMSzJObDdFTDV1dWh0VGx3S1dn?oc=5",
+   "source": "Vietnam.vn",
+   "date": "2026-12-08T14:16:37+00:00",
+   "summary": "",
+   "id": "207cb4ba7796e3",
+   "topic": "veiculos"
+  },
+  {
+   "title": "Imposto sobre LCI pode elevar juros do financiamento imobiliário",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOb205cEoyTVlUWW9zbm41SjR5XzNESXBBYTFQX19uUXZBRHNCWk9SVVhjUDc1SWFuY2czbFpleXAtWUwydE1Rcmw5NG96NnBnTVFBeHZsS2Z2TUlUNndQa2w5aDFVMVVNZzVITGo2cUpyQ1dvWmdpQTZ0ZUxVUmdFZ1gyTEFQMlJ1bGJBbThsRDRqOEowMlh1MnJHUHBObnRjSWfSAacBQVVfeXFMTTVYa1VtZTVHNFZTWjNORkxmRzI3UU9wWDF2cWhPYnlFLV9HcnhDckIxdzBJa0dBaFJqZHdQRldYQWRuRnAwczBONmtoUVpjd0F1UEZMQ2NXdGNydF9jWEJVSldzUjUxQzdpZmtJc0IwZ0ZuLU9HNUMtVDNmbVJPNWxtSTRuZUVpTW1vNWUyOXRsNHJhNzB3a1ZTT2tQODQxbVlXdXVNX0k?oc=5",
+   "source": "InvestNews",
+   "date": "2026-12-08T11:50:58+00:00",
+   "summary": "",
+   "id": "6143614fb23a14",
+   "topic": "imoveis"
+  },
+  {
+   "title": "CashMe oferece capital de giro com garantia de imóvel a MEIs",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTWtTZFVEVk5MelZhcUlQQVFNZWRYVmF3dU1FT2VZdUppeFhVREZQS0dydFBIQlo0aklhQ0hWYjU0eEtneTJTU0pLazJ6eENFRmliYTRxSW5EMjdRcWwxaGR6bmpPUG9BRFJNSlI1QXc5a0E0RlM3MFhLWWNoVk1ydHJIMzE5andpNVp5anRB?oc=5",
+   "source": "Let's Money",
+   "date": "2026-12-08T10:48:29+00:00",
+   "summary": "",
+   "id": "88d71b5c120f8b",
+   "topic": "imoveis"
+  },
+  {
+   "title": "Cortes da Selic não chegam ao financiamento imobiliário: juros seguem perto de 10,7% ao ano",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMEhCRGJ2VDlrZ1VlUDFSYnZJbUhsbDdhZjI1bVBOX3V3cG1SYWRlZF8zSUdiaTc2UW85OGFZVm9mLTBmSVBrSkJDamNPMmxVV3FlY2VFUHhmUExoY2EtX2pmZG5haDBVREVVQXREQnM0TjhVNEItdHprc01maXY0Mg?oc=5",
+   "source": "portas.com.br",
+   "date": "2026-12-08T09:00:00+00:00",
+   "summary": "",
+   "id": "d99e8842e7ac56",
+   "topic": "imoveis"
+  },
+  {
+   "title": "Taxação de LCIs pode afetar fonte complementar de funding e encarecer crédito imobiliário, diz Abecip",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOTktCeGNpWUpYYUstek1aSkdUZXJtMGtJS1hmLUZuei1TXzc1c19RZkxQTE80SllmcWhJTzlwNGNCWGNGdnFEZFQ2TXFJNmFGT2VNem5ndktMU1RiWHZ5dTRJMV8yZW9kOVloMUx2TFNKcWVRQWZpUmpFTWk2MUhVaFQyeTNaZ3UxUTBMLTlpRHRGNExEUXNRRzlqT2ZBTTROdzNPVnFEUHhCMU1ZRHNsS1Bwd2tkeF8xYU42QUZjcWUyYXhETm5tSzZKTzFYOFUyemFTWk83UHcwUEpnU05Ta3VMZHFFXy0yRWfSAfgBQVVfeXFMT05pYVNsS21zSGE5VlVnYTVTSVZxLWV5WVdqNFBucjBOX0VTUEZKOHpLUUNIMVRRVnRXcGZGa0gzaXl5VlJHeV9EX18wZktzZE5aQzczOGtjUmF4Tm5zeTJPUXlsVXdwbWpKa09sUkhVWDZBT1Z6bnlSb0JSNzVDQXptR0ZQUVVFYjFhS2NRUkxZcW1OVTdISHJ0d0oydW5XZXp3LVVSQnA2LUstRVRLUGFWVzdzX21yZnQxOTdUQTlxR1FQX0QzbjRsRGpCdzNUVl9FMVZQUTM0U2VSR2w3UWZmdlhOQThNajNQZ09TM09oSTV3ZFVhMkE?oc=5",
+   "source": "Valor Econômico",
+   "date": "2026-12-07T22:41:57+00:00",
+   "summary": "",
+   "id": "6ebb5ba02bd6e8",
+   "topic": "imoveis"
+  },
+  {
+   "title": "Governo prepara cobrança de IOF sobre títulos isentos, como LCI e LCA",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVnkyMFpWOU10SlZXVkthWFVjZ0RDMUl2N2RSdzFhdUdUUUlwMjI0U1NOZV9UTEZENEhxSS05MjVXVjFvTDlxQnBDLWUtU2JvY0tmdkNSRWtYVFRZWDRLUHlpaVB1ekJSN05VbVF6bktub2RzSmVEaVZMVDJqbHZfYjVrM0dyOXd0cFVzRTBSNV9mTkRPZmZoS0JDeHpqb0MtZUxyd09kVHVkb2JheXJBN0FuRi1ocnl4X0FSblZvaW1jZUtx?oc=5",
+   "source": "Agência Brasil",
+   "date": "2026-12-07T20:49:00+00:00",
+   "summary": "",
+   "id": "9195c3ba48911d",
+   "topic": "imoveis"
+  },
   {
    "title": "Financiamento de veículos cresce 114% no interior de MT em um ano",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUWVCbk9pZE1Cc3hoMUtESTQ5YjlRREsyaFRyUWc3SGJiV1RrUGVpOFhJQjZoQnVCMDRiZ29rQzdPaWszVG9mdjZ5WmF0azhLdEZmdk82UDgtZDEzSDVJaWxRU2JlYTBjM1VOMTdWTkY4eC1weW15VUpxZ0hmbWJCQl8ySEN2TXNmWkNrc0xfNENvZERabER1a214eXo1Njhrd3R1SEVWdlVoUDNlU0E?oc=5",
@@ -1918,78 +1990,6 @@
    "summary": "",
    "id": "72d680736d66c1",
    "topic": "imoveis"
-  },
-  {
-   "title": "Em meio à restrição das fontes tradicionais de financiamento imobiliário, a Cy Capital, gestora de investimentos imobiliários do grupo Cyrela, acaba de concluir a captação de R$ 165 milhões na segunda emissão de cotas do Cyrela Hedge Fund (CYHF11). C",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBiOFVSb3hrNFRSTUZmYmtoMS1VV1FKemV1UUFIMU8wbGlCd01pZkUzNUdYeTY2d2tQTHdvemk1WHF3Y0d5ai1heXYwdU5FTlUyQUE?oc=5",
-   "source": "Instagram",
-   "date": "2026-11-06T13:27:23+00:00",
-   "summary": "",
-   "id": "8b42fad08c7239",
-   "topic": "imoveis"
-  },
-  {
-   "title": "Gestora da Cyrela se aproxima de R$ 1,5 bi no crédito imobiliário",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcXQ2MTB5RnJGdTFYRE91TGdHZTNDMWFrZ1NmYTRJWjE0eHJtNmwyYld1QnJIWlItN1dCYjR4LUJVSmpDVlZSWmZlUkp5THpwMmxtRG55MTFYS29IMUxSUkg3a25MQ015Z081Z2tWOU5XeVFJdlpUSlJmbC1DSW03UjEyR3NlNk9pWU9nSXAwWkNHV3pjZllTLWZvSHhFQUgxc25lYmZrblkwd2NBZnBVc1FUWdIBwgFBVV95cUxPNHFleXNWQkpkZ2hQdUhma3hRWXlsSUxJdEZuZFJNYnFVeU82dkEwWXNlVWtpTkpaSjI3RlFHX0tFSGlxendYSnNXczBWMDVyQnMyQlR2MlpjRldsOXMyVU5mczR6Zmw5Mnl4V2I2ZzlXVHdrQTkyalYxNkJnenF0YTNZbXh3U2V1a2l5dTltLWNJeGpDUW1oYXhzVVlmVzhKRTM4WWRfWTNOZlFJNUx1UGVZamFfWDA3MzdHczZOcHlZdw?oc=5",
-   "source": "Pipeline",
-   "date": "2026-11-06T13:12:22+00:00",
-   "summary": "",
-   "id": "e23cc91e3f0f24",
-   "topic": "imoveis"
-  },
-  {
-   "title": "VÍDEO: Golpe do falso presente usa fotos do rosto de vítimas para conseguir financiamentos de veículos",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxON3ZCdFZOS2tSMUkyb3dPWnlaM0lxdWlYTmo3bVVCZzE1RkVCZjFUb3JyaU5nTWQxVG5HNGZrdUs2MEl2R3J0RDhsMFZBV2RDdGhraGJmNmlHYk9aZUpaZ3pVWWJKRk9nNERWTlg1MGVyMjdLREVaM0lXcGFSdGJKNXd0MW5halczS3BYdllPUjlwYWZTQ3V1bWp6bUl0ckF3dGMyQXl6Ml81SEdHSENSTy1LbTZHVlpYUHpEVHM1Zlp1NFlQNUgyWG1QdE1ZUQ?oc=5",
-   "source": "Por Dentro de Tudo",
-   "date": "2026-11-06T13:05:00+00:00",
-   "summary": "",
-   "id": "b808c7e0995b64",
-   "topic": "veiculos"
-  },
-  {
-   "title": "Financiamento imobiliário em 2026: como usar o FGTS na compra da casa",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOa3YwVnAxQTFDLTRYb0E1ZW1HdVBDclplLWNuc3BMVF9ZZ1p0YjNJYkEzcl8weEI0VVlnRWI4UmdzcnhwY0NZRnROc0RwOGdDVXpPMVpHblhHbDhySWFnVW9kVGZJVE5OSVBubjhUal9YVmhsc09fNEk3R3JhNmhrTThITVBWRWFZTzhtRVk0WjRCZjNRSkVjcm1TVGM3WDFIZml1ZWo3dmVFNjQ?oc=5",
-   "source": "Mix Vale",
-   "date": "2026-11-06T12:32:33+00:00",
-   "summary": "",
-   "id": "ca53831780ffac",
-   "topic": "imoveis"
-  },
-  {
-   "title": "FIIs avançam e poupança perde espaço no crédito imobiliário",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPc2x1cXZ2SUE0OF9mZ3h1M19sUUREeU5PbTZId2U4S3R3SzBGdk5BdVhoSTZnQVpSZzkzVUpPX2tNTjB3UjNYbnJKTDNnM09ja0VVaEJfalAxVTJxRU05cVAyMDV1WjlfdXRkM3dBRHpGREVycTdNc1JBTDQ4bzRkRWxicF9vaXF3VW1nQTA1NkxmMmlMdDk0RWtzZnVrVG0wSktTZXlqeXY1anVMT3c?oc=5",
-   "source": "SpaceMoney",
-   "date": "2026-11-06T08:19:16+00:00",
-   "summary": "",
-   "id": "8815b76e3ecc4f",
-   "topic": "imoveis"
-  },
-  {
-   "title": "Quem financia os imóveis do Brasil? FIIs e CRIs avançam; poupança perde terreno",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUktiVjlrQV9GMlZpYnRwd2F6cUx0MGFSTlk1b3hvTVVfbUJEY2VWdnN6MENKSWtVazMtUFBPczBwU21XendTMjJHU2JVeVdteXhJN0Q0OUs1eGlxUFNabHFRYU1VZnZReWItZlhjOXplOXBxZVBibEFuelctSzI4eVY2dFZycFRfV3VNZTBhZmMtZlJjXzYwNFl3QmMxYzNFZVJrOVUxbUlhSFFVNEF6U3ZrbnI3dUotUzEwX05B0gHDAUFVX3lxTE1VMlM4aS1MbW94SDBMVmJ2dlZleElQcTFSYk5fSVNzVFBZdUhhYVhxMklvVDEwU3FNUlA0WnEzbFhWdENKcmp2TndrbVBBZXgxM2p4VkRQamwzeHNjcWEtZ3NjYV92UjJUakF6NTU1LWljcUNRbnVCRHFacTZnV2tSLUVxTlpGdjlXa0VhQ25GcXo1OG9YbXJoWmEzVDNDbU9WY19QMXRfazl4M2l4dWNTUzNGZmxZamI3Q2pQUzBETEgzSQ?oc=5",
-   "source": "InfoMoney",
-   "date": "2026-11-06T08:01:00+00:00",
-   "summary": "",
-   "id": "eed71395c697fd",
-   "topic": "imoveis"
-  },
-  {
-   "title": "Em parceria com a Bamaq, GWM lança consórcio 100% digital",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaU12UkUtZF92bllJd2NMY0hiU1JzTFFJMnJjQzBJd2E4VHhrZFlzVkk1R3VwTzZsaHBWd2pWM1pDYTNyM2pPYS1qNEJFV1d3SGE4ZWVhQWJwV3oyeHc1TmlpQktiZVdjenlRbElHRzZ5ME10VjdkZXlvQVNBZmtGbDA0R2tWSU5QLTFwdmZqX2Fta19ETnNPWDNTNkNmNURJdXhfQWZnUdIBpwFBVV95cUxNaU12UkUtZF92bllJd2NMY0hiU1JzTFFJMnJjQzBJd2E4VHhrZFlzVkk1R3VwTzZsaHBWd2pWM1pDYTNyM2pPYS1qNEJFV1d3SGE4ZWVhQWJwV3oyeHc1TmlpQktiZVdjenlRbElHRzZ5ME10VjdkZXlvQVNBZmtGbDA0R2tWSU5QLTFwdmZqX2Fta19ETnNPWDNTNkNmNURJdXhfQWZnUQ?oc=5",
-   "source": "AutoIndústria",
-   "date": "2026-11-05T23:11:56+00:00",
-   "summary": "",
-   "id": "623748dec591dd",
-   "topic": "veiculos"
-  },
-  {
-   "title": "Trillia apresenta soluções de inteligência analítica da B3 para subscrição e precificação no mercado de seguros",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPMXVQemxzbzA5dWlrUVgyTEhoM25VcHh3dWhOczNrdjVfaHljbk92bVFQS29PRDg0Y0FDZllaMVFhWVItaENBc1FaZXV6VVBNcFVLSUtqM3pma3BZa3RtcFowSnpyN0I5TXhiUDJ2eGwtY2dLZ2RnUnUxUWFSYVBfSHFPT19tZzczRk9PM1preC1HcVBzbDB1bno3WHdJTnZyUDNaY0lXSzRxQWUwNUFueVlxbXFYeVFPQVJwcEdOVVFUdm84RFdSR3hmZnlTM01wWFZqd0hveE4xZw?oc=5",
-   "source": "Brasil Inovador",
-   "date": "2026-11-05T21:25:05+00:00",
-   "summary": "",
-   "id": "913840dd47a236",
-   "topic": "trillia"
   }
  ],
  "normas": [
@@ -2340,8 +2340,16 @@
    "label": "CDI anualizado",
    "value": "13,65",
    "unit": "% a.a.",
-   "date": "04/12/2026",
+   "date": "07/12/2026",
    "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/telaCvsSelecionarSeries.paint?serie=4389"
+  },
+  {
+   "id": "sgs-226",
+   "label": "TR (diária)",
+   "value": "0,1689",
+   "unit": "% a.m.",
+   "date": "07/12/2026",
+   "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/telaCvsSelecionarSeries.paint?serie=226"
   },
   {
    "id": "sgs-20749",
