@@ -1,8 +1,8 @@
 {
- "updatedAt": "2026-12-09T23:59:53.679444+00:00",
- "checkedAt": "2026-12-09T23:59:53.679444+00:00",
+ "updatedAt": "2026-12-11T02:32:03.765251+00:00",
+ "checkedAt": "2026-12-11T02:32:03.765251+00:00",
  "fontes": {
-  "Google Notícias": "ok (+86)",
+  "Google Notícias": "erro parcial: https://news.google.com/rss/search?q=financiamento+de+ve%C3%ADculos+when%3A45d&hl=pt-BR&gl… -> HTTP Error 429: Too Many Requests",
   "Banco Central": "ok (+0)",
   "Diário Oficial": "erro: https://www.in.gov.br/consulta/-/buscar/dou?q=gravame&s=todos&exactDate=ano&sortType=0… -> Remote end closed connection without response (+0)",
   "Câmara": "ok (+0)",
@@ -11,6 +11,78 @@
   "Banco Central SGS": "ok (6)"
  },
  "news": [
+  {
+   "title": "Poupança imobiliária perde R$ 10,9 bilhões em novembro e registra pior resultado em 32 anos",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPLXZYa04wZEZraWRnbDYta1pCNnhoUXJnNHUyN19uMmVXSWRMRzVRWU1QMkdEd3c2SUwtak1VMmFFMERTYWJWalFUbTh2cWF1V2VVSlRIdTNhRUZWeTBkQmRqWmRGV2lWNzZubVB3blRQRmNSUjRhY2JVUzNUR3BLUmxjYTVYU2tDdldFdmZkNlVJYWJWZ0NLMWhwX3JjOHdwTkNpcmtST01GUFNyUnZ3aFdhTkFqUXJyTVcxakx3?oc=5",
+   "source": "Paraíba Business",
+   "date": "2026-12-10T23:00:00+00:00",
+   "summary": "",
+   "id": "8ef35d0c6a33e8",
+   "topic": "imoveis"
+  },
+  {
+   "title": "Família atrasa parcelas do financiamento da casa e descobre que, na alienação fiduciária, o banco pode retomar o imóvel sem processo judicial",
+   "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPeG9BbXU4VnpoU1huSUhTZnFaR2FqWUtrRk5EUEFWSERhQUxmREdUUDF5NGZBQndxV1NhZGhmbjhfdC1ZWWFscGlzRk14c1ZrVG9oYk9FNGkzVFVUY2NOOXFQekxaa2ZJVmdsMjE5bnBSbEhSaGxnU1BnSUs5dWlzYlNOTFVxY2tZYkhZZ1pZdW9GeTV5SWJraEd6c19teDY4VUpjcGVyc2wyVzRfcks2OGxzMVFndEdsVVdoenhXalk2ZlMyTlZyWExXdGZzVHBYcTBhcDhTLVJkU2VBOE1Sd2VER2NDM3loZDhFY09OdFRlOGN3THVKY3ptdDlWVzBrTDZBZTVSWWNIZXVMWWg3UVVNWUN5UkVQeVE?oc=5",
+   "source": "O Antagonista",
+   "date": "2026-12-10T19:03:00+00:00",
+   "summary": "",
+   "id": "d3764df164610c",
+   "topic": "imoveis"
+  },
+  {
+   "title": "Cobrança de IOF em LCI tira 1,4 mi do mercado, projeta Abrainc",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVmtDci11TjYtUmZGaVlCWUJzcXp3NHV6R1V4NVdZNEw1M1ZzbFBDNng2c2tQQVYta0VtdlpmenVVbDIydXZVazBmRXBHLWViVHBuNHgyMFpLU1VpYkh6dUx5TjQ3NWRyUnN3Z3d5MkNsTlVyTkt0b2JrYW1RM0pDd0R5MnhDZHBBWTlQQlQtRHNJandrVDl2YXBmcHpxcmlOc0FfZjltZk15Nmlrb01CYXE1NA?oc=5",
+   "source": "CNN Brasil",
+   "date": "2026-12-10T16:52:03+00:00",
+   "summary": "",
+   "id": "4569a66a748bc2",
+   "topic": "imoveis"
+  },
+  {
+   "title": "Troca de dívida cara por crédito com garantia vale a pena? Especialista explica como calcular essa decisão",
+   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQdFNuc0hueFZyY2gtZzZOVTRrU01qMS1CQndaSmx5bWdnVjJFUXBvRmNleml4ZXZ2R2UzUlBQaTRYTDVPWmdTUzFtMW9YNXNkbGhRYTdxU2JPUFM3bkppaVJ2azBNVll0R1ZEUEJ5TWM0MU4yNjk1NVFpdjJ5NDl1R19TNVdPNHozTTNkVnQzQm1SX1R0UDNJalBTQ2JrYjZYS2J3bUVDbGxHMlB5LVh2YXZPcUR4TEJwUl9JMXBvY2NoenRmSkhQNlJjRGFkcFU5Mzl2UXRoZDVkelp6MEJqWlJybVFRZjJZYzVsU3dxQjdFWHJOS2VvM1NieTdQVXYyaUZjSA?oc=5",
+   "source": "Estadão Blue Studio",
+   "date": "2026-12-10T16:22:52+00:00",
+   "summary": "",
+   "id": "ce2f28af016a48",
+   "topic": "garantias"
+  },
+  {
+   "title": "Selic em 13,75% de novo: o financiamento imobiliário pode ficar mais barato?",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQN1pBaVBCUFFBN1ZodUswdnJSYWNFMktuMUdsdmZ2Q0VuR0V6ODg0Y2U3MVk5SlAtTkRWYmFKR2k5cXZjMWJlTHFIZVRfYmpqMUZ2SWQ0MEk4eTlfUjVxSWladk9Qd0s2bVNzWUgyNDVDZF8zMTVSVENRWVpyaGhSUUYtNG90LUpqRmtYVDFDM1dOTm8xRngzVHY0LTV4NDQxaG5waER3WVJYcDJLWEgwZ9IBtgFBVV95cUxOVWdhOGVSZTM2Z1paZ1VGblFuU3d1X3pYNGhlcWo1bHc2VGlfY2dRaC1meXV3Ui1VT3l4aUFUZ3RiN3NaVGs5WU5zR0dJMVF3YnllT01vZFFEbU4xSU9GbndIdG8xTnRsZU0wRlgyVGkzeUkxYVFMSUlLNEZfbU5vRjd0TnJ6ZEVhRHFGaUFUdUNCV2p0U3ZYb0VlUHB6dVc5bld2VzdmbVdxVVZVNHl4cWFRQmVSQQ?oc=5",
+   "source": "InfoMoney",
+   "date": "2026-12-10T15:34:02+00:00",
+   "summary": "",
+   "id": "78f2202e6b9505",
+   "topic": "imoveis"
+  },
+  {
+   "title": "BC divulga Relatório de Poupança de novembro",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOY3J3TGM2X0VlRlJNbHZlUURnUGItUGJEVzZSRkVwU1RyVVZHaC1DbG5KYnlQOG1NSWV3MjlzSmtVRUpMVmllMEpkS1B4dWMxYVNsLTNfS29VU2VGMk1LX3VPR2dWTEYwY29ERTNJUmdRRFlac01rRkVPc0ljaTJMWHR4d25QNnd5R1Bv?oc=5",
+   "source": "Let's Money",
+   "date": "2026-12-10T11:02:30+00:00",
+   "summary": "",
+   "id": "7900dbcf905e4d",
+   "topic": "imoveis"
+  },
+  {
+   "title": "Minha Casa, Minha Vida: Abrainc discute nova faixa para imóveis de até R$ 1,4 milhão",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOeE1XT3Rpb2JVc1h6ZkRRMHhZaWRlZFVjOVRMZ0lOY2lrakRLOXlKVXZPRFdmbkx2eG1TYnUzbDFNZERDMGItVEh2TUR6eTNfWTNRNVV6eW5xWmowYm95LVN2bG9KeTlOZUtVTHlYc1BuQUNzX3kzM1dzUWtKU00tY2ZkblpncDk4ajJCRVlFN1VlUkY5NlV3LXJ5Tk5nN2JmS0tsNGRkb0w5WU50U2VfY2MzamJzeVBxTTZR0gHAAUFVX3lxTE5FUnVtSFJ1V3ZRY09wVmV0cm1iN0JiZGJfZFVLdlVqY1hodzVyUHEtS1ZEOGdLUHZqVlBnYUVWdnlJSHpZODhKVlQ0QlBQeXlkYXVCLWdWSm5LMlllb1dmeFlfckMyM0REUzZpV1hNS1g3eEk0bS1Sam9TdW1JeFRQZ2I5alpYaDgwMEZvZUR6ZFJJZ3ZXU3MzWkd5Nm1zNENoLVo1LVRiS200ZWhidlBBcmZNcnZiR1pvYUdsdy1jMg?oc=5",
+   "source": "InfoMoney",
+   "date": "2026-12-10T08:00:00+00:00",
+   "summary": "",
+   "id": "0508bef0f915cf",
+   "topic": "imoveis"
+  },
+  {
+   "title": "Banco Central registra saque líquido de R$ 14,74 bilhões na poupança em novembro de 2026",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQ1pyVmtyV1FEWV9xSHVxWm5LMzM0N196TWJMTWtIdVhLalJHWElXQ1FCbVZTdUNlLTlPN0hLNTItSm5qOS1Xbm5TanpEMGotR0FKZU9QLXd1cUUyS1BBSlZZS04yUHZGdUVTY1RZczhVbEkydmE5X3NmdFR0amF5UGhiYXdPUHhaMjBBdWhjYW8xclgwUE8yXzhjNU9xc1VwQ3Z4N1hLQWl6TjdIWWJoVEMwRWN3MHVS?oc=5",
+   "source": "Brasil Inovador",
+   "date": "2026-12-09T23:38:40+00:00",
+   "summary": "",
+   "id": "e93afe42a8015d",
+   "topic": "imoveis"
+  },
   {
    "title": "Poupança do crédito imobiliário tem retirada líquida recorde de R$ 10,9 bilhões em novembro",
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOV0daY1ctWFd0WUVlUE83RV9WcjkxTWlEbTYtTERYd2RhUlIwMHU5cDdQQmdmaFBkM09MaEtmaHFnQnJlNV84MTBSbmlTZERjQmswOE1Pc2FIT0V6aVFTMXhzNXI0TS1TRlNBYUZJNk9GMmw3amhCV2phVUh2TDVranJGZTVHS0kzUHhF?oc=5",
@@ -21,12 +93,12 @@
    "topic": "imoveis"
   },
   {
-   "title": "Poupança perde R$ 14,74 bilhões em novembro e registra pior resultado para o mês desde 1995",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5QNHNzbXNvZlZxZU1sdjFWTE5zdV8wVDdSTDRpdUJQeURIVWVFbjRVb21hcFF4b2ktTEJfTHl5YkZ6UXdVQ2dsME9PYzVpaGR0MVg2bFVnMldaOGh5bWp0VkVQYVFSTF9aczFuMVFwNGxDWFk0c1VB?oc=5",
-   "source": "Gazeta Mercantil",
-   "date": "2026-12-09T21:53:47+00:00",
+   "title": "Com R$ 146 bilhões em crédito imobiliário, mercado vai ganhar plataforma nacional para análise de preços e negociações",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOblctX2I0bFR1ZFY1V3c0MHJ3UXhTbTF2Wms0VnF5dnU3OUU4OXNfMHNWaEFxVUY1cl8wc3FDYmZpdlRhOXV5Y1NmLW05RlE4OHQ2NVd0Y05qby1JczVVOFVEUVl4RXlMaFYwaHR5Y3BaNklYRHMyZXVKdTF2QUNMNi1na08yVElfeUdDNWNhSjFmT3lMNFdCLU9taVBJSzBEbWU2WUZEcy1vYS13MURUcVcydlpBZkhjMjZGd3FHQ0ZRUDJOZGZnLWphSlZKTlZzeGdGVC1oQ3VRTXpWY184?oc=5",
+   "source": "AmazoniaPress",
+   "date": "2026-12-09T20:53:16+00:00",
    "summary": "",
-   "id": "dfb0426b120780",
+   "id": "0e2768fc549725",
    "topic": "imoveis"
   },
   {
@@ -46,15 +118,6 @@
    "summary": "",
    "id": "98492d50da9569",
    "topic": "veiculos"
-  },
-  {
-   "title": "Crédito imobiliário cresce 30% e mercado vai ganhar plataforma nacional de dados",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZWNqenZ0OHdLc1ZLc05Sa29fYnc1d3FiV1pCMjdIOW5CUHhCZlRWdXB3dklvNmlCdG1ZQjlGcDYzdGNhT0hjamlQNHhONHpWWUF1VG9kckRwY1VNOUZHcXF2TURqbV9CWHZ6NFlUTTNIUXNmZVN6QkdmRVBKYnpQSGRtd2NxU3VqZFk3SHpaT2pka3RydFJzWFh6NVZscWlfdFJraDBOcWF5bmhUNVZFNnlZRHQ0b0Z2REZ5bzlCdWQ?oc=5",
-   "source": "bra1.com.br",
-   "date": "2026-12-09T13:02:13+00:00",
-   "summary": "",
-   "id": "ca8aa8e6fac866",
-   "topic": "imoveis"
   },
   {
    "title": "Carro financiado: o que é gravame e como verificar antes de comprar",
@@ -216,6 +279,15 @@
    "date": "2026-12-07T08:14:00+00:00",
    "summary": "",
    "id": "71e654ce0584cb",
+   "topic": "imoveis"
+  },
+  {
+   "title": "O crédito imobiliário vive de uma poupança que está sangrando",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWVRvQTJRdUJXN2hYb2R1SHZSUC0taWRfdFJlc1hBQTJmVlNIOGRueWVUX2NZcjRzcWstSXBNUEtXX0RQSW1mTkMtQVZFTWtnTmowRmdWZkNjTEk2RFRVemVCM21uT011Wm5IYjZsWlJ4dm45Q3g1eGlqR1RpRTVSZUcxaHlsUG9KaEowTDFfbE0?oc=5",
+   "source": "Acionista.com.br",
+   "date": "2026-12-07T08:00:00+00:00",
+   "summary": "",
+   "id": "1c8d50838a3881",
    "topic": "imoveis"
   },
   {
@@ -1918,78 +1990,6 @@
    "summary": "",
    "id": "456fa0e696358c",
    "topic": "imoveis"
-  },
-  {
-   "title": "Com crédito privado mais caro, Riva, da Direcional, deve priorizar Minha Casa, Minha Vida",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeUVZSzBNMklJWkRnaFlfTm8tVzJ4LVRobUx3dE9qM2MzZ2FoX3lhNW5XMWNQWUJQYXFqOVJPMzBiTTRMZHE0NjFraDQ4T0ZwVENoZmJWcS1sVEIwUFZON2pxMWtlVzdWU0diRExoWWlBUUlUblVGMnI3S3RKRjEzQy1BVFdCYmVjRl94Qk14cURBTUZDS2RPZUhDRHNVQXBRckpNNVliREJ6LTlRN0c4cDNwaE5QYjhMYjVqUjAyU0lTdw?oc=5",
-   "source": "Exame",
-   "date": "2026-11-10T15:47:50+00:00",
-   "summary": "",
-   "id": "cdfdd5b8c2947b",
-   "topic": "imoveis"
-  },
-  {
-   "title": "Manutenção da Selic não reverte alta dos juros do crédito imobiliário",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQejdNMDQ2QTRNS0lWYTc3N0l3Ykd1QU82MDBGWDdhc0RFcDNjWkc3U3R1UFo4NWlSaUJDQ0NFWU5BU3oxUVk1Y1Z0VXZLVEo2dkJLckxkRHhSWHFVUGRJTFI4Ui1ULWxsN2l3VlhfWkMxUG42YUwzUDVLV0tFUlZSMGNHUXl6RGYtS05ranN0aE1uUG9ISEdvczV2aTZOd0s3V05BVEVzSHZWUDBkajllemxERjJURFE?oc=5",
-   "source": "Imobi Report",
-   "date": "2026-11-10T14:19:36+00:00",
-   "summary": "",
-   "id": "126d90d429cd92",
-   "topic": "imoveis"
-  },
-  {
-   "title": "Alienação fiduciária de imóvel rural exige cautela e pode ameaçar patrimônio familiar, alerta advogado",
-   "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOZzNNVUU3MkhoU0xocU9ZYkExNEtpNTNHX3phb09QcFNuSVlrTEtXSTRWcC1VWG5oRFJLdW1GS1lES3diT2p6S1UxeVlaRmJQNEc5MVpwd2pXallpbFFyNHpQRldrRDZyRy1qMGhEUksyWXpwcnhadXFJVmltLVE0UF9tX1dXaWlaUkM1UkxzOUpGYTNzMklmVTBNS2RzcVZDN3pxZVdYR2Z1V2gzNEEybEp6cnp3dWZlYVZ5dWFRRmR3cWVMcW9fMlI1ejhvLXZUVEJhLThwX1gyZDRMZWIxN2NyeGxzS1Q4VVNHRUhNU2ZPMmE0N1V0M1lOb1VJZlJoSEU3UTVMNEdRSUsybGlUbw?oc=5",
-   "source": "Portal do Agronegócio",
-   "date": "2026-11-10T13:35:00+00:00",
-   "summary": "",
-   "id": "65266df0477b6a",
-   "topic": "imoveis"
-  },
-  {
-   "title": "Solfácil inaugura ponto físico no Shopping Aricanduva para financiamento de veículos elétricos e híbridos",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWk1vSTdMYi1ibUgzTTVxOWZTLVl4UjBVTTRVS1NIM2E1dEZ5aTJOdzEyeUVsZ1BVYVpfV0FCZkhINWZ2LWNaNHhHUXNGakQtR1hqSkp0dmhEVURUaHc3b2xSNldsWEdRdWJlV0hvc2czMmNydXdSb1VyZEpjREhMYkVhZW1jQmlVMmVWa05kX1FyUmhfS3piZVhhMA?oc=5",
-   "source": "Mobilidade Sampa",
-   "date": "2026-11-10T11:52:14+00:00",
-   "summary": "",
-   "id": "2d561d27040de9",
-   "topic": "veiculos"
-  },
-  {
-   "title": "Tributação de LCI e LCA pode mudar estrutura de captação",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaXR0dm5WRXhOYnp4MXQtQWwtcndmemVVeDE5X1JuVE1FcTZFbDE1MWhzQjdGaUJXYUJUeTFMa0hMNWNfSS1CZXEwNE16bTNQWWZtbG9ESXhibFJDU3gya20wUW0yZ01IX1E1dTgxYnFYT2NjaTl1cUQtTTNuVWMtc3RKLU9fMDAwenRnN29tNUdkZ3RlY1Z1dTFNMURycXlyRVlqTU1B?oc=5",
-   "source": "Capital Aberto",
-   "date": "2026-11-09T18:20:00+00:00",
-   "summary": "",
-   "id": "3fe002d377eda3",
-   "topic": "imoveis"
-  },
-  {
-   "title": "Alienação fiduciária de imóveis rurais pode colocar pequena propriedade em risco, alerta advogado",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVzdmRUEwYURjaFVYQlktQkpZaWM3VUk4SmR5d3ljX0tENmhteTlISUU1RzV5bHVpTEJYMTNsWHllTTlyQmVpWk9aa1ZtalkyanQ5bE0wbHVaSVpxSHowYXQxVTlEdDcyUjI0eUdRc3dKQXh0VlhoUlY4MTRkeWNZRGRIb1pzdlg2SUlfQ2pvMHczeFlGWUJ1dTRPRGtsb21xWF9feFBFcGhzZ9IBqgFBVV95cUxOVzdmRUEwYURjaFVYQlktQkpZaWM3VUk4SmR5d3ljX0tENmhteTlISUU1RzV5bHVpTEJYMTNsWHllTTlyQmVpWk9aa1ZtalkyanQ5bE0wbHVaSVpxSHowYXQxVTlEdDcyUjI0eUdRc3dKQXh0VlhoUlY4MTRkeWNZRGRIb1pzdlg2SUlfQ2pvMHczeFlGWUJ1dTRPRGtsb21xWF9feFBFcGhzZw?oc=5",
-   "source": "Acrissul",
-   "date": "2026-11-09T17:19:00+00:00",
-   "summary": "",
-   "id": "aa1df0fbf2bb7e",
-   "topic": "imoveis"
-  },
-  {
-   "title": "GWM estuda criar banco próprio no Brasil e já lança consórcio para seus carros",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNTlPM3BGQkRBVlZnVFZLMExjVTkxakcyZERfQ0VVTXU5Sk9QZjVOWjRqY183WFNPS1lZSXpDbjdhNExLa0RWb1JIRHhURmdHei1Zc29TcWdNVnRkUXJFU0JnRmJhRi1JQng5VlpqVmdiUkhJSGxpcjZwSDUwUkc3NzhWZDhySE5wNWc0V3lzT0VqY1dyUkt4Rk5vbEFoLWFsbWc?oc=5",
-   "source": "AUTOO",
-   "date": "2026-11-09T14:22:36+00:00",
-   "summary": "",
-   "id": "330bbc1672435d",
-   "topic": "veiculos"
-  },
-  {
-   "title": "Como o mercado imobiliário brasileiro mudou em mais de 40 anos: do BNH ao crédito imobiliário de hoje",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZVAwQl9LTWZZUmk0LUVTcklCYVlVMWRIMVJqclY0NDBUYVdxV0dWTGJrZ2dXOUlFT05rTk14R1M2RXYzaDNoQ0Qtak9yVnc5bEo0NUwwMHB3MnEyTHZ0eHpjS2tMY3RTbm5CQ19BT0ZlRmVWREVDbUZYZXlMRUxuSkwyVVdnWVo1MDZoeXl5NWFlZllUbE9rVlUxcWRscG9mZS1HR3Y5Q3MtbEN0T1ZTOWlVWmlVelNVcXBTV0VsSTNzQXprQTR4b2wtSnN2TUdlcFlmSVlPa0h1Znl3aHZ1dw?oc=5",
-   "source": "Rádio Itatiaia",
-   "date": "2026-11-09T13:30:35+00:00",
-   "summary": "",
-   "id": "603247d18809c6",
-   "topic": "imoveis"
   }
  ],
  "normas": [
@@ -2340,15 +2340,15 @@
    "label": "CDI anualizado",
    "value": "13,65",
    "unit": "% a.a.",
-   "date": "08/12/2026",
+   "date": "09/12/2026",
    "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/telaCvsSelecionarSeries.paint?serie=4389"
   },
   {
    "id": "sgs-226",
    "label": "TR (diária)",
-   "value": "0,1690",
+   "value": "0,1689",
    "unit": "% a.m.",
-   "date": "08/12/2026",
+   "date": "09/12/2026",
    "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/telaCvsSelecionarSeries.paint?serie=226"
   },
   {
