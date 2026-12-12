@@ -1,16 +1,25 @@
 {
- "updatedAt": "2026-12-11T02:32:03.765251+00:00",
- "checkedAt": "2026-12-11T02:32:03.765251+00:00",
+ "updatedAt": "2026-12-12T02:22:48.712429+00:00",
+ "checkedAt": "2026-12-12T02:22:48.712429+00:00",
  "fontes": {
-  "Google Notícias": "erro parcial: https://news.google.com/rss/search?q=financiamento+de+ve%C3%ADculos+when%3A45d&hl=pt-BR&gl… -> HTTP Error 429: Too Many Requests",
+  "Google Notícias": "ok (+86)",
   "Banco Central": "ok (+0)",
   "Diário Oficial": "erro: https://www.in.gov.br/consulta/-/buscar/dou?q=gravame&s=todos&exactDate=ano&sortType=0… -> Remote end closed connection without response (+0)",
   "Câmara": "ok (+0)",
   "Senado": "ok (+0)",
   "Atos na imprensa": "ok (+0)",
-  "Banco Central SGS": "ok (6)"
+  "Banco Central SGS": "erro: https://api.bcb.gov.br/dados/serie/bcdata.sgs.226/dados/ultimos/1?formato=json… -> HTTP Error 304: Not Modified"
  },
  "news": [
+  {
+   "title": "Nova lei muda custos de processos e cria taxa de 5% para busca e apreensão",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQy1GUzk1X2FHbk1DSFh3a3FxS0hxQ1JNWDhXSHBmX054Wm00OURoUE5fQ3YzdGFqcFo3a3c1YjNGQUpVZmZaNUlXd2NLaW5JbzBJVVpnQXRqUk11OGdSeDVHRUlxLTdxUWJ3Ul84b2RSaWdYd3NPbWphN0g4SFZBdmlfbGwxN2h0WHVNYUtxeUE2azdWTnFNZEtpNDh3VHFOQi1vZzVaM3RTVWgyLXB1SlFFUDQwbktwV2xvakg0eThLdVVf?oc=5",
+   "source": "ContilNet Notícias",
+   "date": "2026-12-11T13:12:41+00:00",
+   "summary": "",
+   "id": "2bdcd0d25049cf",
+   "topic": "garantias"
+  },
   {
    "title": "Poupança imobiliária perde R$ 10,9 bilhões em novembro e registra pior resultado em 32 anos",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPLXZYa04wZEZraWRnbDYta1pCNnhoUXJnNHUyN19uMmVXSWRMRzVRWU1QMkdEd3c2SUwtak1VMmFFMERTYWJWalFUbTh2cWF1V2VVSlRIdTNhRUZWeTBkQmRqWmRGV2lWNzZubVB3blRQRmNSUjRhY2JVUzNUR3BLUmxjYTVYU2tDdldFdmZkNlVJYWJWZ0NLMWhwX3JjOHdwTkNpcmtST01GUFNyUnZ3aFdhTkFqUXJyTVcxakx3?oc=5",
@@ -48,6 +57,15 @@
    "topic": "garantias"
   },
   {
+   "title": "Cresol Raiz oferece financiamento de veículos com carência de até três meses",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPU0dzZnVpeWVGLTVBXzBnTmVhLWk3X3RPczFOVVFEWmQwQk56N21aTjFyUnkydVN3ZkM4dTNXTDR5WE1NN0JEbEFVaDdlT3p5enpveWFuUnRoZml1SFQ5aDBqWHBSNUx3VlZOUTZ1Nmt2bFlVMHA2MWRRa1FPTzNqcGdobHlKVGRxREdzQ0VhdnhnNUVDTE4wTjd2YkMzMXRURENWWEY3c0lRejZQV2xxWEgzV0RqZ1du?oc=5",
+   "source": "O Alto Uruguai",
+   "date": "2026-12-10T16:16:00+00:00",
+   "summary": "",
+   "id": "11a039e34d58c4",
+   "topic": "veiculos"
+  },
+  {
    "title": "Selic em 13,75% de novo: o financiamento imobiliário pode ficar mais barato?",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQN1pBaVBCUFFBN1ZodUswdnJSYWNFMktuMUdsdmZ2Q0VuR0V6ODg0Y2U3MVk5SlAtTkRWYmFKR2k5cXZjMWJlTHFIZVRfYmpqMUZ2SWQ0MEk4eTlfUjVxSWladk9Qd0s2bVNzWUgyNDVDZF8zMTVSVENRWVpyaGhSUUYtNG90LUpqRmtYVDFDM1dOTm8xRngzVHY0LTV4NDQxaG5waER3WVJYcDJLWEgwZ9IBtgFBVV95cUxOVWdhOGVSZTM2Z1paZ1VGblFuU3d1X3pYNGhlcWo1bHc2VGlfY2dRaC1meXV3Ui1VT3l4aUFUZ3RiN3NaVGs5WU5zR0dJMVF3YnllT01vZFFEbU4xSU9GbndIdG8xTnRsZU0wRlgyVGkzeUkxYVFMSUlLNEZfbU5vRjd0TnJ6ZEVhRHFGaUFUdUNCV2p0U3ZYb0VlUHB6dVc5bld2VzdmbVdxVVZVNHl4cWFRQmVSQQ?oc=5",
    "source": "InfoMoney",
@@ -73,6 +91,15 @@
    "summary": "",
    "id": "0508bef0f915cf",
    "topic": "imoveis"
+  },
+  {
+   "title": "A Ford Vietnam lança a Ford Finance, oferecendo taxas de juros para financiamento de veículos a partir de 6,9% ao ano.",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeVFyX2ZLUmZ5dTZNNFkzM3FHWHE4RmZmZEcyOERFMmY1bXFlaFc5UFlQcW5zbHN0aFRHR2xhOElYNEplTTlFWTl0SUxSeXY0MDR1YnNlR05PamlPYWExdHk0cWtic2R0cEVvN21WX1gySUx5Zm5md3pkdW82VE0xaU8wZTlzZWhRWEJrZ2d4U3d0eUM4?oc=5",
+   "source": "Vietnam.vn",
+   "date": "2026-12-10T03:56:19+00:00",
+   "summary": "",
+   "id": "e32f9540f77f1b",
+   "topic": "veiculos"
   },
   {
    "title": "Banco Central registra saque líquido de R$ 14,74 bilhões na poupança em novembro de 2026",
@@ -1963,33 +1990,6 @@
    "summary": "",
    "id": "b75686c43c0e57",
    "topic": "imoveis"
-  },
-  {
-   "title": "Consórcio de veículos leves cresce 9,5% em participantes",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQXM5VVlGTERoQ01wVzBubnM2bG0wbnplbHFUcWZkbkllQk1TXy00bDZsNHdITHlSX0NKVUw5SzM4RDZacVhfc0FlLU9ZUWNyd2pxaGc1QVBCU3daaDQ5X2RNOXJTUlNoRXI5YlFHTXFkeGhxR2xHa1FBYS03T0hKa3NoWHI?oc=5",
-   "source": "Let's Money",
-   "date": "2026-11-11T08:00:00+00:00",
-   "summary": "",
-   "id": "cf84f02573e096",
-   "topic": "veiculos"
-  },
-  {
-   "title": "Financiamento imobiliário mais caro pode atrasar o sonho da casa própria",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOdUM2NUxESzR1QUFkeXZFRWRoZ2V0Ym1hd1pzbldBRURzMGxqTHFlZW1TR2poSTdidFdsSDVCbkNYOHZiS2xBRFNLT0RpOEpwZHMtaV9jTDVSWTFENG5VUUh2a0N4bXRTbmFkZ0gyek5qRGVhOC03aEZYVll6Y2ljYVBuMHNfNHRKczdudThCLXJNTDNaVnJfOXhOWnB2TGtMQ0ZUWjZtYkJfWHp1VktMemtIZU9Ccm80emdTOERTMnQwek5WOV95YWZrSGM5X0N1eXlZ?oc=5",
-   "source": "R7 Entretenimento",
-   "date": "2026-11-11T05:00:01+00:00",
-   "summary": "",
-   "id": "a9ef9c30a3c573",
-   "topic": "imoveis"
-  },
-  {
-   "title": "Câmara aprova projeto que amplia crédito imobiliário no Habite Seguro",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcmQ1QW40MnBHaGNoV2xjYm92cEV0emowaHpocndGMDVQLTl4bTZtOFBIRTdDeWhWR0ZLVTV2aG1YSnhIY3NEb2ZUaU1SRlh3bWFCZmRnUjJfUUY2bGlLd2wzNVRTaVIyMnJnUWRUM2lnUGpvZk12SGVxazFpLVdOUFpsaVZlNG9wRFU1X3NHbXl2eVJiR0NSazZnQ0IwejNVY3E3LTJObHBYZw?oc=5",
-   "source": "conexaoes.com.br",
-   "date": "2026-11-11T00:57:00+00:00",
-   "summary": "",
-   "id": "456fa0e696358c",
-   "topic": "imoveis"
   }
  ],
  "normas": [
@@ -2330,9 +2330,9 @@
   {
    "id": "sgs-13522",
    "label": "IPCA 12 meses",
-   "value": "4,63",
+   "value": "4,82",
    "unit": "%",
-   "date": "01/10/2026",
+   "date": "01/11/2026",
    "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/telaCvsSelecionarSeries.paint?serie=13522"
   },
   {
@@ -2340,16 +2340,8 @@
    "label": "CDI anualizado",
    "value": "13,65",
    "unit": "% a.a.",
-   "date": "09/12/2026",
+   "date": "10/12/2026",
    "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/telaCvsSelecionarSeries.paint?serie=4389"
-  },
-  {
-   "id": "sgs-226",
-   "label": "TR (diária)",
-   "value": "0,1689",
-   "unit": "% a.m.",
-   "date": "09/12/2026",
-   "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/telaCvsSelecionarSeries.paint?serie=226"
   },
   {
    "id": "sgs-20749",
