@@ -1,16 +1,25 @@
 {
- "updatedAt": "2026-12-12T02:22:48.712429+00:00",
- "checkedAt": "2026-12-12T02:22:48.712429+00:00",
+ "updatedAt": "2026-12-14T00:45:53.158564+00:00",
+ "checkedAt": "2026-12-14T00:45:53.158564+00:00",
  "fontes": {
-  "Google Notícias": "ok (+86)",
+  "Google Notícias": "ok (+70)",
   "Banco Central": "ok (+0)",
   "Diário Oficial": "erro: https://www.in.gov.br/consulta/-/buscar/dou?q=gravame&s=todos&exactDate=ano&sortType=0… -> Remote end closed connection without response (+0)",
   "Câmara": "ok (+0)",
   "Senado": "ok (+0)",
   "Atos na imprensa": "ok (+0)",
-  "Banco Central SGS": "erro: https://api.bcb.gov.br/dados/serie/bcdata.sgs.226/dados/ultimos/1?formato=json… -> HTTP Error 304: Not Modified"
+  "Banco Central SGS": "erro: https://api.bcb.gov.br/dados/serie/bcdata.sgs.20772/dados/ultimos/1?formato=json… -> HTTP Error 503: Service Unavailable"
  },
  "news": [
+  {
+   "title": "LCI perde isenção em 2027 e pode deixar a parcela do imóvel mais cara; veja a conta",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPeHZBTXcxVTRadWwwVHduOUtYWVlkcXhtNlRDa1ZRUThmWkFVTzByU1A3dEtsZHBydTM2NmpOZWZuV0tranJiRGgyQUdtbUhOb2ppSFFodVpNdjdVMnAwd0U0S0dDVFB1bWxzZFdZUGNRcFFQeGg4NXk4ZE1SbEh3N0JmczV0TGhMdVVNRmxtbmdsVHo0SVd1Zm9sU0hzTVJKcVpha2VzTzk5cjlFeWoyOGpjNm1XVlo0eEE?oc=5",
+   "source": "Exame",
+   "date": "2026-12-13T13:04:13+00:00",
+   "summary": "",
+   "id": "90e5286eaf0496",
+   "topic": "imoveis"
+  },
   {
    "title": "Nova lei muda custos de processos e cria taxa de 5% para busca e apreensão",
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQy1GUzk1X2FHbk1DSFh3a3FxS0hxQ1JNWDhXSHBmX054Wm00OURoUE5fQ3YzdGFqcFo3a3c1YjNGQUpVZmZaNUlXd2NLaW5JbzBJVVpnQXRqUk11OGdSeDVHRUlxLTdxUWJ3Ul84b2RSaWdYd3NPbWphN0g4SFZBdmlfbGwxN2h0WHVNYUtxeUE2azdWTnFNZEtpNDh3VHFOQi1vZzVaM3RTVWgyLXB1SlFFUDQwbktwV2xvakg0eThLdVVf?oc=5",
@@ -129,6 +138,15 @@
    "topic": "imoveis"
   },
   {
+   "title": "Poupança perde R$ 14,74 bilhões em novembro, maior saque desde 1995",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOX1hCWXpuQ245QjBrRU5jUmVSalhrOEdkYWtBTXZOV3FJTUZuSUhmdW03R0tldlZ5R0lTUG0xRXhSR244UjlHbTBrZmJHVjNTNVp3SlpsTnhUd0ZsRHBzaDhIX0FUUThXVl82ODJVWlYtLXBlSUVyMzJGc29YaElrLWNFSnNHd1ZOd25VaEtnXzN4NXVmb0syWnJtUzBkUQ?oc=5",
+   "source": "Band",
+   "date": "2026-12-09T19:30:57+00:00",
+   "summary": "",
+   "id": "2a0ec19cdc5415",
+   "topic": "imoveis"
+  },
+  {
    "title": "Taxação de LCI pode encarecer financiamento imobiliário",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBBNFZIUVVWVWprWEIzampDSlY2N1RWaEU0cTV1UWZpTDhqNjVFUUlPMEdKMngwWkYtMmF2M1FvYjh1U1RudUhtRG12UzJWcjU2NV9aYzZkYjNVSWh2WHFKazVJLXlseWlHS1Y4VE5rVzVmQ3BBcy1CWHJrdHpvYjg?oc=5",
    "source": "Claudio Dantas",
@@ -199,6 +217,15 @@
    "summary": "",
    "id": "207cb4ba7796e3",
    "topic": "veiculos"
+  },
+  {
+   "title": "Pacote fiscal e financiamento imobiliário: veja o que já está no texto sobre LCI",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeFFyX24tTUFJNFJzS3FXTmliU1dXZjNBdzdhLTk4WHpKOWpfT1ZqVjB0YzNmdzlVMXNsaVNVRWpublF2VklsMWllQ29VckRyQ1VLVlJsUHQ1Y1RUZXRNX1hSUU1SWk9VMjRKeWRyRndFc1FNUzY4RVFjWGswemIzUTFCMUVkX0lWSjF3RGtyZVhJaERGY0ItYUdXV0QtejNwQXVTSHVLWlZlaXJkUWh2R1d4WDViSVVrWXpwWDNKamYzZw?oc=5",
+   "source": "O Tempo",
+   "date": "2026-12-08T11:59:44+00:00",
+   "summary": "",
+   "id": "f753724af1b2eb",
+   "topic": "imoveis"
   },
   {
    "title": "Imposto sobre LCI pode elevar juros do financiamento imobiliário",
@@ -1963,33 +1990,6 @@
    "summary": "",
    "id": "7d1c90c427c13e",
    "topic": "imoveis"
-  },
-  {
-   "title": "Sobem taxas do financiamento imobiliário: quando o comprador pode desistir da compra?",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQNmRnSVpDOHNpY05EZERnMy14YUFsenNiZDE4V1h4M2lSNW95bUtaejBqR040NnR5T0UwYkVxY0R4eGFmQW9GWUtkN0hyLTRPeXd1aXI3NnBhNmVqSGhFMWlkRGNvVFcyMU10aUpwMzhDRXRTek5HTmVWNllRUHJ0clhCTlVhRTFLRUJjMGZDMHh2aEVkekJ1R0laYllwbFZjWDZOSUZHS0JFbDdlUi03ekljaVJ3UUZENUVneG9mU2ZHbHcxdmtaT3QzeGptRjBTNG9jOTUzQnctMXYyaUdhT2w5Z3o0QWc?oc=5",
-   "source": "Diário do Rio",
-   "date": "2026-11-11T12:00:00+00:00",
-   "summary": "",
-   "id": "bebc04dceb4f21",
-   "topic": "imoveis"
-  },
-  {
-   "title": "Câmara aprova mudanças no financiamento habitacional para policiais",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWUZtdFpETWpfbUlHVTNmUkNEdnVTU3pBVFBsZHQtWFNTdG5zVlI1NFI1M0paeE00UW1xLWlZdlctTUlVdGlUSi15VEIydkhJcDBBcmhRYWlGTHlCcWdyN3dnRE56dHR4WU5mbmtJR1BqUEU0U2ptMGtnUTh4Q2YwVW5qU19BT2NsQ2ZrMUlGSk5LTUMwMUU3OXhjX3NjQjFk?oc=5",
-   "source": "deolhonacidade.net",
-   "date": "2026-11-11T09:34:06+00:00",
-   "summary": "",
-   "id": "0b3b20e171bc48",
-   "topic": "imoveis"
-  },
-  {
-   "title": "Rescisão imobiliária e alienação fiduciária no Tema 1.420 do STJ",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQc3dQV3dSaFBURFdxdC1xSGg4bC1aQ1ZEMHRncnlxOXNreTIxVk9iZ3VSbFI3V3VzRl94YTEwS3pWbEhCVldEYjV6dm9ZQW9JR1g4VmtDanJNQjRncXMyckE2djFTaVpFRzRBT1ROWVNmeWxSbDY3dXZQWVhKYzNhWEZOTG9tOVNJTjVWRWtTTWd0Ujg0SzRrR1NCYXQ1YW43cWxwSkFPYkNKcFhLMlBlTnUxWGFoM28yZXhCSkI0U3c2emNPTGhHbnViUWZIdnhRTFk5QmZXaE4?oc=5",
-   "source": "Migalhas",
-   "date": "2026-11-11T08:00:00+00:00",
-   "summary": "",
-   "id": "b75686c43c0e57",
-   "topic": "imoveis"
   }
  ],
  "normas": [
@@ -2261,18 +2261,6 @@
    "origin": "curadoria",
    "keep": true,
    "firstSeen": "2026-11-03T23:00:00+00:00"
-  },
-  {
-   "id": "camara-2570388",
-   "kind": "PL",
-   "number": "5069/2025",
-   "title": "Altera as Leis nº 4.829, de 5 de novembro de 1965 (Crédito Rural), nº 10.931, de 2 de agosto de 2004 (Cédula de Crédito Bancário), nº 9.514, de 20 de novembro de 1997 (Alienação Fiduciária de Bens Imóveis), e o Decreto?Lei nº 911, de 1º de outubro de 1969 (Alienação Fiduciária de Bens Móveis), para ",
-   "date": "2025-10-09",
-   "status": "Aguardando Deliberação",
-   "url": "https://www.camara.leg.br/propostas-legislativas/2570388",
-   "source": "Câmara dos Deputados",
-   "topic": "imoveis",
-   "firstSeen": "2026-11-04T02:45:12.405418+00:00"
   },
   {
    "id": "n-bae23efe2c6f9f",
