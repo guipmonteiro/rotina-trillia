@@ -1,16 +1,133 @@
 {
- "updatedAt": "2026-12-15T06:30:35.684984+00:00",
- "checkedAt": "2026-12-15T06:30:35.684984+00:00",
+ "updatedAt": "2026-12-16T04:16:31.306927+00:00",
+ "checkedAt": "2026-12-16T04:16:31.306927+00:00",
  "fontes": {
-  "Google Notícias": "ok (+71)",
-  "Banco Central": "ok (+0)",
+  "Google Notícias": "ok (+75)",
+  "Banco Central": "ok (+1)",
   "Diário Oficial": "erro: https://www.in.gov.br/consulta/-/buscar/dou?q=gravame&s=todos&exactDate=ano&sortType=0… -> Remote end closed connection without response (+0)",
   "Câmara": "ok (+0)",
   "Senado": "ok (+0)",
   "Atos na imprensa": "ok (+0)",
-  "Banco Central SGS": "erro: https://api.bcb.gov.br/dados/serie/bcdata.sgs.226/dados/ultimos/1?formato=json… -> HTTP Error 304: Not Modified"
+  "Banco Central SGS": "ok (6)"
  },
  "news": [
+  {
+   "title": "Depois de várias negociações em diferentes formatos, os acionistas do @grupoinvepar aprovaram dar as ações do aeroporto de Guarulhos em alienação fiduciária aos bancos credores, grupo formado por Itaú Unibanco, @bradesco @bancodobrasil e @btg",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5wb01YVGxiRDVPMEQ5dFBhcktMSFI4cTFKSXJYWHhQbGJMZTdycWxhVnI0LVVrX2RwcUV6YzhxTHI0cmNudzkzRVNzdHd3WGJveGc?oc=5",
+   "source": "Instagram",
+   "date": "2026-12-16T00:00:11+00:00",
+   "summary": "",
+   "id": "683979d07cc504",
+   "topic": "garantias"
+  },
+  {
+   "title": "99 e Watty oferecem financiamento de carros elétricos com desconto de parcelas na Carteira99 em São Paulo",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOa05YeFNUMzFLQkl6bXBZZVNiUU96SjZHdG9MZkdWcFB6a3lheUVfNmt1aENRY3lxMFRJd2UyWXN0VHVhck91UVNmcDQ2NFdocVRsc2RTcGFOX1BIOGM5a2RkOXJ2X2lqVERjU1NrNDh6ZXpyRHExZFR2Z21kRld4bWxxY2lfN0VPQXJBOFkza09yVC10blNkZUt3cUhGeFZkRU1FZW41dllVV05yckthamIweUdFcl9jLS0yRFJ5WVdvSktqZ05RWERpV1JPc2FxZFlfdURB?oc=5",
+   "source": "55content",
+   "date": "2026-12-15T20:27:00+00:00",
+   "summary": "",
+   "id": "c9770967eb35cb",
+   "topic": "veiculos"
+  },
+  {
+   "title": "Minha Casa, Minha Vida soma 2,9 milhões de moradias contratadas",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNeTdNS0tsU2FvUVZjVWF5Q05fd3hkUWJkTkhfelVTQU5XLTNRT0VrUy1aNTB1dGJvTFVWRGdiQW9WS0E4QmdxSGRtNmlBRnRaWk9RUnVrQ0lVeU9rOTl4bW9fMENaYVFhOS1ZTkxHcGt3NjlTRWlYYW9Ndi15N0o3NDZHQ2lEMEMyM2lpaC1Ta2JzbFpMZG81ZU5VVUI1RDdmLWNRcGw3ajRlMXJTNHNsYi1LNGZ0UVZkUTVz?oc=5",
+   "source": "Agência Brasil",
+   "date": "2026-12-15T19:20:00+00:00",
+   "summary": "",
+   "id": "3966adc161d9ba",
+   "topic": "imoveis"
+  },
+  {
+   "title": "Governo avalia adiar mudanças no crédito imobiliário após pedido do setor",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQY1JqbUlxVHdXTVRvOURTOTF6dmM0endhdXJkQ0hrMThkUElZaFBFZ1I1MWs2ZFFZX0FSRGJwNm91Rm9HRGZQMVMySHJMUVZudEYtUTFIT2h4bURmZTBvbVJ6NUJQQmdXRmwwcnJ4OG5JdjR4TEZ4bVhGay14Z3NLTjdnRldWbnRDUTJ6Mjh1RHYzbWhXLUI5TVItekxkTXoyUzdJY2NR?oc=5",
+   "source": "JORNAL DA REGIÃO",
+   "date": "2026-12-15T18:01:40+00:00",
+   "summary": "",
+   "id": "ccab1bc81de1b3",
+   "topic": "imoveis"
+  },
+  {
+   "title": "Especialista orienta planejamento de parcelas no financiamento de veículos",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxONnFTT3BPN3dLbi1EeDlraDA4al9GTmxJMno2TG9Td2NKRmVTdTdWX0ZiNGVhbWJnYWF0RlRCdTM5QWdZWXdpTUVyRGhZWlNCZHY5TkFpRk9BcGVGVmhPVUNsN3k1UHF5QndZeGVrSFYzUENleEE2S3oxNi1LaEgwdFFQZ21uR2tGR18zMFpfdXlDQXBsT1BVTlNiQnRUZnRDOWtTaE5MeG9Id3h3VENKcjZHSDBwbWI5cmtsZlY5UUtqbXYxV2p3aUd1M2ZrdFZPSjJoZGlDdVpRNGtHcWFBdG5BMlkybjho0gH3AUFVX3lxTE5NVy1SUUdtNENhWnlGXzBXenJITUlYZHkzcHBOOWhlUXlhekc5Qnc4R1hfNEtGTjFOY0JPZ0dtMTN2Q1g0d2RXX244QjZrVEF4T2tHZ2J6Wkpmc2xGam5JcTF5a3dDQk92d2lpTXN0M3FBaWlaTzhDVHhkckhNTXVvZFhVOGo0YkM3T19yMXNDeWZGX2xVLUw0Rkk1eG1XUzAzbFJXZDd4XzNSdXM4Q0JidW9ZZUUyZmpaWlp3clIzcC1CUHE4SnRiT240Y3BXU0I5NjZHdTN6ZlBfWUQtY19wZ2hZakQwZEI2cXQ2QmxSYTM2bGJUaTg?oc=5",
+   "source": "G1",
+   "date": "2026-12-15T17:28:35+00:00",
+   "summary": "",
+   "id": "de0c3fbce12aa8",
+   "topic": "veiculos"
+  },
+  {
+   "title": "Morador atrasa três parcelas do financiamento da casa, recebe carta do cartório e descobre que tem só 15 dias para pagar antes do imóvel ir a leilão sem juiz",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1YMEZvOEJYaXhrZ2ppdGdrazYwdUtzc1VtZFNGU0RCS08wWlVGdkpaM3ItRlVYaHpVRkl3SnliejBtQjF4bkdHcFFyM3BEQkJTdHBvTGlZS3BwckR4ZW9KQ1pYNFFGVmpqRTFoemJacEtnb2VxUzN0M0thUHFUUQ?oc=5",
+   "source": "www.brasileirao.com.br",
+   "date": "2026-12-15T16:13:17+00:00",
+   "summary": "",
+   "id": "ed3d07df46479d",
+   "topic": "imoveis"
+  },
+  {
+   "title": "CMN pode adiar novas regras do crédito imobiliário por um ano, dizem fontes",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPXzFfS1R5VFg4akh4aG5HTlZPNkVLRXRCdjlrOWVELUxrb3dxMzdJTk9FX2dzTDF5Uy1uakJDcjB1eFc3OWxrQ3U1QzBXR3pJUkFydWg1dGFobk5teWdQd1k3M201RFQ4cDRkdEZoWm9sbzRxWXo3VE9zZUgtWFhmQ0dPMV90TTZta2RwRURGcjU4NHVFQ0lWVFB1dnphMm9GUkl0SlVlYkdRZw?oc=5",
+   "source": "portas.com.br",
+   "date": "2026-12-15T14:13:02+00:00",
+   "summary": "",
+   "id": "9668768a3158cf",
+   "topic": "imoveis"
+  },
+  {
+   "title": "Ações da Close Brothers caem com revés regulatório no financiamento de veículos",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNSGlSTXRKRGdaME9lODhSTEdpbWpESE9PTXc4bU9pdDNRNzU0ZmFWaEpWWHk1YU83aHdVZjFlREZwcktYUkJJeWQ1WnNUV1VOTnYwSTBJOENZek01TEFWWGRESmtUOG5tTm5qUU53QUxpdzBzaTY4eUNpbWdlTzlGYm9aX3lKM3dFRFFaNzE0T3o4Z09ITXZsbThHUTBDR3hOdUNIUzd2ZmJ4aWVMaTRNOWZJS29ZU3BrNUtXT1lYS1liQjJNV09lQlNhemoyb1VGS0lXQVRVMA?oc=5",
+   "source": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+   "date": "2026-12-15T11:29:00+00:00",
+   "summary": "",
+   "id": "749c34ebf7e150",
+   "topic": "veiculos"
+  },
+  {
+   "title": "Crédito imobiliário com poupança pode perder teto de 12%",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUlNpd2RJSmJxS0RhU2JabDZBdEVRNk9MLTN6RndFbWhJQVlPUTU5Z1lNcG1MSnFLSVhfcnNtRDgtcUdCTXZERFJFZjBXS3cxRHBqMGpGYnZXX2d2SnVZSEVITTlXSS1rbXYxSEROcTNvclVDY3FfY0cyTURSVU9nVDNkZ0pRUXJKbGc?oc=5",
+   "source": "Let's Money",
+   "date": "2026-12-15T10:17:19+00:00",
+   "summary": "",
+   "id": "b417b2c620b4b9",
+   "topic": "imoveis"
+  },
+  {
+   "title": "Credores britânicos recuam após FCA abandonar esquema de financiamento de veículos",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORVBTSTd4blM5MWJfVEluV2ZVcm9NMGF5Q0w3VmNnbjJvUVN4NVVzMHhZQzR1S1RCY0JGOWZQOFkxTVJTZU1rQWgzaGxyMFgxWjBnSnV2MWJmV2pKVFI0M2kxTG9kUlNUY1FSSDlpZmV6TWFXR3lxN1UwY0FMTzJnY1dXckRycHd1eDIyZ25SX2tYUXdiZGZVVWVha1dNT3JSN1N3LUtrVlVWaGtLUDl5WG9FMEl0Qy1aU3RPbGJtUWZQOW1MbWhZUXA2aEo0RmdWUnFDQw?oc=5",
+   "source": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+   "date": "2026-12-15T09:05:00+00:00",
+   "summary": "",
+   "id": "efb9ef0fec7614",
+   "topic": "veiculos"
+  },
+  {
+   "title": "Governo estuda retirar limite de 12% nos juros do crédito imobiliário",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNEt6VzdENGN3OS1VNzBfYzJGWmtlaU05ZmNUaXFqbzZ3bGZWOG05d1Awb1NyYzRzMG5aV2ZJOVNDUHpUUHZlUUlrVjd1bXl1U3JZMlFaMGFEZHJOZy1PZTBjZWpZeHNrS09ZSUVfMktuT2J2elNETTllMEl5YmVNQTBNcVdkVWJSdzVLMFNETlkwM2N6ZkEwYzRpNk95Nng5bm9QeXZ6U3hMSzFZekE?oc=5",
+   "source": "Jornal Diário do Povo",
+   "date": "2026-12-15T08:33:00+00:00",
+   "summary": "",
+   "id": "75dd2aed30562a",
+   "topic": "imoveis"
+  },
+  {
+   "title": "Órgão regulador do Reino Unido revoga esquema de indenização do financiamento de veículos de 9,1 bilhões de libras em grande recuo",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8xNjREMjlzQ3pFV2ZOY19UNUVnNUxLaXJ4Mm0wVThJS1RuNWgtMzdyR0ZYZXNBa2xZUkR2QWpVVUwyQ1VLWlNjUUxXX2RrWWxMRkdLcU1ieV9jVFRFc0paRkpBWHUzaFpmTkk5a1E1dlM3OTN6TXhv?oc=5",
+   "source": "TradingView",
+   "date": "2026-12-15T07:19:00+00:00",
+   "summary": "",
+   "id": "db08c14681cc55",
+   "topic": "veiculos"
+  },
+  {
+   "title": "FCA do Reino Unido recua em esquema de financiamento de veículos e desiste da defesa judicial",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5mU1pHODVBa2h4akRELTFGblJ4YU1aMlJmTmpJSnd3VUNlQlJCUmc3ZE51V0FlZ0x5LURYdnJnRHZjT1FSRkpWNG5GUjEySEg0UDd3UXA0MjBMZzhvaWxGXy1XQzkzV0hrYXV0bTJNNVBoWmx4dlhiTQ?oc=5",
+   "source": "TradingView",
+   "date": "2026-12-15T07:19:00+00:00",
+   "summary": "",
+   "id": "a35a3c9e4084c3",
+   "topic": "veiculos"
+  },
   {
    "title": "Governo avalia tirar teto de juros do financiamento imobiliário",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbFlOZG1POFhGX0c4OTM5ajJVMDZVTmgwdGhONlFfUFFPSHVZUUhPcVd2cHg0V1NiZURWRkxOajFOWjlJUzZNTzFVbWQ1aC1kNHdrLWY2dGJnM1Vla3B0RVBjMzFQY0Rfd01WSWo4N1dELUFuYkp4ZHlyZHFVYWVoOHNrQWJSQmxaeVYyT01OY21kLUlPV09iM2J5M3BDdmJUbEFmZGhmQ0UwbzdzYWtFWWxNLUpGMVBfZWRR?oc=5",
@@ -45,15 +162,6 @@
    "date": "2026-12-14T22:39:18+00:00",
    "summary": "",
    "id": "24e6dc7079d2a2",
-   "topic": "imoveis"
-  },
-  {
-   "title": "Exclusivo: CMN pode votar nesta semana adiamento de novas regras de financiamento imobiliário, dizem fontes",
-   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQYTJrd29fd2h1bktwVHZPMmZLYWRIc1JCeXgyU0xsN3FCZV9WSVhTS3J2aVl4QVBBdnFDLWRicGJHV1I5TlpKQ0tEdnQ4cHJOblhsSV9JdmVCeWc1Vl9wQUpieEdHUTIxUk5ma2Z1ampIQ01YMThnanJaUkEwaVlGem9rRDJLbWhWVGZQcFBmRmtDLW1NeTVXZEliNHZ6R0xOanhIZ3BmMDRWZG1QZDVXNW9iQ1BEWEhCOURNZmUwZHAyMFFaLUNWekpMWWZNdGdFd0dHelFrTWhhZDFkYmlUUnhmb01ocjV3SUMycjFhTkVZN1E1UnfSAYQCQVVfeXFMTlNEMEcya1hPZnBNMTFFc0Fiblh2dUNkeUlabHowb3dyRjFvWDl1Ry00ZlBxc2xibkVqRXp5ME5ya2dEXzBrRXI4YWxKcnhNUjRoUHREdjdyY2xkaHNJY21SdjJjdUp3WHRWU3pOR0tFSHNERzlFYmJ4dFFxWFpzZWY4UnVYdlVtN2VFVng0T3kwZ1ZsN2tUWGIyWnI2cUpZd2pqcFpLejVhUlZ4WnhWblZzZ0l2dUhUMG5FOUUwaFFYdkZPQm5HdDF4REhqYTREODR6TWF0dkoyemlfVm5zblgzSEplZ1lWVjZFNGNyNTFxVDVZcFNZeGJFdkRjUTlra2s5OEU?oc=5",
-   "source": "Valor Econômico",
-   "date": "2026-12-14T21:47:00+00:00",
-   "summary": "",
-   "id": "34cbaf69cfab5b",
    "topic": "imoveis"
   },
   {
@@ -99,24 +207,6 @@
    "date": "2026-12-14T14:05:09+00:00",
    "summary": "",
    "id": "523d330b5605df",
-   "topic": "imoveis"
-  },
-  {
-   "title": "Governo avalia cancelar limite de 12% para juros de crédito imobiliário e ouve setor financeiro em meio a novas regras do SBPE.",
-   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQR1M2Y1JwQVg0QWI4YzBjbFRneTNlUk8tZGtaZTVfU2w3OGZuTFJZVkFmWC0zb3lHQ0ZibEsxcWYtWG8tSTRZY0xsdGl4REowTjVmQjh5ME1kZzFVVndXWlJKT0xacVBSQ3g0OUFESFoxd0NsZUdlU1hFRjIzNUp2Um1vdjNnTDFVNGhicHBacjdyQmRvOTgzbVdkbmZaWGR0cFNiY1MtRTQtc2x2amhqMHBCSUFQaWY1ckFyd3BKalJ0cGJDN0VyaHFZY2szRUxJUExBTm5NamttSHdaWTFyNDh5T0ZSbnhwbVNDQg?oc=5",
-   "source": "Repórter Maceió",
-   "date": "2026-12-14T12:18:00+00:00",
-   "summary": "",
-   "id": "58a4744bac03e6",
-   "topic": "imoveis"
-  },
-  {
-   "title": "Governo estuda retirar teto de 12% nos juros do crédito imobiliário",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNHlmT2p1cEJ3RUkwNUw3QUtuVUl6MGhLa2NSV3dXTVNQYWpacDBaQzRTaUM2dGNocHJ6SC1mbWJmZGRrd3B2RGdWd2dycEdWczAwOTZRR2lNWUs5VklHVDFIa2hUaXhqN0t2V2dLeGprZFNXanlSclhiOGdhaXR5UjNBdHpVUmZFUk44RmM3ZkdaWU5wQ25YY21MRU1hUWpXUGZpUW41bW9GM0U?oc=5",
-   "source": "Jornal Diário do Povo",
-   "date": "2026-12-14T11:33:00+00:00",
-   "summary": "",
-   "id": "c0bed3a497082f",
    "topic": "imoveis"
   },
   {
@@ -957,6 +1047,15 @@
    "topic": "imoveis"
   },
   {
+   "title": "Itaú prepara entrada no Minha Casa, Minha Vida e amplia crédito imobiliário",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRGRXM3dWYU5JdEVXS0JNbDEyZzV3a1d6Q3I0cjRpYm56TEtxVnhacko4UWtuYWc5aEtLaTAtWFNocW52QjZ1NTl6QmxwR0paSWYtS0RGd1d5YTZRUktlNTFHZWxhZVFrVVZvaFp2YVBEZy02dXY3c3VoRndCNmk2eVZ3VElpdUpkanVnRXktMnVPYnF5Q2pZdm5WaVdNeThJSEtvTi1Ra2RRUQ?oc=5",
+   "source": "Paraíba Business",
+   "date": "2026-11-27T08:00:00+00:00",
+   "summary": "",
+   "id": "a348aa4d9f5408",
+   "topic": "imoveis"
+  },
+  {
    "title": "Consórcio vendido como financiamento rende indenização de quase R$ 70 mil",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdmFEaEdwTU5selVvdW03ZWhxdS1BZ0c2akpzTjVyeUg4YTZvUlZZcFI4UE9uUFEyX0JPTlVrdGtTLWdJbnp2Nk1NUm05M0JpQ3ptOHRRUFhXTkdwbjlQenpNc2F1V2o4V2ZoR0Jzb3dtXzdCcjV3aTRQc0d0dG5jWTAzTF8yS1FFdDRsRno2cHR4aHFMSG9CM0FTWFlCODFwSVYwOE5URElDRklzNHY4NmlUcFc3U3VCbGtxakVray3SAcYBQVVfeXFMTVVtRjBxLTY0aTFELWpQaW1rR2pDMlAybllkUkxiNVQtQUlrYWJ2NU5nS3BiQkdxUkNDNlUzUHZuZVpYQVRkYjVBWWlTZmVwTGo1bU9pV3dlR0pBanFYbm1OZDVFQmNpZ2NXVkZrcXZLTG9pN2htZkRuU3lMTFI2UlFtOFh4OEhDT1pRdzJsaFJycGpTekJoOUtXZGt1MVR1TXhjZFpiQ3VTZWUwb2ZVUDFCR0oxMVJrUWI4MkJjWDZHZlJGTmhR?oc=5",
    "source": "Estado de Minas",
@@ -1452,6 +1551,15 @@
    "topic": "veiculos"
   },
   {
+   "title": "CashMe recomenda consolidar dívidas com crédito imobiliário",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOV2xYZFJWU2d5M0dpOC12X2p4VUVXZzZhQmdHR0EyS05mdEo2bm0tQzNEaThGOE1xZlhTZUlBeXE3WUYyOWhPUGlWMHgzdHR5NFhjODNMWWQ4VHdvVGF0eXg1U0ZjeEVCbEwxSjZFS3NmYzNJSk1LQ2RKc0JHM1A1d3F0SW43c0tQVko5V2hjWkN2c0c5aTdhYmlJV18wZEs3dmhlMGNiQTVpQTVpLWRUVmVLREx3TGE1ZHUyVGIyRnExdXc3UEHSAdQBQVVfeXFMTm9PeGxkZ3VrUGZiNm5sUHIzZ1dYTjF3WmtURi1ibW9XaUJ6cm84V0hwR0U5TndZRVRzX1hwN1lVcHBRU05zbGlHWmQtYzRLODhDMVZsTlRMd3pHd3l4RVpNN1R6MFlQeFN5WlVTVGpSYjlSV3REamhwdGxnNG5SbENuYzJsd1A4dW9CQ2I4RHZVNF9HemhodHhhSTFOLXNNWVRMUG9wVDlBNmtMbHdWWjZZMXRBcVRCa21vWGpsNk1ScGZ3cVFOUll1eWxCbzlsbV9BdTA?oc=5",
+   "source": "Valor Econômico",
+   "date": "2026-11-23T08:00:00+00:00",
+   "summary": "",
+   "id": "0208578d0863fd",
+   "topic": "imoveis"
+  },
+  {
    "title": "Itaú entra no Minha Casa, Minha Vida e começa a oferecer financiamento imobiliário",
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTHpIT3pjajMyQXpOdnQtLTNHa2xKNGN6TFRuYzFlOVE0MmExTXljbXM1OXRiVUVrNWtERWEtY0VYVVRRUURjZ2tJeXlUQlNtRnVUbXZFUi13U24yOE00V2xRNjVUa2RHejAxd09na1Q1cWlHZE1LR01KMmFLNmllaWo4bk01b3NOd1c3X0xHN0FRZzZoX2dJcGZPQlVwdE9LX1dCRjNBR1NXaE9LdFJjbE44bWJBczA?oc=5",
    "source": "Agência GBC",
@@ -1882,117 +1990,20 @@
    "summary": "",
    "id": "5056a6d79952d6",
    "topic": "imoveis"
-  },
-  {
-   "title": "Caixa contrata R$ 72,5 bilhões em crédito imobiliário no trimestre e avalia subir juros",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNaEFIRWwweDNEWWwySHlIRlBGNDdud3Z4YXRhd1hOQkZCTnF0czJRT01xR0J3MXctSGZyYkNJSVc0OXkxdXU1dVMwUkZoT3JkT2hGckF5dXFtcFlxVDVtWXBaWDAtWGFldGV5Z0NhX2UwcEtXcWdqeUgwcjZwS0dSZXJvWldkVHJXeHo0?oc=5",
-   "source": "portas.com.br",
-   "date": "2026-11-13T22:37:40+00:00",
-   "summary": "",
-   "id": "d7260c8f12baec",
-   "topic": "imoveis"
-  },
-  {
-   "title": "Caixa admite que estuda aumentar juros do financiamento da casa própria",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMDlPVWJCeDN0bW1lLWFQSEp4QUxtel9sMl9BejJQbVJjc2NVUmtPRmQ0WGVZc0tXb3ZseGFQZ000dmNUaTZJcGFBQkF3Yk5HNER6OWd1dWhhVnB3cklKQXlObXhkZXNZZEhlUkRFa0g5TVdYRUtjRzRuZDY1ZmxqSFkyX0J4XzA3aUNnajZVUXZldHNlM3YtaXk4N2gtLVFsTGp5Yk5mNjA5RnPSAbABQVVfeXFMTnp3V3FvVVBHQXNTNkY3VGRtSVJNck5PcExheXhfZVctcU5jNmFVZkkwdHAxVXFodUx5RnQ4enZ4OU1BTkpOTU9ZMzJyQlk2NEZBUVdmbTBfRzRHMHAyX3NGeHdZNFZ6OGVmRW1IMjRBOEMxQjd6UDU3UUtfLTFXYnNrbE9SdXk5WTl2S2tWSXd1ZjRwUFprZXNWVDFneFF1WlpHTGhMeklBRkFSblBBTUc?oc=5",
-   "source": "Banda B",
-   "date": "2026-11-13T22:35:00+00:00",
-   "summary": "",
-   "id": "dd1cfccfada7a3",
-   "topic": "imoveis"
-  },
-  {
-   "title": "Vai financiar a casa própria? Caixa avalia aumentar juros do crédito imobiliário",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQT1NjUlJVbHpsSmVaV05DV3A0QkFhSzJuaVFOWE1BOUJ4bVBDOV9QejJydmdiVGIxWEhpWW9jSGRvaC1ia29ENk5VUG1SMDFnaHhpMGEyaXZpWTBvMGMza3FTS01IMG1VS2pPX2lVOTZLMEd4eExUWU1pZUJBeW5SWVZCLWxkdERvQm9mMk92NHpibGUzWFVaOFQ2bkpFZHczRTFjV2hYUHEwTVhCN3E5REpic0dBc0RHbF9tcDFIMzJhblAwSDVYdl9ZYUdvYXFmS1lMd2pR?oc=5",
-   "source": "Portal N10",
-   "date": "2026-11-13T22:04:18+00:00",
-   "summary": "",
-   "id": "2d8cd85218ece5",
-   "topic": "imoveis"
-  },
-  {
-   "title": "Trillia, da B3, leva mais de 20 empresas do mercado financeiro ao Rec’n’Play",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNU082UFBTeFpmMk5CUlJpTWVYTXhRSmlyZGJ2bjZQU0lvUlp0b3M0VUU5UW5zcnI3Q29nQTR5Q2p1QWY3SWpUNHd3dGYybUk0Z1JRSnMwaE5VV0NJRF9ZeURoeVVuTTVQdEswRk1KTFREWklZLXNHbnFWMnhGb3N5dVQ3OTJKQW1ZYWlHYjY4TmdEM3ZTdWREYVd6MU9mZkZXbUl1TU9GNVdiMlpyN1o3Q2c4WDZqVFNGVXQxeXBMUV9iSHgyVmN6TEt2bEZfX3E0aTJNNGhHamx2Q0dWQTBV?oc=5",
-   "source": "Movimento Econômico",
-   "date": "2026-11-13T21:13:18+00:00",
-   "summary": "",
-   "id": "631fca9fc2952e",
-   "topic": "trillia"
-  },
-  {
-   "title": "Brasileiros nos EUA podem economizar com ampliação de programa de refinanciamento imobiliário",
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPM01HYlF1WGNyU1gzX1F3UlF4c01QSzVYaGsyWVhoSThSZFpMUzMyV240ZS1CanNkMzF3b1BYTTJVSk1PV1k4dFo5dnNnR2xKYU5IYy1ucjRIMGRfZGl5ZjU4cHlhdU9Tc2hmU3FVNG9fYjlmN1FETDlyb3F0SVk4RXZDOVFDRHhTdW9mcE1jSElRU3hraWhZcGl4Tm4yaEo1RW8za0lGY3FzMkVQOFppUXI1MUxCUVM1X3FoSjZsSmFEU2E5dl9PbTAzdmlQdnpncDd3b0M5RFFUZHVTcmhSSHBBcjFRVVBIYmpsUHpZVQ?oc=5",
-   "source": "Jornal de Brasília",
-   "date": "2026-11-13T20:58:03+00:00",
-   "summary": "",
-   "id": "cfc4a203cab8ab",
-   "topic": "imoveis"
-  },
-  {
-   "title": "Caixa ultrapassa R$ 1 trilhão em crédito imobiliário no governo Lula e vê lucro crescer 40%",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOckJzNzZfX1ZlY1VqNzE4aGNubzVYWVhNd09uNkphU19kU19vWnBwVzdDMEtKYk5Vczc2UWczWW9LZVBaVGExQm1mZFRpSU05Zi1ZSVV5ejIzYlc0aEFvLTM5V3RWbE1qYlFyWFp6ZlJSam9JNzdWc2w0RC1VamtNUVRzcw?oc=5",
-   "source": "Revista Fórum",
-   "date": "2026-11-13T19:30:03+00:00",
-   "summary": "",
-   "id": "91f2656b3637dc",
-   "topic": "imoveis"
-  },
-  {
-   "title": "Caixa pode aumentar juros no financiamento imobiliário, afirma Inês Magalhães",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPMkFrdlkxZHBfNTdpQURmSmZjdzBWb1R0SXhzUTA4aE9UejFvV1FDR3VfME9ma3dtTjlxdV8wUFg4eEhBNkRQMC1QM2QxdWVtdmtyOWMxV3dsMXM0eFBnNFg1NGcxUWdibTNUbEpJeno3bFRfU0l0Y0lLMENLZS1TbjJuejhJbTZDNzZFNFdCdTV1WnZPdGNWSWNwejN5RUg4cnBhejhKbEo5X1RqQjE4OUF6WTFDNW1KVWhTc0hLcW9nVi1GdDRZakMyUHdVbGMxUXc?oc=5",
-   "source": "Tribuna do Sertão",
-   "date": "2026-11-13T19:16:00+00:00",
-   "summary": "",
-   "id": "ef02cfc9158a18",
-   "topic": "imoveis"
-  },
-  {
-   "title": "Empréstimo com garantia de imóvel ou veículo: riscos que poucos avaliam",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYU16WlhLVy1QRk54akxDN1VUbmpuQVhoMFlNUG5JcEZBWW9jUWh4LUw0cWZwNHozNFZaTDN1SkplblZRYjQzUk9hX3I1M1ROUnBYZFJuNHBIc2pSM3hGZFN4NVJleW40SWhCMGZ4c1AxbXpnWHM5bXJPajdKNl9lZTViR1JBejBhVTNNYTBUbi0xVk5sS0JOTHJERlJRMjlGUFM0RG8wY01EaGdoNWc?oc=5",
-   "source": "Acontece Botucatu",
-   "date": "2026-11-13T19:04:00+00:00",
-   "summary": "",
-   "id": "9955d2a570c7b0",
-   "topic": "veiculos"
-  },
-  {
-   "title": "Caixa avalia alta de juros no crédito imobiliário com carteira de R$ 1,04 tri",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWXJPb1I3Uy1XaEpoeVB1R21jVjRJR2dCaTdZdzVZeUZHb1FOckNVdXpxRFdRMy1FczZnNU9NRElVUV92REVPZkpWbk5jWUpTcUdJeVRMd0FVNzhoZjlrLVlXREZ4dUFBbUtLSDhYeFhnVVFiMWJabm5VN0hubEY2YUVCdWRDLTZoQTlnX292NXRPZTZrY1ZOSHRpNnlteXBFQ014ekdxcGd2T2xVWU1ya0dfSGRiT1pUT3dMdXNpSQ?oc=5",
-   "source": "ativovirtual.com.br",
-   "date": "2026-11-13T16:10:29+00:00",
-   "summary": "",
-   "id": "c2a2218d889edb",
-   "topic": "imoveis"
-  },
-  {
-   "title": "Após bancos privados, Caixa faz as contas para subir taxa de juros do crédito imobiliário",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOX0t2VVFjM1JNcEx4ZVREOU5hSG12NlNsTWk2eWJSNWxUM3BESlo2WlplOGM5WEdtc0R5S3pDcWZPc2p5OEl6Rmh3V2FENzd4WFlEcGl6WGlWM1BxN053V29nWTlBS2luNlZaVGlSSklXdmJrb1RtSExFZDNnNFFiZnRfMnlBNlBJXzhqeFUwYlRrMXRKNmJ3bkVpbVdlWnBhak1sMUs0eFZkNVoxUmpEOHhMb0NrRHc4bmQ1MnRlX1ByaHZVbEhtck9rZVI4UGN5TV8zRXowS1NaTzVZYmVsZmZidkIxZUxBMVlR?oc=5",
-   "source": "Repórter PB",
-   "date": "2026-11-13T16:09:00+00:00",
-   "summary": "",
-   "id": "7fd96757fc574a",
-   "topic": "imoveis"
-  },
-  {
-   "title": "Detran-MG: veja o passo a passo para consultar a situação do seu veículo",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA1d0loRU5vRFE4OHdEV2xMMU8yclpEa0ZZWUJ2a2JvZ3laeWZQSVRGWmdNRTlWYUhta1d6ZVRJQXZNQmxtZmtZNmpPZkNneGdJRFhidXRFOGk1cHktM0E?oc=5",
-   "source": "Patos em Destaque",
-   "date": "2026-11-13T15:41:00+00:00",
-   "summary": "",
-   "id": "78ac2096a50ef1",
-   "topic": "veiculos"
-  },
-  {
-   "title": "Sicredi Conexão oferece condições especiais para financiamento de veículos",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRHk3dzVXQWhBNHpSQmpTQTVvUmI5dUNTdXBsNFBobEd5S2dETWx2RmF4bXNXWGFwYzdIQUZuLW4xVmRWNkxJU05iOExBU1F1UzVEV0VBR1pPNk44UzR5OEVnbHBudmt4UkNfNnJUTGU1aUczb29GQm5UVlJqdDlfbnZDRlNMakx4by1MVWIteUtSYjdFeXM3NUlaVjVqbE1taTRwQVRycEh5SHU3T0pLdUJsdzhiUQ?oc=5",
-   "source": "O Alto Uruguai",
-   "date": "2026-11-13T13:33:00+00:00",
-   "summary": "",
-   "id": "d467b3457996e8",
-   "topic": "veiculos"
   }
  ],
  "normas": [
+  {
+   "kind": "Resolução BCB",
+   "number": "625",
+   "title": "Altera a Resolução BCB nº 233, de 27 de julho de 2022, que disciplina os processos de autorização relacionados ao funcionamento das administradoras de consórcio.",
+   "date": "2026-12-15",
+   "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o+BCB&numero=625",
+   "source": "Banco Central",
+   "id": "n-a9ea02af142b10",
+   "topic": "regulatorio",
+   "firstSeen": "2026-12-16T04:16:31.306927+00:00"
+  },
   {
    "id": "camara-2661156",
    "kind": "PL",
@@ -2328,8 +2339,16 @@
    "label": "CDI anualizado",
    "value": "13,65",
    "unit": "% a.a.",
-   "date": "11/12/2026",
+   "date": "14/12/2026",
    "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/telaCvsSelecionarSeries.paint?serie=4389"
+  },
+  {
+   "id": "sgs-226",
+   "label": "TR (diária)",
+   "value": "0,1690",
+   "unit": "% a.m.",
+   "date": "14/12/2026",
+   "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/telaCvsSelecionarSeries.paint?serie=226"
   },
   {
    "id": "sgs-20749",
