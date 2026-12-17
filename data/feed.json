@@ -1,16 +1,43 @@
 {
- "updatedAt": "2026-12-17T01:45:25.470966+00:00",
- "checkedAt": "2026-12-17T01:45:25.470966+00:00",
+ "updatedAt": "2026-12-17T15:45:35.542129+00:00",
+ "checkedAt": "2026-12-17T15:45:35.542129+00:00",
  "fontes": {
-  "Google Notícias": "ok (+75)",
+  "Google Notícias": "ok (+78)",
   "Banco Central": "ok (+0)",
   "Diário Oficial": "erro: https://www.in.gov.br/consulta/-/buscar/dou?q=gravame&s=todos&exactDate=ano&sortType=0… -> Remote end closed connection without response (+0)",
-  "Câmara": "ok (+0)",
-  "Senado": "ok (+0)",
+  "Câmara": "erro: https://dadosabertos.camara.leg.br/api/v2/proposicoes?keywords=financiamento+de+ve%C3%ADcu… -> <urlopen error timed out> (+0)",
+  "Senado": "erro: https://legis.senado.leg.br/dadosabertos/materia/pesquisa/lista?palavraChave=financiamento… -> <urlopen error timed out> (+0)",
   "Atos na imprensa": "ok (+0)",
-  "Banco Central SGS": "erro: https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados/ultimos/1?formato=json… -> HTTP Error 304: Not Modified"
+  "Banco Central SGS": "erro: https://api.bcb.gov.br/dados/serie/bcdata.sgs.226/dados/ultimos/1?formato=json… -> HTTP Error 304: Not Modified"
  },
  "news": [
+  {
+   "title": "Com juros de cerca de 1,5% ao mês, crédito com garantia de imóvel vira saída para quitar dívidas",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQNnZYT3pTTDRRT3pmRXU4SVY0Ymc1SUFXb1lvZ1FzQllGRE5aZzViaDNBSDB2TkZSWWJfR1BUV05QcmIxUm1GSDVTUENZU3FiUmhTLVpacGxrbmVkci1ENkU0NkFfVXhoTEVFTWJzQmtLQ19Ib0Y0RXdsN0pqeUxkeWloSGdNaWhaa2pJdWUzVG1Oc2pRd01QLVBUUlV1YThGUzFBcktkSkdKSDRwNjctekw4WWJ2cllRbnZmNnBNUTNKX0EwMGJ1VG0xbDNVVTRYVnFYSFFOWm5SZ2dpQzBvcXhRZ2lZX0laMEs0NzlR?oc=5",
+   "source": "Contadores.cnt.br",
+   "date": "2026-12-17T11:12:00+00:00",
+   "summary": "",
+   "id": "d8a59cc3c422b9",
+   "topic": "imoveis"
+  },
+  {
+   "title": "Financiamento de carro: Mobi sai por R$ 89 mil",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWFFQTDVMQ2s4ODBQUFlLUFRwSUs3WFpvR0t6TnlkeGx2eVlKcExqMjE1SzVZSU1TcERaSEQxc2JfT0ZuMkJvTmZ4QUlVN0VoanlRM1VCaE5FcGozUXhxM1B1cHRiNGUwUVdaSlJId0dUekpRQmJoWmxTMGc2SUxSTlBJQmJCMmdIVFpEQUF4U0RkVUhLa3c?oc=5",
+   "source": "ativovirtual.com.br",
+   "date": "2026-12-17T10:37:57+00:00",
+   "summary": "",
+   "id": "fff912eab5c72b",
+   "topic": "veiculos"
+  },
+  {
+   "title": "Alienação fiduciária de imóvel rural: O risco que STF e STJ impõem",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcU5QQmtuaFRpTFNqdXF0X2UyUGIzalVuMDhZNC1zZGFvQmpFUGNRNDBnaFF1ZzFFVGwtN0x0QkMzdExpV3N1QklERXlPbGNTY3NNVFlCLUZNTlVfcUNXNW5uU1pDSlRhTk1IbWdqTGo1cmVaOUczUWRxT0RfdEo4blg3c0RYcEh3dW5MUnByUURPVFYySDB6d0RiZjdIMWdJZjRpZjJuNndCelk?oc=5",
+   "source": "Migalhas",
+   "date": "2026-12-17T10:10:21+00:00",
+   "summary": "",
+   "id": "89367000a51653",
+   "topic": "imoveis"
+  },
   {
    "title": "Banco do Brasil vê alienação fiduciária como benéfica ao produtor; Aprosoja-MT se preocupa: \"Risco elevado\"",
    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxORTliWDNReERIZmxFLXhyVXgxLURJc1pOQmNwdlZTVnVWSFRVZFdoNVFGVHVhRXpoVjdTRHRXRC1uNW1ycmhwVVRGWlNzd28zWTJtWVA4QndXeTNiNUVDN21SWklQSmQyZFE0SmMyWjcxRnV1VG4xSV9UZjJVUUhuNzRJaXd2Ri0zeThnNVRLcWdpU00tZWs3alFGRXFiTThCQzF6Nl9GQ2RjV19nVHIzVW9jbGU0THJkZkl6MGZEd05ONUNJRzVMdFZUQzNhZkw5WHhfekZGNElJRng0V2c?oc=5",
@@ -36,6 +63,15 @@
    "date": "2026-12-16T15:33:55+00:00",
    "summary": "",
    "id": "6ab2434b116bd9",
+   "topic": "imoveis"
+  },
+  {
+   "title": "Minha Casa, Minha Vida deve ter até R$ 195 bilhões em 2027, diz ministro",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWmk3SzVqbDluZXZFYnJBWGFfcE5QU2cwMUpOUGFsV3FMbmlWT1U4bkVfSUs2TEJlbEJ6MWU4RldkRzdpRTNJejhoSURFcExiN3A5UkFtal8zQ0tsWWZIelBXeGsxR0VsQ3lHWFRkbllaVEtMX3I3bmJQZG5OTTdZY1pLUHplZ1ZkMlhXa1UxcXVvcU1SOE1DRERCN2lDUFRXMlNz?oc=5",
+   "source": "portas.com.br",
+   "date": "2026-12-16T13:40:19+00:00",
+   "summary": "",
+   "id": "bd8652f3a5fdb0",
    "topic": "imoveis"
   },
   {
@@ -244,6 +280,15 @@
    "summary": "",
    "id": "964ac88df2ae43",
    "topic": "garantias"
+  },
+  {
+   "title": "Detran acaba com vistoria para emitir segunda via do documento do veículo",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONFpRZDJna0hpR0xLR0loNlBTeHZ4YXpRTEVVajBFbXRKZFJkRGxUZ1N4TlE5dmtjSW0yYWpxVlZGXzVWcXJ2cnRueFJ0S3lZNGR0a18ybk03NHVpTFRCbFZBdF82Z1dmbjRHdkpCQkVZS3N0dno0Vzk5d05LcXpWU05kRE82czY5MmJVcDctVkVZZlpMYnc0T19MbUpHeTNVRzByQlIxd2VxYV9UQVFpZUxqRDlzX2RBMUHSAboBQVVfeXFMT09XNDFyVnp5cVNfY2YyOC1PNGo4VjVPdkJkY1MySmF2SUxUenFBejBkeTc5SENoX2JaYVlQSDRhUTEtWEZiQTNHYUlqSklRUFlGS3pMdVFEUG5Xa1Ntd25jZ1RfbGFHVklKNWtJc3dGMW1PalJKYTBuYkFuQl8xNE5rM1ZrMmx1T2lPTGpqbVpBNGxEUWpzWV9qN3pSbTdRWXdOUEFtY2xCWFgycHFzc19aRlB6aDhrMEhn?oc=5",
+   "source": "Cassilândia Notícias",
+   "date": "2026-12-14T18:03:00+00:00",
+   "summary": "",
+   "id": "17d075c40d3bea",
+   "topic": "veiculos"
   },
   {
    "title": "LCI, LCA, poupança e CDB: quanto o 13º salário rende em diferentes investimentos após um ano",
@@ -1945,51 +1990,6 @@
    "summary": "",
    "id": "a846c8866503ef",
    "topic": "imoveis"
-  },
-  {
-   "title": "Corregedora do TJBA cria novas regras para leilões de imóveis e uso de bens já financiados como garantia",
-   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPWjd2ZUVnVmN2c3RmRnBaenVUU0VHWDRFdDRBb0ROY3drS1pmTG94LWdtSUZQRkloU0xIQlJtajdlaDh5UzNsUHVPNC1IcnVyZWZwUW15M205U0NBOVpJREJZX0dhVDR2enhfTC1NckJRUnVob0tpN3QtTzV2dDRaOFMwYXhOT2UxZ3dSRHU3bkJsUG4wNE9IVzVuZG1HSEJjUnhGQXhRc3NqUXBmcURXVWsyY2Jaa1ZuSHhrOHkyRnl4Y3UyZ1c3REZad3hRMUxvUG9qSTJxRi1yNEUxbUp4bkZFVDd0OFRZR09BSkg1d1Y3QTJYLUhxUNIB_gFBVV95cUxPV2pDWnhNM0wyUDZIY0FPS2hKZjVTWVZTVUtzRDJNdGdzT2RyeVBfblk1d2FJN2VBejNqQURsTXdDdWpqR05oczVEbTdLNXVXOFdTQjR2YzluWFlvcVhFNXRLZXdhdE1xSC1RcWtyWmw0T0NaNldnakZZbmJYaTE2d1NKTkw1YXJrQkVCYlh3b0xwcXh4WXc5SjFlZk5Wbk5QajVnYUpOQy0zVlpaOGQ4NlZNRm5PMU1ZQTR2eWpudXEtY3Y3U1F2UEduZkpyZWI2Rm1vaEViRG1ST2FXZVhNZVFZNnhwTFhkTXItSHcyaVRxZ2xBbktPZm9RWnJFQQ?oc=5",
-   "source": "Bnews",
-   "date": "2026-11-17T13:30:00+00:00",
-   "summary": "",
-   "id": "ceaee652edce4e",
-   "topic": "imoveis"
-  },
-  {
-   "title": "Caixa avalia seguir bancos privados na elevação dos juros do financiamento",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcGRrc0NFWU02STVpelg3Z2RhSnVLUzVMWUZ1WFItVUV3Vm9mNlNySWhtTktCTFo3QmhoNWs3QzUtRU1BOFRxTkdNajA1a3lzUFNmbVJudEE3UjZpZDQ1cHJ4dk9ETld5alFlN0hTdmgxV1AxeWlOV2xGTC1sTU84R05MTFBnRXBtMEpkZWN2NmtuanF4a3R5R3Q5VktSSzFxN0dMWHB4U2JQaEs0RmpMWlYtd2ZYa2lwOFFQWFk5aw?oc=5",
-   "source": "Imobi Report",
-   "date": "2026-11-17T10:00:00+00:00",
-   "summary": "",
-   "id": "8d58efaa974840",
-   "topic": "credito"
-  },
-  {
-   "title": "Crédito imobiliário reage com FGTS, mas juro impõe cautela às construtoras",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRUpoWGktSDg3QlRIX3hQOENFalVIODdRTHZ3N1RrcEJtVDItMzNZdmNZbzZ0YXJzejI5RkFtT3VLUWh3QnVzbktmUEx4MGhicHh1QnloOE5mT1RBMUJCQkdTZW5KaXl3Y1JJQXhWTnVyaTZRN1BwS0J0YVZfV0pkMlFBVQ?oc=5",
-   "source": "Safra",
-   "date": "2026-11-17T08:00:00+00:00",
-   "summary": "",
-   "id": "814c9161551e0b",
-   "topic": "imoveis"
-  },
-  {
-   "title": "Quais são as taxas de juros de hipoteca vigentes em novembro de 2026?",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOR2lvTm5sMjlDZTlXa3UtcWF3cHdmTzBDb29PWUZCVlB5NjM2aGMzSkxOTVd5eTJUWDZZbHJFTUg0XzQzejNwR1lkQ2RmWW5CcnNSaVdpYzJmX21BX2tfcjM3WTlPazFrMmRLLTNEQWVIb29rUUo4Z2FTVUtveEFwMVp5ckxVMEl1?oc=5",
-   "source": "Vietnam.vn",
-   "date": "2026-11-17T04:31:25+00:00",
-   "summary": "",
-   "id": "0a9d69bf141af2",
-   "topic": "garantias"
-  },
-  {
-   "title": "Onze entregadores do iFood assinaram financiamento imobiliário durante Feirão em São Paulo",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaGxDYVgxaVd4TExiSUNBNzhmZFBnUmQ3YldYNHpvNmd1Nk1pUFpfR2JwUmZuRmVvUzdGRUktS1BqOTJsWGoxWUx3aV9feDlTVGI3OWR1UFZkSU12OFR4c2I1cWxTUlJwR3BUNUJuOEZhelVvOTlPbGdDdktwSjl2bU1tODJzUHBUSndVWjlsQmpwNUhOTWowejZHbENUazVEU2VFMURUY1F0a09ndEo0LWExV2YzaEdCVW5RVW5Sek9wQQ?oc=5",
-   "source": "55content",
-   "date": "2026-11-16T23:20:00+00:00",
-   "summary": "",
-   "id": "aac228320c914c",
-   "topic": "imoveis"
   }
  ],
  "normas": [
@@ -2319,6 +2319,14 @@
  ],
  "indicadores": [
   {
+   "id": "sgs-432",
+   "label": "Selic (meta)",
+   "value": "13,75",
+   "unit": "% a.a.",
+   "date": "27/01/2027",
+   "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/telaCvsSelecionarSeries.paint?serie=432"
+  },
+  {
    "id": "sgs-13522",
    "label": "IPCA 12 meses",
    "value": "4,82",
@@ -2331,16 +2339,8 @@
    "label": "CDI anualizado",
    "value": "13,65",
    "unit": "% a.a.",
-   "date": "15/12/2026",
+   "date": "16/12/2026",
    "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/telaCvsSelecionarSeries.paint?serie=4389"
-  },
-  {
-   "id": "sgs-226",
-   "label": "TR (diária)",
-   "value": "0,1690",
-   "unit": "% a.m.",
-   "date": "15/12/2026",
-   "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/telaCvsSelecionarSeries.paint?serie=226"
   },
   {
    "id": "sgs-20749",
