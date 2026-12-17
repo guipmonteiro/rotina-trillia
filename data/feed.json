@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-16T19:24:37.682050+00:00",
- "checkedAt": "2026-12-16T19:24:37.682050+00:00",
+ "updatedAt": "2026-12-17T01:45:25.470966+00:00",
+ "checkedAt": "2026-12-17T01:45:25.470966+00:00",
  "fontes": {
   "Google Notícias": "ok (+75)",
   "Banco Central": "ok (+0)",
@@ -11,6 +11,15 @@
   "Banco Central SGS": "erro: https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados/ultimos/1?formato=json… -> HTTP Error 304: Not Modified"
  },
  "news": [
+  {
+   "title": "Banco do Brasil vê alienação fiduciária como benéfica ao produtor; Aprosoja-MT se preocupa: \"Risco elevado\"",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxORTliWDNReERIZmxFLXhyVXgxLURJc1pOQmNwdlZTVnVWSFRVZFdoNVFGVHVhRXpoVjdTRHRXRC1uNW1ycmhwVVRGWlNzd28zWTJtWVA4QndXeTNiNUVDN21SWklQSmQyZFE0SmMyWjcxRnV1VG4xSV9UZjJVUUhuNzRJaXd2Ri0zeThnNVRLcWdpU00tZWs3alFGRXFiTThCQzF6Nl9GQ2RjV19nVHIzVW9jbGU0THJkZkl6MGZEd05ONUNJRzVMdFZUQzNhZkw5WHhfekZGNElJRng0V2c?oc=5",
+   "source": "Rdnews",
+   "date": "2026-12-16T22:18:00+00:00",
+   "summary": "",
+   "id": "d2093a107d6b1d",
+   "topic": "garantias"
+  },
   {
    "title": "A Omni&Co, empresa de soluções financeiras com foco em financiamento de veículos usados, planeja ampliar a captação em 33% para R$ 6 bilhões em 2027 para acelerar o crescimento da carteira de crédito. Desse total, cerca de R$ 2,5 bilhões devem ser",
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5JdFJPdUVDdnJrNUpDcjVWTEpUeEhtRDRwVmoxdnNwZTJDa0lkN2xuWnMxSGlRZTVrVjQ3aEF5TFJ4cFd2Um4yZkNjdzhmTFc1MlE?oc=5",
@@ -1980,15 +1989,6 @@
    "date": "2026-11-16T23:20:00+00:00",
    "summary": "",
    "id": "aac228320c914c",
-   "topic": "imoveis"
-  },
-  {
-   "title": "Banco BV e CashMe fecham parceria para oferta de crédito com garantia imobiliária",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQR0R3RHpUOTJ2dUoyZkFmZXRqdGdFWGNjUE5FT3c0X0I0RmdSUjhxX2dJN2pQbTRTZHBhaEZCdnZ6cExyN1ZHOUh1WUU3TmFlUm1USjNZRXZaMFFJNW5JZEN3ZFlDMENtSmhrMXN6MVlmZVJxOGRxQTZZallYQkY4cFF4RGM0Rm9Ud2hYOHE4SWltaThvWGtSTDg2Q2R6V3A0RXo2c2Z5QVVRZ2ZBTEhIbk1R?oc=5",
-   "source": "Brasil Inovador",
-   "date": "2026-11-16T20:55:05+00:00",
-   "summary": "",
-   "id": "ad5ce7b0ffc058",
    "topic": "imoveis"
   }
  ],
