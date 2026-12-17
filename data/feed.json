@@ -1,16 +1,70 @@
 {
- "updatedAt": "2026-12-17T15:45:35.542129+00:00",
- "checkedAt": "2026-12-17T15:45:35.542129+00:00",
+ "updatedAt": "2026-12-17T21:58:15.871749+00:00",
+ "checkedAt": "2026-12-17T21:58:15.871749+00:00",
  "fontes": {
-  "Google Notícias": "ok (+78)",
+  "Google Notícias": "ok (+83)",
   "Banco Central": "ok (+0)",
   "Diário Oficial": "erro: https://www.in.gov.br/consulta/-/buscar/dou?q=gravame&s=todos&exactDate=ano&sortType=0… -> Remote end closed connection without response (+0)",
-  "Câmara": "erro: https://dadosabertos.camara.leg.br/api/v2/proposicoes?keywords=financiamento+de+ve%C3%ADcu… -> <urlopen error timed out> (+0)",
-  "Senado": "erro: https://legis.senado.leg.br/dadosabertos/materia/pesquisa/lista?palavraChave=financiamento… -> <urlopen error timed out> (+0)",
+  "Câmara": "ok (+0)",
+  "Senado": "ok (+0)",
   "Atos na imprensa": "ok (+0)",
-  "Banco Central SGS": "erro: https://api.bcb.gov.br/dados/serie/bcdata.sgs.226/dados/ultimos/1?formato=json… -> HTTP Error 304: Not Modified"
+  "Banco Central SGS": "ok (6)"
  },
  "news": [
+  {
+   "title": "O Detran-MS volta a exigir vistoria para incluir ou retirar gravame do veículo, e a segunda via segue com dispensa em casos específicos",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5VdXJLV3ZBNVA2ZVBxQWZsNzdLVzFLNUJnb1BYbndQWlNGOVZlY0Zac1lKYThSWE5qU1NlVHZCY1VtdlBPWVZ5bzlMZTc1VWxLbW1Cc0ZyVTMybHd5MEtubHV1OERWUEp1?oc=5",
+   "source": "www.brasileirao.com.br",
+   "date": "2026-12-17T21:40:05+00:00",
+   "summary": "",
+   "id": "2b9e334edac995",
+   "topic": "veiculos"
+  },
+  {
+   "title": "Detran ajusta regra que dispensa vistoria para documento de veículo em caso de gravame",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbmg1enpzaEpIR25nNzJnbTlYdk9lMHFLekt4X2ZnRkhaTFBHclpmcHkzT3FPenBwTnBtcERaTHdjMHlsSlRFRTVLOTBkWjhxSF9rZERLcEFSbXpXSFVWOEtzTDZORnJtclZqcDRieW5BZUdhRVkyYWtTNzZPTXZJanJhY2VDUDRnNzZreWNPelpZbEZFNmh1MWJabjJPTkRmVzh4dnY0ZHNySTZrQlFRdzFmOFBhM01tRnc?oc=5",
+   "source": "RCN 67",
+   "date": "2026-12-17T21:28:54+00:00",
+   "summary": "",
+   "id": "d4989c3a3b135d",
+   "topic": "veiculos"
+  },
+  {
+   "title": "Conselho do FGTS eleva limite e reduz juros do Minha Casa, Minha Vida",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPc2RqM0o4bVFib1lkMWVYQ1QtS21JQ2JiVDhJcjZMX215VVBDUWVuU0NablRBRjNocjhtZW45Y3pyNXAycWhfWkM2TXRoTHRNWlR5cnRhMHlsSlYycjFJTDFZbF90Wi00TWdFemdfeWh3MXllbjM1OG0yTlFuVTZZc05uYXVoeXlld0tGemhUVzgxdlFiUGVyOWJCUVVubGd0akI3NUZMVHlVMm9CdVpmNHo5dGhvekU0VnlwYWF3MENKMVFK?oc=5",
+   "source": "Agência Brasil",
+   "date": "2026-12-17T21:11:00+00:00",
+   "summary": "",
+   "id": "8cbc6bc530e506",
+   "topic": "imoveis"
+  },
+  {
+   "title": "CashMe compara tipos de crédito e destaca garantia de imóvel",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdkFMWnR1M3ZjMlhtUThLN3ZUb1NUdGV1MVdidkFJZ2dCRjU0dlRYcmFuTGhxREZXc244WHVFV05jRF85ODI4RV9FeUpOYk5HV1IzYmdIZGRVcEZRdGJodVFwejFuVmF1TjBYem1lN1JyUmpLdXlLTFJwUERzbDhJRHZZUHBLb1lFbDRDSms3UFNRWmtjZzhNYS1OanFua1U0WHFqVTRLQ1c3Q25PaUxRZHZDWG9NMDV0Rm44dTB1SHgzdHdnaTln0gHWAUFVX3lxTE01T3lOb2N1ZUtKS215UmRnNDhjbndLT25DcFhLMmJXdnhWM1VNeTQ0ZUlrSkRRMlRZQWV6ajlqZmstZjI4d2dJLTJyS2JSbWlmZ3hTaFA2TDg3QmYxRWVrcG9EU0c0TmJMemZTUEV4MlFkSUQ0by1xM2d6TGFIQWhDMlNaOGxPZFNKdHRCcTBoNWs1Ym1HdXFrdmxvZ3dMajQ0X3o4MWVZaXVJbTdReUV3TFVZMnJKV3VhVmdJMUxGbEZGMkJicTVOd19ma3g1RWptZURpX2c?oc=5",
+   "source": "Valor Econômico",
+   "date": "2026-12-17T20:00:56+00:00",
+   "summary": "",
+   "id": "e36cefa212d01a",
+   "topic": "imoveis"
+  },
+  {
+   "title": "Bradesco Capitalização vai sortear quitação de financiamento de imóvel e veículo em 2027",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSVFYekZOanpBakQ1RzJFSnpMeGp0VlNGa2dZb1FFVE5RNkZtRHFKNTZGY2FQdG9zaHdwUFVwaENQWDVpbG9HT1dWTFdkRnZueTJGR1lvakV3elA3WFZWelRETFB0RU01eC1RM29SOV9LcUdEQ21jN1dQVnVhdG9JeDBqc0pCY2lPOVlOTXRSMWlSdHFMeVc4N3Fnd0xOWFBtLVB4NkhHTFh6OHo0UWkwd0t0ZktnN3B6?oc=5",
+   "source": "CQCS",
+   "date": "2026-12-17T19:42:13+00:00",
+   "summary": "",
+   "id": "a5b56c574baa38",
+   "topic": "veiculos"
+  },
+  {
+   "title": "Detran-MS retoma obrigatoriedade de vistoria para inclusão e exclusão de gravame por falha no sistema",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQR2xUdEhlZUxDU3lJVkpTSEhIWm5NNmhGTGc3d29Hdy1rcFYtY1diSHZ3N2dld3RNVmxfU2RaYWZxTWdmbTNVakVHNnpLbFZBaEpBNE1ReVpBM0huQ0VET2RjeWI2N2tXN1k4cWM3YmprYkpKVzNRTVNxbzhfTkVqQ3J4NEpFdmZNbmFBRk41S09VdFo3VTF4b0FxT3FINmtOd3FrdU1xeklfWTdCbUNjU3ZOSk1NRmI2c3hucHl0UUo0YzEteklhLWMwWExiSHdFVjVyQy1ORkdjdURCaE9NZlVnckxPRHBEbUxBMFVQOA?oc=5",
+   "source": "Hojemais.com.br",
+   "date": "2026-12-17T19:28:00+00:00",
+   "summary": "",
+   "id": "9750faaecb2cb2",
+   "topic": "veiculos"
+  },
   {
    "title": "Com juros de cerca de 1,5% ao mês, crédito com garantia de imóvel vira saída para quitar dívidas",
    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQNnZYT3pTTDRRT3pmRXU4SVY0Ymc1SUFXb1lvZ1FzQllGRE5aZzViaDNBSDB2TkZSWWJfR1BUV05QcmIxUm1GSDVTUENZU3FiUmhTLVpacGxrbmVkci1ENkU0NkFfVXhoTEVFTWJzQmtLQ19Ib0Y0RXdsN0pqeUxkeWloSGdNaWhaa2pJdWUzVG1Oc2pRd01QLVBUUlV1YThGUzFBcktkSkdKSDRwNjctekw4WWJ2cllRbnZmNnBNUTNKX0EwMGJ1VG0xbDNVVTRYVnFYSFFOWm5SZ2dpQzBvcXhRZ2lZX0laMEs0NzlR?oc=5",
@@ -1936,60 +1990,6 @@
    "summary": "",
    "id": "6446ee6b79c997",
    "topic": "veiculos"
-  },
-  {
-   "title": "Polícia Civil deflagra Operação Gravame Oculto e desarticula esquema de estelionato em revendedora de veículos em Cuiabá",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOTElmSkJ3dko0bXVuaFZwNWt0X1Y3dWxYYUZ5MnV5YzBIZTRUcDdkSGpoeHZZa2M5RjN5SHdJLU1CelRxSVZFSm81OUdrMDI4RWtNa00xbTZNaHAtOUpha0JrZXpoS3VUYmpfUFdzWTc5eTFZcWhxaTBVNDR6U2RTc1RXYUZuVkZRRkpLanRLM1VUdFFLVzdDT0c2bFRHaFBmaDdlQzZCbHdfeUg2TURDNldfbFlrMmRhRTB3dzZXM2N6OWlfRl85M0o3UWJQRngtNWRYMmtmRVY5NWs?oc=5",
-   "source": "O Livre",
-   "date": "2026-11-17T19:00:00+00:00",
-   "summary": "",
-   "id": "9e8ea487250b58",
-   "topic": "veiculos"
-  },
-  {
-   "title": "CBIC destaca papel estratégico do FGTS para a habitação durante sessão solene na Câmara dos Deputados",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVHJLdXZUYmE5WHhIbTNIN3V2aF9qMm1WQjlQM1FMWDdaa1NwaHlIVEVoOGVQazVxc3A5TWE1NE1HcVU3dmVmLWxYTUg4bWFYcC1SUUhfOHNQSHpOZ1ZfblFnT2J6STVLMlpJVUNUZ2tWOUF3SHdaX2R0OE5jRF9KZ3U5TEZDWFZJbkk1YzNyTUIzbU9GNkRHUHYxTE4zbTVXVnRKTFpkd3FGQnZrVzZrNXI3QnBjZjdTSDgwajB0dw?oc=5",
-   "source": "CBIC - Câmara Brasileira da Indústria da Construção",
-   "date": "2026-11-17T17:56:19+00:00",
-   "summary": "",
-   "id": "2d7a3cb5b6093c",
-   "topic": "imoveis"
-  },
-  {
-   "title": "FGTS destinará R$ 144,5 bilhões para financiamento habitacional em 2027",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPd2c5SjRIUUZjZzNFWFJmUVJEUTZXM251RER1U3hMcHVaZ1h2Q005dEJHYTRITmFEUDBYdk1WTkRRcjlDRWY2cFRhMzJ1cFI4VU02cHd0RDBHbjNjYmtMTm8tN29YUXhjNF9mZlhhQThuMS01UG82Mk5qVHFWT19mQ1Q1TGdnQzVhcS12V2pQMjFwc0dUNWh6cHNFUQ?oc=5",
-   "source": "BA de Valor",
-   "date": "2026-11-17T17:51:19+00:00",
-   "summary": "",
-   "id": "40efec24e786b1",
-   "topic": "imoveis"
-  },
-  {
-   "title": "Último do ano: Feirão de Imóveis “Semana Minha Casa Minha Vida” tem mais de 5 mil unidades, com entrada a partir de R$200",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPTW1rXzBkSWhSbjY3c0hGZjNGRnBaR3B5OUIxTXVwVEdUS3NNekhuam5Bano0TU00T3ZnNjhPZ1Q1ZGU3UEd6bjBiT19kYTNwd2hxNjR5QTRRN3dSMm90eS1wRXFEenkxTDByWjIwOVptNHlkdDhFaVUxNGpZdkJ4Y0ZnVEUtNENZV3F6OEhQcEpXc3VUdjktdlJMdF9aM2NLVHJScmxSQ3RiZ215VERWRXE3VWdxVzdjWmFFWGN1RzV6ei01eGxrcE9tdEUtSlVNT3NjbXJETWotdmFUR0JzaQ?oc=5",
-   "source": "Boca News",
-   "date": "2026-11-17T17:42:32+00:00",
-   "summary": "",
-   "id": "4cd3cc395bca21",
-   "topic": "imoveis"
-  },
-  {
-   "title": "Banco Bari e Porto Bank ampliam parceria para oferta de Home Equity",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUU9PNnZ3QVpYcWFROVEtSGhLRXFITW1MeWdKZnNkalVmOUphUmlDVmY3VXpnaWFlMkxXLVF2M2lYQjlWT2JYVGJoS1cyQkpJenB0OE5VZnptRXM4d0VjR2YxREVsNHJPRnBPckxmWnBCVkg0ZGxRUjhCbTVBVWhWREdyQmpvSFZXSFBIQm5ianF1N2lpVFJZNk9yeTh0TnNvWnU1T2NjWFlqdldLbG9KOEpMaGRaaWtzSldvWS13?oc=5",
-   "source": "Sala da Notícia",
-   "date": "2026-11-17T17:03:38+00:00",
-   "summary": "",
-   "id": "91bb8a3b4f3deb",
-   "topic": "imoveis"
-  },
-  {
-   "title": "Crédito com garantia de imóvel pode financiar energia solar",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSTFNdFNBQUU2ZW5HYVRtQkFKeDRxYzAta0FvaG9XZlN2bkF3WUM4Y19JWnYtNDlhYVdfU2FMSEw4WlZnSXNBV1Fzend1amJrLTgtUmNaQkttMzdLdGVfM3lGTjNURzh3MXRsTHJ1akNiQWRFdWwtMndfYjFsUVVMcm1PRWh0cVRHQWJOa08wM3dBdnVWdGxkY3FMOG5ZMU9fT3R6SGdndWk0U1h5aHd6X2YteERZZ05rWG45TkxWX2VVVGxuM0HSAdQBQVVfeXFMTzhJcnduTlV2eEFEckl5d3RXcVkxVThIMjRLampuNWc0ZUhobXVXc0QzV3VieC1oYndCcWZwVnB6YkgyaXdOLUlvUElCUEhaaHREQ2szZE5CU2ZScFRVejc3S0hVN01pZklDLTUybVJRU3hPUThERjZQbEUwLUozMzl6ZjZVeXBWeF9BQ1NHTDNRdXNLUWhiRVpBTFFJcWdZRGZVdnNRZW9vVmZLM2lKbExfTmpaeGNIY1FJYkpybUJ4MGVTRWtOeFFFZm53cmNSdFptcjk?oc=5",
-   "source": "Valor Econômico",
-   "date": "2026-11-17T13:51:31+00:00",
-   "summary": "",
-   "id": "a846c8866503ef",
-   "topic": "imoveis"
   }
  ],
  "normas": [
@@ -2341,6 +2341,14 @@
    "unit": "% a.a.",
    "date": "16/12/2026",
    "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/telaCvsSelecionarSeries.paint?serie=4389"
+  },
+  {
+   "id": "sgs-226",
+   "label": "TR (diária)",
+   "value": "0,1689",
+   "unit": "% a.m.",
+   "date": "16/12/2026",
+   "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/telaCvsSelecionarSeries.paint?serie=226"
   },
   {
    "id": "sgs-20749",
