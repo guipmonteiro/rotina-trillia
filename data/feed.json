@@ -1,16 +1,43 @@
 {
- "updatedAt": "2026-12-17T21:58:15.871749+00:00",
- "checkedAt": "2026-12-17T21:58:15.871749+00:00",
+ "updatedAt": "2026-12-18T15:42:32.222276+00:00",
+ "checkedAt": "2026-12-18T15:42:32.222276+00:00",
  "fontes": {
-  "Google Notícias": "ok (+83)",
-  "Banco Central": "ok (+0)",
+  "Google Notícias": "ok (+81)",
+  "Banco Central": "ok (+1)",
   "Diário Oficial": "erro: https://www.in.gov.br/consulta/-/buscar/dou?q=gravame&s=todos&exactDate=ano&sortType=0… -> Remote end closed connection without response (+0)",
   "Câmara": "ok (+0)",
   "Senado": "ok (+0)",
   "Atos na imprensa": "ok (+0)",
-  "Banco Central SGS": "ok (6)"
+  "Banco Central SGS": "erro: https://api.bcb.gov.br/dados/serie/bcdata.sgs.226/dados/ultimos/1?formato=json… -> HTTP Error 304: Not Modified"
  },
  "news": [
+  {
+   "title": "Detran-MS volta a exigir vistoria para inclusão e exclusão de gravame em veículos",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPaDVpcjd6eHN0d25hVTZmSDRVRGpLd0pJYkdKTFhoZTlhZlJJV0tuVnZkV2h6bVZiZXRiNGd3Q2VfZ2RKMGM1Z3dQcVNUcWZ5NzhzdXhjSE42VXJhUDZzTzlIQmNtdjBQTkJCUFBiWjN0OVVaVWVxNHNIb2RyNmhmb3VsTXQ2bVJ1NHpTRXdsbHhSaGdzQUpwTWlFSjRoY0pKNkNQb3VZaU5YY2ZXSVVSeklpbmJISGRoNTFRVE1hUTU3RGo4TkpnV19FUEpjQXZJ?oc=5",
+   "source": "Capital do Pantanal",
+   "date": "2026-12-18T12:53:00+00:00",
+   "summary": "",
+   "id": "1707aab295f683",
+   "topic": "veiculos"
+  },
+  {
+   "title": "Minha Casa, Minha Vida: entenda como ficam financiamento e juros",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNX3RNaGU1TGlPbFIwTU9rVm11VDJQSWNIeVNIdTlMc0U0cjF0THBEOUkxRmU5eURJSE13TDRiWTJ2TWk2aElBSzVYTmFXOWxIU0c0dW9lS2xCcGtvMk9CTTJDTGVfR3Z0alRBZmFLYTZINTRaTHBsUF9NTVZxX2I3Sl93TDRrODFRdmQ1VEdQdFpTT2FLRXQ3cDRSZVlNdzFLU1E?oc=5",
+   "source": "A Tribuna RJ",
+   "date": "2026-12-18T12:25:00+00:00",
+   "summary": "",
+   "id": "0c98a355fe35d0",
+   "topic": "imoveis"
+  },
+  {
+   "title": "Minha Casa, Minha Vida terá juros menores e imóveis de até R$ 290 mil nas Faixas 1 e 2",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1XSEhGeHdqVzZodGd1RzhLd21rMVpGbUc5Vjh5MnVJbHFyNm9LQk9XMzJGRjlLaHFrLVVRRVFIU2hGZHJTc213WFNaYUQxOFFhTXAzLThqYTFraGIxcFZsN3VLLW85MURsZUJod1JxaTUzLXNVZUs4UmtGVQ?oc=5",
+   "source": "portas.com.br",
+   "date": "2026-12-17T23:30:02+00:00",
+   "summary": "",
+   "id": "0a3b215eeecbd1",
+   "topic": "imoveis"
+  },
   {
    "title": "O Detran-MS volta a exigir vistoria para incluir ou retirar gravame do veículo, e a segunda via segue com dispensa em casos específicos",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5VdXJLV3ZBNVA2ZVBxQWZsNzdLVzFLNUJnb1BYbndQWlNGOVZlY0Zac1lKYThSWE5qU1NlVHZCY1VtdlBPWVZ5bzlMZTc1VWxLbW1Cc0ZyVTMybHd5MEtubHV1OERWUEp1?oc=5",
@@ -1713,6 +1740,15 @@
    "topic": "imoveis"
   },
   {
+   "title": "Detran-MS dá 10 dias para retirar veículos apreendidos antes de leilão",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcWl2NmRxcXhJdzZ3bXJmMWN2VmtFcDdmdUQ3eGE2Vl9QYnpqRm5tMkI4RmpLNkxheWJ0Tkg5YTBiMGVfeHg5VkxtcXZ2cERjUk9jTjdXb0RHRGJmZmItMm82MzNvenE4d0RDYTNXSUM5b0FYREhoUDB6cDMyeFhXNHIybHRGQmxjNkp6b3JhWnBaSnBCZnAxU2Q1Z1M5TV9n?oc=5",
+   "source": "Midiamax",
+   "date": "2026-11-23T08:00:00+00:00",
+   "summary": "",
+   "id": "c7ec351d788f88",
+   "topic": "veiculos"
+  },
+  {
    "title": "Itaú entra no Minha Casa, Minha Vida e começa a oferecer financiamento imobiliário",
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTHpIT3pjajMyQXpOdnQtLTNHa2xKNGN6TFRuYzFlOVE0MmExTXljbXM1OXRiVUVrNWtERWEtY0VYVVRRUURjZ2tJeXlUQlNtRnVUbXZFUi13U24yOE00V2xRNjVUa2RHejAxd09na1Q1cWlHZE1LR01KMmFLNmllaWo4bk01b3NOd1c3X0xHN0FRZzZoX2dJcGZPQlVwdE9LX1dCRjNBR1NXaE9LdFJjbE44bWJBczA?oc=5",
    "source": "Agência GBC",
@@ -1938,6 +1974,15 @@
    "topic": "veiculos"
   },
   {
+   "title": "Polícia Civil deflagra Operação Gravame Oculto e desarticula esquema de estelionato em revendedora de veículos em Cuiabá",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOTElmSkJ3dko0bXVuaFZwNWt0X1Y3dWxYYUZ5MnV5YzBIZTRUcDdkSGpoeHZZa2M5RjN5SHdJLU1CelRxSVZFSm81OUdrMDI4RWtNa00xbTZNaHAtOUpha0JrZXpoS3VUYmpfUFdzWTc5eTFZcWhxaTBVNDR6U2RTc1RXYUZuVkZRRkpLanRLM1VUdFFLVzdDT0c2bFRHaFBmaDdlQzZCbHdfeUg2TURDNldfbFlrMmRhRTB3dzZXM2N6OWlfRl85M0o3UWJQRngtNWRYMmtmRVY5NWs?oc=5",
+   "source": "O Livre",
+   "date": "2026-11-18T12:07:59+00:00",
+   "summary": "",
+   "id": "9e8ea487250b58",
+   "topic": "veiculos"
+  },
+  {
    "title": "Polícia Civil deflagra operação em Cuiabá contra esquema de fraudes na venda e financiamento de veículos",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRWdLdTJnTm42cFYxRVpoUzJENHpBSWwtRHViVWVKemFsRkpITjkxZjQtcVFLMkw3U2o5R0d6dVhIZVg5eUNDMGNReDFfclFxZFpjNjdrUjREVmN5YW9YZXdpSGZEX21XZG1LSE9fSWNjTDhmMjYtS3VDclNaRkl5am55ZkdfVzhVSnFMVDFoSHVMRTdTcXlWaDhHTHlKTFhROEhDNUJMLTJ4UQ?oc=5",
    "source": "CenárioMT",
@@ -1945,54 +1990,20 @@
    "summary": "",
    "id": "baf53c478fa6b9",
    "topic": "veiculos"
-  },
-  {
-   "title": "Esquema de fraude em consignado e financiamento de carros atingiu pelo menos 80 pessoas",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVzlTTVBFNWRZU0VzVEtVVVpiNnNBVmRmWWNzTm1UVEhZYmxTdzZhc3pyUlJBbE94ejBfMXFfMUdXUGZvNFhETXVFUWYyTnZsUEp1dndIWng3akhqNkFQb2ZueFRLNGUyRHlveFR0dkJZZjBtYnRrM2hYemdFZE5ZZU4tR29GRHhJNVFiQ053SUZBNGVmZ1BQbUtSOWdmLVZwbDZocEpId1pqQ3Bwb213VDUtUjlxdVhOVldz?oc=5",
-   "source": "PHD News",
-   "date": "2026-11-18T11:00:27+00:00",
-   "summary": "",
-   "id": "0b6bb033cbe23e",
-   "topic": "veiculos"
-  },
-  {
-   "title": "Três homens são presos suspeitos de aplicar golpes com falsos financiamentos imobiliários na BA",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRzRoWWVGZTZvbGEtZDhGT3pJb1ZXR2o5aGlwUDgtOVVSLU0yOEc2Z0dCMlI4d0VfSG9IM0ZEazJPTUJ5OVZuZUR4ZHpnN3p3aE9tYmVKQzZCMWl6aVRvaXBiR3dWcHlXMzVET3pKRHpBS0lEZURXU2xpVUdzYl92NDNYVWIyM2RuYVVDdU83QWRlZGZxOHcySTJQWjJybktpMlHSAbABQVVfeXFMUDB5RWQ1R0ZWRjhYQS1USk9IdDlzc2Q2THVfb2ItUGUzQ21BSVRkWl9pNEQyZVJ2VXJjQUNUVGxUYkszY1UzU0hvQzUwUXJLUXR3bmJ2aTVlbkU1Um5jUFBOVmVBamxsWmJzSVd6R2lEOGhzek5yb1NTeGswTjdmakROeVhOS09lVzNNNVZHUkQ3YUxDQ1pEN1hkd19yajJ2YXhheXV6eEpiQkJObWxTbFg?oc=5",
-   "source": "G1",
-   "date": "2026-11-18T08:00:00+00:00",
-   "summary": "",
-   "id": "5fa5f2b2a4536a",
-   "topic": "imoveis"
-  },
-  {
-   "title": "Caixa estuda elevar juros do financiamento imobiliário",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMWNCTHlJaGJEMERWeXZsbFh5SzExanpqMXl4REQ4aHFIeTdWN0pVeDBKSXRITkthd2tmNmdZMUhNdnJWZ3FSVVZBbEswQmNtTXZFM0FPeWU4YnZtLVd5Uk9ybE9BRXFwQmY0X2NBX25VUlM2MG0zWnllWDgtbUQ3dWtoWTllRlRpR2phMWpkdnU?oc=5",
-   "source": "Monitor Mercantil",
-   "date": "2026-11-17T23:39:34+00:00",
-   "summary": "",
-   "id": "7754dc5ce12a8f",
-   "topic": "imoveis"
-  },
-  {
-   "title": "Campanha do Sicoob Credibam oferece taxas reduzidas para consórcios de veículos e imóveis",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPdVVlWllyWW5wMGhzVlNSVXlXN29LRnI1eGNTUm80Um5OY2RFZUJVUk42Q1FFS0N4WldERWVWVFZfM1l1SHFRbkppVnk4MFFHU2lwZm5mRldqMkNWbjdKcVhOTHNFWk1QT0NXbG40UmJzLUlDUVZEWUt1dUNVYlJGaGJDUkFTSUZ3VlRla3I1NlYtemc5U3c5MWJzTnZrdzVTUXVMbHRSZGdYYjBtQUtyRURZQVNVRmo1WjVnN2p5aDd2OTB4WWczamhPZE8yZzA?oc=5",
-   "source": "Tapiraí TV",
-   "date": "2026-11-17T21:33:20+00:00",
-   "summary": "",
-   "id": "9f1647d5ca181e",
-   "topic": "veiculos"
-  },
-  {
-   "title": "Detran promove ação itinerante de veículos no município de Acará",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMkJ1VUlVZUs3MjJ6TVo4TmtSZHFlcjJCaTF6bmFtLVpHVTV3cDhRUHlpeDRQbUxXdE9Vd0pzSFJoSmJmRTJia2hsQ3RwS0lwbDMxTVo5M1FyUGhNRHRQZ2VXYjBkN0FMOEFMbmxCYnpvc00xWFBXVVVER1RVc0NRWjh6X0Q1SnVnblNjVDlndC0xZklTcm9mQ2pWMHA5SHExOGxaZWZpRQ?oc=5",
-   "source": "www.giroes.com.br",
-   "date": "2026-11-17T21:31:23+00:00",
-   "summary": "",
-   "id": "6446ee6b79c997",
-   "topic": "veiculos"
   }
  ],
  "normas": [
+  {
+   "kind": "Resolução BCB",
+   "number": "635",
+   "title": "Altera a Resolução BCB nº 233, de 27 de julho de 2022, que disciplina os processos de autorização relacionados ao funcionamento das administradoras de consórcio.",
+   "date": "2026-12-17",
+   "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o+BCB&numero=635",
+   "source": "Banco Central",
+   "id": "n-e95eacf0610f0e",
+   "topic": "regulatorio",
+   "firstSeen": "2026-12-18T15:42:32.222276+00:00"
+  },
   {
    "kind": "Resolução BCB",
    "number": "625",
@@ -2339,16 +2350,8 @@
    "label": "CDI anualizado",
    "value": "13,65",
    "unit": "% a.a.",
-   "date": "16/12/2026",
+   "date": "17/12/2026",
    "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/telaCvsSelecionarSeries.paint?serie=4389"
-  },
-  {
-   "id": "sgs-226",
-   "label": "TR (diária)",
-   "value": "0,1689",
-   "unit": "% a.m.",
-   "date": "16/12/2026",
-   "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/telaCvsSelecionarSeries.paint?serie=226"
   },
   {
    "id": "sgs-20749",
