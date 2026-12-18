@@ -1,16 +1,70 @@
 {
- "updatedAt": "2026-12-18T15:42:32.222276+00:00",
- "checkedAt": "2026-12-18T15:42:32.222276+00:00",
+ "updatedAt": "2026-12-18T21:52:32.336707+00:00",
+ "checkedAt": "2026-12-18T21:52:32.336707+00:00",
  "fontes": {
-  "Google Notícias": "ok (+81)",
-  "Banco Central": "ok (+1)",
+  "Google Notícias": "ok (+86)",
+  "Banco Central": "erro: Expecting value: line 1 column 1 (char 0) (+0)",
   "Diário Oficial": "erro: https://www.in.gov.br/consulta/-/buscar/dou?q=gravame&s=todos&exactDate=ano&sortType=0… -> Remote end closed connection without response (+0)",
-  "Câmara": "ok (+0)",
-  "Senado": "ok (+0)",
+  "Câmara": "erro: https://dadosabertos.camara.leg.br/api/v2/proposicoes?keywords=financiamento+de+ve%C3%ADcu… -> <urlopen error timed out> (+0)",
+  "Senado": "erro: https://legis.senado.leg.br/dadosabertos/materia/pesquisa/lista?palavraChave=financiamento… -> <urlopen error timed out> (+0)",
   "Atos na imprensa": "ok (+0)",
-  "Banco Central SGS": "erro: https://api.bcb.gov.br/dados/serie/bcdata.sgs.226/dados/ultimos/1?formato=json… -> HTTP Error 304: Not Modified"
+  "Banco Central SGS": "erro: Expecting value: line 1 column 1 (char 0)"
  },
  "news": [
+  {
+   "title": "STJ discute exigência para excluir crédito de veículo da recuperação judicial",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNY3lGOXBORFVLdENsajNZSlhpdWJtQ2JwcWxBVnJzVjRnRF9PYkpxdk9ac29ZX3FNbkhuUUdXb2twQlBvTmJiYWRWa29wemc5cG15OGtBZ2tqaHpaQWstS2xMUWZuR1ZzVDZSV1lod0FhM2xnd1hMckdLdGhuWXh1a1FKTmJOTDRyWkNKdUtsc3cxbENGRmgxYXlnRktQeVNnMkFvTzRfWldQaTdOZ0Z1bA?oc=5",
+   "source": "Consultor Jurídico",
+   "date": "2026-12-18T18:54:22+00:00",
+   "summary": "",
+   "id": "41b5d0f3291483",
+   "topic": "veiculos"
+  },
+  {
+   "title": "Minha Casa, Minha Vida: quem poderá financiar imóveis de maior valor ou pagar menos juros em 2027?",
+   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQOWYzdzBuRzVSVVBsTG1mbDljQVhKTHFraEwzOUJaLWtxa2xFeUxhTmN3b0V0ZU1vdlJQbGF2MFVFT3d4R3RiS2hHazlWNEZGaW1nc3hoWTFzcFFWVk0yVy03cFZLTkJDNDE5Vmd1ZkxINjNJaDZpVDVWbkdFdGc0MjNZSDM3TnpYT3JBTHMtQXd4TU1BWEt6bGM4eHM0emtxT29KWUgtR29nemRYNTBKTy1VNXR5UE80YnNLZUhLM0N6OHFUWThNOWdKd1ZzTjRhbUdKRFFsLXBLOEV1c0s1Rnp2TEp0aDMxSHFuOXR3ajdWVnVnNGY1ZVFhb3PSAYsCQVVfeXFMTTlCSEY1eWpaQVVKQVUwNDZrZVFHMlAwc1UzXzYtNU5EcFVuQUZCUlZlbnRsekIwcWNwUk84NkVkX2FRUXBIN00yQmV6bEc4b2Y3eTFkeGVJa1JteWZuQWpZU254bWhSOGY3WFJ2T3RvNm5xejBGSzhfRjFJU2cwRkVzaUkzQ0w3RF9ZZnRlUVFjUk9CN3VJRklfZFJHbzMyMWxWY1VrQVo2QWMwVmNTWlFvbXF2V1RhSFEydTlQMzR5OUMzei12VlFOWlRpRDdXTkxwZ281dTBDVWg3UzZEUHltTnQ4QWJZTDgwUGVSRlNPRWd5aE9xU3VYTE1pSmJIdlpWNGx2emNUVmg0?oc=5",
+   "source": "Valor Investe",
+   "date": "2026-12-18T18:23:21+00:00",
+   "summary": "",
+   "id": "1d31a862cd14d4",
+   "topic": "imoveis"
+  },
+  {
+   "title": "Adiamento do início de novas regras de financiamento imobiliário ainda pode ser discutido em 2026, dizem fontes",
+   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOaUl2dG5nN3hWTzFJVFRPT050ZEpoWEZqcllMbFUzT2ZNU0dEV05BWHlwMnVoc1diSEZnMUhISU5OcDFwUzBRQ1VBTGFiWDBrNHlBSFZEYzg0dm4yLXR6ZC1nOGVucHpHVU5oQnhJYUc5U2ZBMmVxeEJqNXg4Tk5ZTm9kU2xFWG9tWTdFT0FTQTBaNVJsX2JBMzBUYWJvZk5TNVNkazVGMHpxODR0YWpQQTc0d0Q2ZGxFTDU1ak5MRERZem9ZcTFRNVpfalhESFl4aFRCTWJ3WUlRbHFYYmFrcHhPb0tGYVRSWHFfTnZ0SmtmUVQ3NnFFam9YZVc?oc=5",
+   "source": "Valor Econômico",
+   "date": "2026-12-18T16:45:55+00:00",
+   "summary": "",
+   "id": "aa1e649882f90b",
+   "topic": "imoveis"
+  },
+  {
+   "title": "Minha Casa, Minha Vida reduz juro e sobe teto de financiamento; veja ações que ganham",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWVNYTEZKejdKbGlSbGtXV1VDM0djVDNBTjAzbGdzY2VlOHB1T0JFZmUwZXBSM043TlFINGZ3ZS1WcW1XWDhRLU9fWEhZS2ZuUjY5ejNkTHZqcXFZRzRoVDFTMDNPRHZDSmVNMzhYb1FiNXlOMVFSMUtPWklMc2xLT2NvUkpsSmV3c2UwSW9UdkJGRWFuelVpNzlZOWR5d3V5RmtoclMzb1ZDZ1JfVUFTeWcwMHV0VTJxT0NEOTBaSdIBxAFBVV95cUxNTEVsOERQdDJrTnpaa2l0SHpvbWxhTVRWanZIc3JsTHRTZmtJU0NVci1TZmJ5RTBfNmdydnNZMlBqUGJGZDY4c1VxXzcxdEJrbEFwbFRDN0swcFEweWFtN19MSnVQMkdXLURnVWdJZ1VHa1VhNW5oY0wwbGoxWmNVdHBZNGYtYzdvODdkb3E4cG51bHBRZXhoMGdEUnJWenQ4TVlJX0JrVzFTZmVoaERTWUN3T1Q5U3lhOGxKSTRHSU9pRHVI?oc=5",
+   "source": "InfoMoney",
+   "date": "2026-12-18T16:00:00+00:00",
+   "summary": "",
+   "id": "6c5f4dc881b311",
+   "topic": "imoveis"
+  },
+  {
+   "title": "Mudanças no Minha Casa, Minha Vida impulsionam ações de incorporadoras. Veja quais são as mais beneficiadas",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNalhHckR3SGt1WFpBYWlZcm05UHNUSmhfRWdtWFBjcHVEZk8zYXkydVpJY21rQ3FmMy1SLWFCdzN5RlRVY0F3VVhqMU0wTzZNbFFUMVp5V3F1TTRGTDFCck5mM091T0g3cUtXbXdWQl8wTGJHN3dHM0hET0pMeFM2MERYLU5QMG5scE9vMUdlZm9HSGlNT2NCUmJMOGh1MmQ4bXU5VFRZWWZzQ0NmVHduczR5VEZtWE1EUU1jbGdHaTB2Q1R1X1lnRk5iZi1QTlY5MVBiT25WWjZQaFdlUlZF0gHkAUFVX3lxTFBMYnVRTVZJbUZLTndKZ19CYmtpcGhPZXFUMUVxMkVQZDVjVjAxYUZuYUZoSkRLc3pzc2FGTkVtQkVVSEhCb21vYUlCdjFyNkFBNGw3X3ljWThTbXdzXzdlQnpRNWtrb2NGcE5iZUVBR2VaSXB5ajVuZ01hanZoM2NNWkVFOG1ucWI5SmJ5c0hWZ2VIUWNwVzRqRl9VUzZNanBXNWlYTkRRaTJ6WmhJcjl4UkNQQWU5a3dkVWZNeUZCUThCSkh5TjBvUHFUMjFsSlUwODlWUkU4R25YS1c1SG5SZzZkbQ?oc=5",
+   "source": "InvestNews",
+   "date": "2026-12-18T15:51:53+00:00",
+   "summary": "",
+   "id": "2938b62e879264",
+   "topic": "imoveis"
+  },
+  {
+   "title": "Região Norte tem menor crescimento do país no financiamento de veículos, com 2,1% - Acre Agora",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUm52bVFGOFZXRDdzMG14eHF4MEpmQXBGazN6WHU5eGRMRDUwMGotZzBickd3UHRQYXlQMXc5ci1NSXV5LW82QklDUWZvWVZ3RWJIam5waEJlMUNQYngxYnMtTEdqODQ3TXhwR2lRWDBIZnJDNDE3Z2ZxNjhoRkxLMk5ya2ZEeUtuai1ReTFHR1RoU1R0blY3XzlkV3EtYnpuMXREcUd6VFU5TkJNMVRQRDNn0gG6AUFVX3lxTE5xUE9iNldaSlRXZS1IaTkwTTZvaGpRUW9RUWYzVTE1LVE0SmpHamk4YTUxMC1jRC1NNkNaWVpHeldtVWN3SWNCRGNRLXY2TWNCckdvaTJSaS1TOGlhdktGVHVsVUdWZlZOcXVMaksxQzVDOW0tdHRZWFZVSTJ1LXF6TDZTQksxYXFwa1ZyWWVPaFVvNVNUNXlkNDBZVFViLTdPZ1h3MHlMRTdmMnFhYVk4amZmWlZUbnpvQQ?oc=5",
+   "source": "Acre Agora",
+   "date": "2026-12-18T15:38:46+00:00",
+   "summary": "",
+   "id": "7b5f9bc7a4cfb3",
+   "topic": "veiculos"
+  },
   {
    "title": "Detran-MS volta a exigir vistoria para inclusão e exclusão de gravame em veículos",
    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPaDVpcjd6eHN0d25hVTZmSDRVRGpLd0pJYkdKTFhoZTlhZlJJV0tuVnZkV2h6bVZiZXRiNGd3Q2VfZ2RKMGM1Z3dQcVNUcWZ5NzhzdXhjSE42VXJhUDZzTzlIQmNtdjBQTkJCUFBiWjN0OVVaVWVxNHNIb2RyNmhmb3VsTXQ2bVJ1NHpTRXdsbHhSaGdzQUpwTWlFSjRoY0pKNkNQb3VZaU5YY2ZXSVVSeklpbmJISGRoNTFRVE1hUTU3RGo4TkpnV19FUEpjQXZJ?oc=5",
@@ -1551,6 +1605,15 @@
    "topic": "imoveis"
   },
   {
+   "title": "Crédito habitação: se tem 60% ou mais de incapacidade pode pagar menos juros com apoio do Estado",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBBT1NuRWk3eFkweWRQSGhoa2hCbUxFXy11WC1mWUowOUlJeGNkbEQwbWtMaGtzbThZLTl0U3A1clpRb0FIVzE0NmRoMFVEb1l0NldfcXNBS2RwNXVQWmpManNXSXBnMWVldHZVSGVMS3VKd0FjWWc?oc=5",
+   "source": "Ekonomista",
+   "date": "2026-11-25T08:00:00+00:00",
+   "summary": "",
+   "id": "bcaf5de08e9572",
+   "topic": "imoveis"
+  },
+  {
    "title": "Financiamento de veículos pode saltar para r$ 1,5 trilhão no país",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVUxJVDVGSlhSaHpkTG5TdXZMOGd2YUUwVkp1aXpfUjFxZHZibVZ1Tjg0dWJPUUZkbk9nUmNHRmQ0TjdjSnhQbUN2bm81Q2RGcWVPdlVGWDc1UnIzN2dQcjdZNUVkTzlObUpXSnpNbi03cE4wUUJHUElXblRfZGpzRFZhNEVVSWw1WERVdXY2OHcwV1I3QWV2UzNKajY3eXpZYk5vUTFB?oc=5",
    "source": "Agora Litoral",
@@ -1927,69 +1990,6 @@
    "summary": "",
    "id": "4ab019d5b171a1",
    "topic": "garantias"
-  },
-  {
-   "title": "FlowCredi aposta em saúde para ampliar mercado de home equity",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPV2pmeXBYVm96ZFFWbGNXRjdDLTIxZUo1NDZzMVZpSThXNGNrcXFiYkRNdlJ3TUdXTFNROFItSXptSEFvbTJudFg3dXp2dmJHNVFuM1FXVlF0dC1WUUo0QjJkN1FNcnVWRVgtQjVnUVZFVHBrcHBtU0x2MG94UkhpS2Jqakx0TVB5UGQ5aUlWTGFrSTlHaklRSTMxX0dLVUMtOTRNNXFtVDUyUQ?oc=5",
-   "source": "Startups",
-   "date": "2026-11-18T18:10:40+00:00",
-   "summary": "",
-   "id": "594114b9bd3f50",
-   "topic": "imoveis"
-  },
-  {
-   "title": "Caixa de Financiamento Imobiliário da Aeronáutica celebra 47 anos de criação",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNamp5M09uUWtIWS0xaVctOXRkanE0d18yS0RGMkFnQ05QbUt0eUt3bXVhYTdEZU11cm8wblhmcGhhQTlHRUhUbGRmRzdhVEV6NUlwVURieEpkMFU0M0hoUlZzRTZxMFM5NERldXFMSUEzYVo0dTN6Nk5yVVd1bExESUY4QjdDeXJmS1AtSFFVUlJRaFNYM05YRVNHbnpSNkdGNlo0dGhGdFR4UmhScTd0NzhyeEtYbWdBMkZXLV8tOTA3Y285LTY2T1UzV2RmUVV0YVk0?oc=5",
-   "source": "Força Aérea Brasileira",
-   "date": "2026-11-18T14:59:56+00:00",
-   "summary": "",
-   "id": "a3af0eb7403deb",
-   "topic": "imoveis"
-  },
-  {
-   "title": "Sicredi oferece financiamento de veículos com primeira parcela em até 90 dias",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9TYWw1bzF4TXRrb1BZM255RmFWblNTMDlxaWRTN25TMjJKblBnQm5ESTN1cUdYbGwxOVpSdGVVd1o5S09fVWdQU2pKMlJRNFk1WlVEeW9ySzVZdDZOVThULTdaNGF2VzhrQXZSOWVKb2lGUU1Ga0E?oc=5",
-   "source": "Jornal da Fronteira",
-   "date": "2026-11-18T13:00:11+00:00",
-   "summary": "",
-   "id": "e2e9e2152c52ed",
-   "topic": "veiculos"
-  },
-  {
-   "title": "Judiciário, mercado e setor produtivo debatem na FIEB os desafios e oportunidades do Marco Legal das Garantias",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOblJwVXZaNU9CalFKeXdDdnJmMmRIN3VXQ21wVGtOSHlqNXVETU1HWmdRdHBXcWdFOHNvcnBmU0d6VWUwb2IzdkY4VVdlODA1cWxuSGVsX29xVzN2NlJLTW1DdE4zb3lEckFIZHMtOEVMNERlRmtSeHdKYUJJcU9Sd3dFVmREeXJUYVJSSWpWX3h1ZFpnQkZ1MlRuWHBORGFzREUtN3ljRE9xLW9oRHFmYzVqZWxBbmtZc1JKalZEU1ZEQ04yeHVWNzdVSWtqU1RBNWxmQ1ZQZnZmRW8?oc=5",
-   "source": "Sistema FIEB",
-   "date": "2026-11-18T12:45:52+00:00",
-   "summary": "",
-   "id": "a9187c4d46b7a1",
-   "topic": "garantias"
-  },
-  {
-   "title": "Operação Gravame Oculto mira empresário suspeito de fraudar veículos de 81 clientes em Cuiabá",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOYTk3d1p3ZXNZb25BMUNxZTRDM2lMNGQ2REMxM0Rkak1oNzlFdkx3LXRaRDVOUk9SWk5kNDlzMXAzWWo0Wm5pbG9YZnI3ZUZxOG5aS0c4TGc1a0lIUE54eGUtVmVlQXJjbDZqM2hYdXV2ck4zNDd3ZFlndDNiaUNuZE1UOHVTZk53WkQ4TklYdGpaX0ZXVkhzbUMtR2t6RS1tUm9kUHY2V19QUHFwVzBWRmhqeE1qSGZkVUladE9VdzhqS2d2UGVMVnNSVkRQRGFsSUE?oc=5",
-   "source": "Infoverus",
-   "date": "2026-11-18T12:19:00+00:00",
-   "summary": "",
-   "id": "eb5534cceb5c7f",
-   "topic": "veiculos"
-  },
-  {
-   "title": "Polícia Civil deflagra Operação Gravame Oculto e desarticula esquema de estelionato em revendedora de veículos em Cuiabá",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOTElmSkJ3dko0bXVuaFZwNWt0X1Y3dWxYYUZ5MnV5YzBIZTRUcDdkSGpoeHZZa2M5RjN5SHdJLU1CelRxSVZFSm81OUdrMDI4RWtNa00xbTZNaHAtOUpha0JrZXpoS3VUYmpfUFdzWTc5eTFZcWhxaTBVNDR6U2RTc1RXYUZuVkZRRkpLanRLM1VUdFFLVzdDT0c2bFRHaFBmaDdlQzZCbHdfeUg2TURDNldfbFlrMmRhRTB3dzZXM2N6OWlfRl85M0o3UWJQRngtNWRYMmtmRVY5NWs?oc=5",
-   "source": "O Livre",
-   "date": "2026-11-18T12:07:59+00:00",
-   "summary": "",
-   "id": "9e8ea487250b58",
-   "topic": "veiculos"
-  },
-  {
-   "title": "Polícia Civil deflagra operação em Cuiabá contra esquema de fraudes na venda e financiamento de veículos",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRWdLdTJnTm42cFYxRVpoUzJENHpBSWwtRHViVWVKemFsRkpITjkxZjQtcVFLMkw3U2o5R0d6dVhIZVg5eUNDMGNReDFfclFxZFpjNjdrUjREVmN5YW9YZXdpSGZEX21XZG1LSE9fSWNjTDhmMjYtS3VDclNaRkl5am55ZkdfVzhVSnFMVDFoSHVMRTdTcXlWaDhHTHlKTFhROEhDNUJMLTJ4UQ?oc=5",
-   "source": "CenárioMT",
-   "date": "2026-11-18T11:40:57+00:00",
-   "summary": "",
-   "id": "baf53c478fa6b9",
-   "topic": "veiculos"
   }
  ],
  "normas": [
