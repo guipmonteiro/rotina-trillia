@@ -1,16 +1,25 @@
 {
- "updatedAt": "2026-12-19T19:04:06.664910+00:00",
- "checkedAt": "2026-12-19T19:04:06.664910+00:00",
+ "updatedAt": "2026-12-19T23:50:01.194994+00:00",
+ "checkedAt": "2026-12-19T23:50:01.194994+00:00",
  "fontes": {
-  "Google Notícias": "ok (+89)",
+  "Google Notícias": "ok (+94)",
   "Banco Central": "ok (+0)",
   "Diário Oficial": "erro: https://www.in.gov.br/consulta/-/buscar/dou?q=gravame&s=todos&exactDate=ano&sortType=0… -> Remote end closed connection without response (+0)",
-  "Câmara": "erro: https://dadosabertos.camara.leg.br/api/v2/proposicoes?keywords=financiamento+imobili%C3%A1… -> <urlopen error timed out> (+0)",
-  "Senado": "ok (+0)",
+  "Câmara": "erro: https://dadosabertos.camara.leg.br/api/v2/proposicoes?keywords=financiamento+de+ve%C3%ADcu… -> <urlopen error timed out> (+0)",
+  "Senado": "erro: https://legis.senado.leg.br/dadosabertos/materia/pesquisa/lista?palavraChave=financiamento… -> <urlopen error timed out> (+0)",
   "Atos na imprensa": "ok (+0)",
   "Banco Central SGS": "ok (6)"
  },
  "news": [
+  {
+   "title": "Emplacamentos de veículos novos crescem 12,4% até novembro",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQWNYM3F1d0pjLWR4bFYzcXlBb29kazFGQlBCUnFrek10ZGYwV3BWZkp0czBIQ1ZSOUc4cFBidnVtZlpJbF9wNVBlQzNuaDdWTldSeWMtVXh6MVdIU2h5OE1UYVVSTURUX0FrUXR4MGZsV2tYZDhVdFBmTWt3ZVVaVGs4ajcxNTZCWWV5SnRKYU1TeUFub0dHMC12UTVLS09KdFV0TVdKb0V0Y0hqRVpQd0N6MjhjalZGYm9FZWZLOURXSHVsU3Fr0gHMAUFVX3lxTE9QbDhHa0tJN0JWdjU2aVJzbFlGdVRUX3kycXRVdEJTZWhQWEZKck1xdHBQQUc5VDNKY1hmOGduNlg4QUJCTExrZFBXZnJVRmlOa0t5Nk92cmpYR2dNOFNvUExfLXZxQ2ZZSV9sVmprVW95MTFNSkdWNGdlNFhfc0ZRZ3NGUF9qQ3J6UF9qV0c5N2Y0SEpTbWFUVGRlMFFRTUlGQnhVZ0JVT0dGajdTVnByZnZFMG5BeFFLQWI4UW9ta1NTTkp4QWpQUmljVA?oc=5",
+   "source": "Jornal Cruzeiro do Sul",
+   "date": "2026-12-19T22:57:00+00:00",
+   "summary": "",
+   "id": "85cb45c08c7050",
+   "topic": "veiculos"
+  },
   {
    "title": "Valor: BC é favorável a adiar regras do crédito imobiliário",
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWWljYklZdHBYVHlVR0UySUwyWjVGSjdCNy1LM3RuV2FnWE15UkUyZ3J1NzdSYUZaQWRMaEEzQWJueTJYejluZ2JpSzRSbWZwU0lzNU5IWW8xUThXbmdsWEJXYkotbzlaalRZdTV6M0VmTGwta2NwNjF5NzN5VjRvMEVSdkJWQTU3dmpkUTN3?oc=5",
@@ -255,6 +264,15 @@
    "topic": "veiculos"
   },
   {
+   "title": "Detran-MS deixa de exigir vistoria para 2ª via do CRV do mesmo dono",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBLNjB3R3dyTTNLZW9vR3BrQ0dXSE5PM3JZMzVpMkcxS0RWdTRsMjJmNHFqX2lOdVVQNG9jOXItdVp6cWE5WFVXSmpYVmY3QlJlZkxwejByY191MUhNRWFqZVdFOVc5Zkk2RkJZeVFYWE9FNlN1ZXhEclhXeUU?oc=5",
+   "source": "HoraMS",
+   "date": "2026-12-16T11:15:24+00:00",
+   "summary": "",
+   "id": "ce8888f03ffa91",
+   "topic": "veiculos"
+  },
+  {
    "title": "Governo avalia adiar mudança de 2027 no crédito imobiliário",
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMmNPLWtvOUZxQXRobnpiTUlTd1ZIX2lZNlVobkJyQTFHalpXZWVtTGliREFLZVdKMENwOFEzQ1h2NUg1VmZuS0loT3duMkN5UjVUbUU1OW15bW5ZVDhxZUhsanNhTEhBb2tpeEZYRy1iSE5uYUx3U2wzR1pwY2F4TUV3OUY4aUdxcFV0ZWRn?oc=5",
    "source": "Let's Money",
@@ -471,6 +489,15 @@
    "topic": "imoveis"
   },
   {
+   "title": "Detran-MS elimina vistoria para emissão da segunda via do CRV e reduz custo em 80%",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQ1dQSWNXRXBFYTJjaEoxVWgxYXo1NFVLdXR6MDVhZWZVbWFURDVPNk5UZXUwYl9sekZmZGp3QS1tMDJ4Y3NjWElwVmpmSzBsTW1nT1dNbTVLLU9GZHlOdVgxMGhEeW84N1huX2RvVnNJZnhSNy1rVDUyMU1kWGVPRER3ZzJiNURwRFNRX05MZTVoY3c3aF9EeHdjblFCNFktcFI3QlEtaWYtSGNKSWZzN2tJNWZWRWNiaXhOMHZxVVE?oc=5",
+   "source": "Jornal da Nova",
+   "date": "2026-12-14T17:28:00+00:00",
+   "summary": "",
+   "id": "f1fc33ecabe7f7",
+   "topic": "veiculos"
+  },
+  {
    "title": "Governo estuda retirar teto de 12% do financiamento pelo SFH",
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONjAxNUhyME4xVFRQQml0OFZJQ3lUcXVBR01JZ2MtWGJvYVl6c0xraEVFTk5OUC1kLW01REI3ZldJWEVrbEJvakVuYW12dDZxVVlEd0U4NTFMVnJqMXd3Z1R3UmNBOGUwUkVneC1QeXlMRGlJOHYxQzg0ZE5oTzc4VkllbHY4NzhkRTlMeXh1WWZQLWRwcXc?oc=5",
    "source": "portas.com.br",
@@ -487,6 +514,15 @@
    "summary": "",
    "id": "1f9b132afabc28",
    "topic": "garantias"
+  },
+  {
+   "title": "Detran-MS altera exigências para emissão da 2ª via do CRV com economia de R$ 200",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcTc1M1hlU1hXang5VXJqUzdJSndIRkIyVTBvQnFrRk1HV2xENnZwcmhBbnFFbTJuTzNGMFB3dURpZnNKUlRtRmJjajNicG1YU3lTSnR4c2ZtcjNHbUVXOXA0VTcwRUNYbmR0SnA4OExMS3JMd1RLM2I0RUs2LWUxRGRvZnBuVnhLQ2V4WHl2S3RuNUcxcm5FNDd5NGYwbkVhRGtN?oc=5",
+   "source": "Midiamax",
+   "date": "2026-12-14T10:58:00+00:00",
+   "summary": "",
+   "id": "b1514f5de06cbe",
+   "topic": "veiculos"
   },
   {
    "title": "LCI perde isenção em 2027 e pode deixar a parcela do imóvel mais cara; veja a conta",
@@ -1953,42 +1989,6 @@
    "date": "2026-11-19T19:27:20+00:00",
    "summary": "",
    "id": "87566367743eed",
-   "topic": "imoveis"
-  },
-  {
-   "title": "Operação em Brotas prende trio por oferecer consórcio disfarçado de financiamento imobiliário em Salvador",
-   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPbjNPcU1zVWRGMm9lVldJdng1YkFtdEUwc3lJMW5MSGpFUjRGU29WWUkyc3pIU1BScm5FOFBKbUNDNmo5cHkxNFM1WVBwNWplZl8xWUR5MEVVbGMyNHM5VFJoVmJBR01jWjBPUk16S2gtOFFmLWZrNldXdkt1aGtnalpoM01aMjFSM3JzaWx0TDE2bjVPWW5BcGdtOTVyTEtWNVVhQ2JJeW93SC1DdURwWW82Tm85NDBwcUdHMTFLZVJ3TnFzN253WU5uWWQwUExHb3pNZC1kRXR3SVFkUnJQcGg4RGZfWHNvZkw5QWZiNE5valdp?oc=5",
-   "source": "brado jornal",
-   "date": "2026-11-19T15:17:21+00:00",
-   "summary": "",
-   "id": "9fc9c952a5b07c",
-   "topic": "imoveis"
-  },
-  {
-   "title": "Financiamentos e alienações fiduciárias levantam dúvidas sobre a responsabilidade pelo pagamento do IPVA",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZVNaUjh3UGZEWlZkNk96NTYzb0FNZ1hPaWFRalVZX3JzblAxNHdvNGVPQllrbTRMSG0yMXA4d1R4aEhYMGFrMVUzV2l6OHYxMUZOb0NmUTNRR3Vqb3drQW9LOWVzb2NJd3hSdGpqRFRzOTVwc1Z2OVJib2E0TS1uOUJ2a2dIZlVVeDd3ZWRUM3FQaDlSNWdFSjJ3?oc=5",
-   "source": "Patos Notícias",
-   "date": "2026-11-19T13:54:00+00:00",
-   "summary": "",
-   "id": "e2b1cdfd235d07",
-   "topic": "garantias"
-  },
-  {
-   "title": "Novas regras do RENAVE mudam rotina de revendas, bancos e consórcios na venda de veículos usados",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVml1S2Yzd0V4WFJWTjJrTHJGeXpqM0NFM3pxQU1fQi1tckY2bjFfXzNaeVFxd0gzeEgxR1QweGN5cWlMRHJOTmtnRjkxaVl4bXlTX0hnNDBrdE9HcTRjYUI0Yi1vNDAtMmVoQkZCQ1UzLV9nemJMM0xqUkUzalFwX0EyRk9uSlIyX2k3Qi1yVkNGRWdXZm9OZ3JTQlJEUW5vN0hIenFDdk5VVFBOcXlaalc4LXhfVkt2TG5nVk9ER3hsY1hKZWZaTEJn?oc=5",
-   "source": "CenárioMT",
-   "date": "2026-11-19T13:46:39+00:00",
-   "summary": "",
-   "id": "2e533e8a09b6e9",
-   "topic": "veiculos"
-  },
-  {
-   "title": "Falsos corretores são presos por fraude em financiamentos de imóveis em Salvador",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbm1wRnJjYmRNWHFvdUlsZXJfTHYyNGZJN1V1X1pLalR6UUFwdE9UdDljLS1EN3BVdDZPZms3UHl3ZFI4UWxnZWRBZzZvUVg1RnNTc1RQN1kwUUsxbG1aM200WXBoTC1UZmViWVNvREk3NW0ya2VQTXJDRWhzX3dEdTV4cjFoYlZnX0xHcVZzcWlCVXVxaGstcEM5NXlrLVhteGQwZTlCakxlUU9JVTJsZVlXOG94dUM1RDljOVBRSElRSzF2MGEw?oc=5",
-   "source": "Jornal Correio",
-   "date": "2026-11-19T10:49:08+00:00",
-   "summary": "",
-   "id": "f68d32a6c757a5",
    "topic": "imoveis"
   }
  ],
