@@ -1,16 +1,52 @@
 {
- "updatedAt": "2026-12-18T21:52:32.336707+00:00",
- "checkedAt": "2026-12-18T21:52:32.336707+00:00",
+ "updatedAt": "2026-12-19T14:56:47.445203+00:00",
+ "checkedAt": "2026-12-19T14:56:47.445203+00:00",
  "fontes": {
-  "Google Notícias": "ok (+86)",
-  "Banco Central": "erro: Expecting value: line 1 column 1 (char 0) (+0)",
+  "Google Notícias": "ok (+87)",
+  "Banco Central": "ok (+0)",
   "Diário Oficial": "erro: https://www.in.gov.br/consulta/-/buscar/dou?q=gravame&s=todos&exactDate=ano&sortType=0… -> Remote end closed connection without response (+0)",
   "Câmara": "erro: https://dadosabertos.camara.leg.br/api/v2/proposicoes?keywords=financiamento+de+ve%C3%ADcu… -> <urlopen error timed out> (+0)",
   "Senado": "erro: https://legis.senado.leg.br/dadosabertos/materia/pesquisa/lista?palavraChave=financiamento… -> <urlopen error timed out> (+0)",
   "Atos na imprensa": "ok (+0)",
-  "Banco Central SGS": "erro: Expecting value: line 1 column 1 (char 0)"
+  "Banco Central SGS": "erro: https://api.bcb.gov.br/dados/serie/bcdata.sgs.4389/dados/ultimos/1?formato=json… -> HTTP Error 304: Not Modified"
  },
  "news": [
+  {
+   "title": "Polícia investiga escritório suspeito de oferecer consórcios como financiamentos de veículos em Franca",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOcE5XbF9yOEJLYkhRQlFZMUc2WUVZSC01bFFIdDBrZk8xeEVhTkUzTlhsa1lBZ3huOUZyelg0Vk5vU3prZ2E2MnZCOVlXSjNoRzhDdVBwMTBEdTUtTklwTmhfM3NyZ2lud0VxVWRRMV9aaFVteFI1WDQwaGRKMVFZamN1czFtQkh1NWNsdmQyeUxmSmM2X1lxUFlxSkFQc2FuWnlMXzMtb0Z4VFRSb0gxUFdjUUtyNUtObFVjNlE4NUxaSG1nbk5zbHZB?oc=5",
+   "source": "CBN Ribeirão",
+   "date": "2026-12-19T13:44:41+00:00",
+   "summary": "",
+   "id": "7a7f1e4638e44c",
+   "topic": "veiculos"
+  },
+  {
+   "title": "Gravame volta a exigir vistoria no Detran-MS, mas 2ª via do CRV segue dispensada",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdFZnaEEyRXV0UWZsYWlmN3JfdmJIWGJWLWhiVjlsY1JkUzd6YmtNSHB6R0JrQXJWak1GZ2RiSlVvaXB3R1FSM0Q3cHgyV1ZDdnZGWjVpTHhjZFZWMXBiVDV4QnlLa1hDS21ReEN1ZURxNmdhZExRd3dsU21CdW5QaGZyRVJBdkNrT3VFZE5aOVlNMm9aNGJRWEFTelhPMV8xNUYtTklsOU1CeFE?oc=5",
+   "source": "Midiamax",
+   "date": "2026-12-19T11:57:00+00:00",
+   "summary": "",
+   "id": "2ce546499b1df8",
+   "topic": "veiculos"
+  },
+  {
+   "title": "Banco cobra dívidas da intervenção da Turp e pode requerer busca e apreensão de veículos",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPenZQczNLNDk2NGdLYmVOd2lmM3NGVlhfOWctbEVNMUJ6cW03LUNfY1RzVkl2MmdoQkZ4RDUyMFNzZXhrQkFxU3dPZzV3c2pkeWRmbmxDQkJTYzdoQnB2bkllbndsbVFYYjRjVVhEUks2RlpUMmZLRGdaV3ZaRGZXRWYwTmlMMUQ2aXVoVHdNUk1PZnJULThBMlktLTZvVEFaSmpkV0luMjIwQjRLZEd4Q2J5VVJNUEVGXzRSMENxNmpfMVViVGNaVjNuWEhrdw?oc=5",
+   "source": "Tribuna de Petrópolis",
+   "date": "2026-12-19T11:21:14+00:00",
+   "summary": "",
+   "id": "4bd4fb0a317b5d",
+   "topic": "veiculos"
+  },
+  {
+   "title": "Escritório de veículos é investigado por vender consórcios no lugar de financiamentos",
+   "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPcWRCZzZPb1puTDF3cHI4YTdyM0hPR0wyZFF1VzJkN3Y3RFpiME5HVWt1Q1owdUtrMTBGN2dGQ3FFcGhsWjF2YV9kMnpmY3p4MGRFaFNJY3NtS2JtSFZtUGRoXy1UTUQ2Qk9WTURiVjN1dldfN2lJbmJrWE45dDIzakJyaHpyUUljNmZ0M05CTk1fVWsyR2V5UEYwYUpxVGlWMXZEYnBJZ1phZWZjcXR6TFRtaHdSdDUxbG5ETHZpN1JveFdFSG9US21VVEZVcnBQSjhXRUxBTy1YOHhYNGhEYkJfZndvVXlfZU8yVnFrNDRZbTkzUDlrU3FtVEtVei1qZ0dTLXVOVEpQbEVjdzlBRNIBnwJBVV95cUxPblVzdUVkd1pYclJFTDkwTlhta0NBN2xjUzV3a0dBNWhDWTNtS0dRbkg1Uy1PUWlfOTB3Y3JQOGlwN2Y2N29Ud25NN0t2QW1HdWZXdGgtVC0ycDl1dkJaU1JWOGFjRVhkWFVyU2FYbEJyblJNM0lJZGU0MzBlVUhfclFQbHBsVTBhV3p5emMxZFJrbVZma1BOQmtFTlpFMk5qMTI5cHlFZGZ4WmFQNVEwbkgzNHJZWkNzeUJaX3NqX2RYeHloZHhieU4tMHh2YUFCd1ZyYkw2akEtT3VxTzhXbjBSRERfWlVPVUFMaG1SNGJqRDVabHdJdTZlMTA1SDVuckdFa2dDcDhnOUJXVVpvalY0NGtGV0lhZTh1M0g3RQ?oc=5",
+   "source": "G1",
+   "date": "2026-12-18T23:19:54+00:00",
+   "summary": "",
+   "id": "3e99b2e34f0f67",
+   "topic": "veiculos"
+  },
   {
    "title": "STJ discute exigência para excluir crédito de veículo da recuperação judicial",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNY3lGOXBORFVLdENsajNZSlhpdWJtQ2JwcWxBVnJzVjRnRF9PYkpxdk9ac29ZX3FNbkhuUUdXb2twQlBvTmJiYWRWa29wemc5cG15OGtBZ2tqaHpaQWstS2xMUWZuR1ZzVDZSV1lod0FhM2xnd1hMckdLdGhuWXh1a1FKTmJOTDRyWkNKdUtsc3cxbENGRmgxYXlnRktQeVNnMkFvTzRfWldQaTdOZ0Z1bA?oc=5",
@@ -91,15 +127,6 @@
    "summary": "",
    "id": "0a3b215eeecbd1",
    "topic": "imoveis"
-  },
-  {
-   "title": "O Detran-MS volta a exigir vistoria para incluir ou retirar gravame do veículo, e a segunda via segue com dispensa em casos específicos",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5VdXJLV3ZBNVA2ZVBxQWZsNzdLVzFLNUJnb1BYbndQWlNGOVZlY0Zac1lKYThSWE5qU1NlVHZCY1VtdlBPWVZ5bzlMZTc1VWxLbW1Cc0ZyVTMybHd5MEtubHV1OERWUEp1?oc=5",
-   "source": "www.brasileirao.com.br",
-   "date": "2026-12-17T21:40:05+00:00",
-   "summary": "",
-   "id": "2b9e334edac995",
-   "topic": "veiculos"
   },
   {
    "title": "Detran ajusta regra que dispensa vistoria para documento de veículo em caso de gravame",
@@ -993,6 +1020,15 @@
    "topic": "veiculos"
   },
   {
+   "title": "Recuperação de crédito imobiliário: Impactos da alienação fiduciária e a proteção das cooperativas de crédito",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxONXppREJxMTcxeVRuT2RUQVo2dllrdDJrTmRCY25kdHlUMDdhSmJKRTlRMWxaTzhqbDBUQk5vYjZVZ1pLT21nQmpNemJtNkl2LVkzaVhrN0RyVU9HWUhGbW9Hb1Z2TEdrN2EtQmhBSmFkVlpDb0xkSWF2aHFVMUlTT2Z0S3BOdzJGVUJJeEdkVTJzZlplaDAwRUVpNXFfUHVuUVMxalJBVFROMVBBdVJRcjNFNmtGaVJVTHJvRDQ1eldBWWw0UG9uU05abGd6YUVicU1BY0xId1MteW9WeDVUMWVBYUFJRWl3SG4zOUJtdw?oc=5",
+   "source": "Sala da Notícia",
+   "date": "2026-12-01T13:31:31+00:00",
+   "summary": "",
+   "id": "28085dc1e550e7",
+   "topic": "imoveis"
+  },
+  {
    "title": "Levantamento: Ranking dos juros de financiamento de carro em novembro tem taxas entre 0,63% e 3,43%",
    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOQkM3REliMXo3S3hjWjVOeVJXR2ZtZ3RxbDlYcnYxWVlxU3BNRWI4NWhyZy1STExxR0t2TkkwYnNZVWdmUktkSzdOME5BYkhiZXROaXhWWjJWaExnN1k5V0pUN29PdDVtczBmS2FGbEl5SkpSU3BsX3FIWG5HVzZxdlMtc00xbGZoTlprSWRja050dE0tUXhJN2JiMmJBbHN0LVkwSHVVR3BJei15ajY0ZVRWcFRXSXdRLUlGLWdSQ21aUk9nVmFISDJFSVdkdk0?oc=5",
    "source": "Notícias Automotivas",
@@ -1414,15 +1450,6 @@
    "summary": "",
    "id": "00ef2be85951d0",
    "topic": "veiculos"
-  },
-  {
-   "title": "Recuperação de crédito imobiliário: Impactos da alienação fiduciária e a proteção das cooperativas",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNU2JSRDROTGpZOWNBbjZVUXRXcEUtcU1OLXVud1hjSHNPbEFHdTVpODlkb0ZxaWgtRUt3bDBJSUs3ZWxSSTlITFhYcU5QUW1YWHNKZ3dwM2hZNGQwYUl0RGhSRUtpSEdGWFQxMjJSbWZ6akh1VDZKNFk1NXNrV2tsc1dXWVktTnVUTEN2OFVSZDI0WlJWMHd3eGhubkxIbUVpbGhWWG55YUtyZno2b2c1MndGcXVqMkM3TktMOFlPcjdkM2xKS2E4RlVEQVV3S25qeVBlQlBn?oc=5",
-   "source": "Debate Jurídico",
-   "date": "2026-11-25T20:00:00+00:00",
-   "summary": "",
-   "id": "7f622e21fb6ed6",
-   "topic": "imoveis"
   },
   {
    "title": "Alienação fiduciária, doença grave e leilão: Dra. Tatiane Garcia revela como salvar o imóvel",
@@ -1963,33 +1990,6 @@
    "summary": "",
    "id": "6f95b54d8c3020",
    "topic": "veiculos"
-  },
-  {
-   "title": "Insurance Summit Trillia reúne lideranças do mercado de seguros para discutir futuro e transformação do setor",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQbFQ3cFVYcENUd2RUVm40VjJiMEVNbGw2NUlBcUUyTTIxSkVueHlwdTgyMWotU0FyYkc1ZWwweDdkNzdpOUdmSFE4WGVQb2ZQWjl6SFBHa0NZNzk4ZGhfS2hpVVVwa1gtV2kwVmQyTE1DNkhRcXVJWVNydERoc01mMFhuamRSc1MwcTBNNDFYRFphMndDQ0Z1elNzV1F3eDVOT2JiZ1B6aFhCQ0FXLXRzTzBxQjFBNW51RHV3MjFiQnl0bzV2RnZZRGpXQWxIVm9vQzlhag?oc=5",
-   "source": "CQCS",
-   "date": "2026-11-19T08:09:13+00:00",
-   "summary": "",
-   "id": "0736ba98461edd",
-   "topic": "trillia"
-  },
-  {
-   "title": "Consórcios de carro com as menores taxas | Ranking 2026",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUUVZOGFzaDROaVhoZUM2TkxfNUxIYnpXUlV5UFhEQ1Q3WFZIVlc2TzF4VzNPS0lJNVladVh2czNqQ1lSeFBYaVFxd01fQlRvQUtZN1hPU2IxVnZVNnhfVmFESS1kQ0o5VnlEWTV0azNKV0FXdlF2amZqVHUxWjdLdFVqbDN5Ri02dUE?oc=5",
-   "source": "iDinheiro",
-   "date": "2026-11-19T08:00:00+00:00",
-   "summary": "",
-   "id": "a188e4a391a052",
-   "topic": "veiculos"
-  },
-  {
-   "title": "A garantia que não garante: Terra familiar e alienação fiduciária",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRmJRMXJhY0pHenBMWmh4dEpUTFhEblRYd2p0TlN0akxpV2poSFYxZUNlckNQZlJIZFFfT1FSX1lZUGo4WlA5Mng3VTdNUGNWUnM1cE43c2x0c2tzajAyQk5WZG14cVIzNzJGMk15eFNaRmZQcFZzSEc1ZHpOLS1lb2Nfc29hSTFEZkdOMEZabFRtTEo2Zy15X19UNklPYmlMZEt3QU8yM3Vmdw?oc=5",
-   "source": "Migalhas",
-   "date": "2026-11-18T19:25:10+00:00",
-   "summary": "",
-   "id": "4ab019d5b171a1",
-   "topic": "garantias"
   }
  ],
  "normas": [
@@ -2346,12 +2346,12 @@
    "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/telaCvsSelecionarSeries.paint?serie=13522"
   },
   {
-   "id": "sgs-4389",
-   "label": "CDI anualizado",
-   "value": "13,65",
-   "unit": "% a.a.",
+   "id": "sgs-226",
+   "label": "TR (diária)",
+   "value": "0,1417",
+   "unit": "% a.m.",
    "date": "17/12/2026",
-   "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/telaCvsSelecionarSeries.paint?serie=4389"
+   "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/telaCvsSelecionarSeries.paint?serie=226"
   },
   {
    "id": "sgs-20749",
