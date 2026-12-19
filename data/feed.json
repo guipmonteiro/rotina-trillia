@@ -1,16 +1,25 @@
 {
- "updatedAt": "2026-12-19T14:56:47.445203+00:00",
- "checkedAt": "2026-12-19T14:56:47.445203+00:00",
+ "updatedAt": "2026-12-19T19:04:06.664910+00:00",
+ "checkedAt": "2026-12-19T19:04:06.664910+00:00",
  "fontes": {
-  "Google Notícias": "ok (+87)",
+  "Google Notícias": "ok (+89)",
   "Banco Central": "ok (+0)",
   "Diário Oficial": "erro: https://www.in.gov.br/consulta/-/buscar/dou?q=gravame&s=todos&exactDate=ano&sortType=0… -> Remote end closed connection without response (+0)",
-  "Câmara": "erro: https://dadosabertos.camara.leg.br/api/v2/proposicoes?keywords=financiamento+de+ve%C3%ADcu… -> <urlopen error timed out> (+0)",
-  "Senado": "erro: https://legis.senado.leg.br/dadosabertos/materia/pesquisa/lista?palavraChave=financiamento… -> <urlopen error timed out> (+0)",
+  "Câmara": "erro: https://dadosabertos.camara.leg.br/api/v2/proposicoes?keywords=financiamento+imobili%C3%A1… -> <urlopen error timed out> (+0)",
+  "Senado": "ok (+0)",
   "Atos na imprensa": "ok (+0)",
-  "Banco Central SGS": "erro: https://api.bcb.gov.br/dados/serie/bcdata.sgs.4389/dados/ultimos/1?formato=json… -> HTTP Error 304: Not Modified"
+  "Banco Central SGS": "ok (6)"
  },
  "news": [
+  {
+   "title": "Valor: BC é favorável a adiar regras do crédito imobiliário",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWWljYklZdHBYVHlVR0UySUwyWjVGSjdCNy1LM3RuV2FnWE15UkUyZ3J1NzdSYUZaQWRMaEEzQWJueTJYejluZ2JpSzRSbWZwU0lzNU5IWW8xUThXbmdsWEJXYkotbzlaalRZdTV6M0VmTGwta2NwNjF5NzN5VjRvMEVSdkJWQTU3dmpkUTN3?oc=5",
+   "source": "Let's Money",
+   "date": "2026-12-19T13:44:45+00:00",
+   "summary": "",
+   "id": "ff3bfac8805808",
+   "topic": "imoveis"
+  },
   {
    "title": "Polícia investiga escritório suspeito de oferecer consórcios como financiamentos de veículos em Franca",
    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOcE5XbF9yOEJLYkhRQlFZMUc2WUVZSC01bFFIdDBrZk8xeEVhTkUzTlhsa1lBZ3huOUZyelg0Vk5vU3prZ2E2MnZCOVlXSjNoRzhDdVBwMTBEdTUtTklwTmhfM3NyZ2lud0VxVWRRMV9aaFVteFI1WDQwaGRKMVFZamN1czFtQkh1NWNsdmQyeUxmSmM2X1lxUFlxSkFQc2FuWnlMXzMtb0Z4VFRSb0gxUFdjUUtyNUtObFVjNlE4NUxaSG1nbk5zbHZB?oc=5",
@@ -1839,6 +1848,15 @@
    "topic": "veiculos"
   },
   {
+   "title": "Consórcios de carro com as menores taxas | Ranking 2026",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUUVZOGFzaDROaVhoZUM2TkxfNUxIYnpXUlV5UFhEQ1Q3WFZIVlc2TzF4VzNPS0lJNVladVh2czNqQ1lSeFBYaVFxd01fQlRvQUtZN1hPU2IxVnZVNnhfVmFESS1kQ0o5VnlEWTV0azNKV0FXdlF2amZqVHUxWjdLdFVqbDN5Ri02dUE?oc=5",
+   "source": "iDinheiro",
+   "date": "2026-11-23T08:00:00+00:00",
+   "summary": "",
+   "id": "a188e4a391a052",
+   "topic": "veiculos"
+  },
+  {
    "title": "Itaú entra no Minha Casa, Minha Vida e começa a oferecer financiamento imobiliário",
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTHpIT3pjajMyQXpOdnQtLTNHa2xKNGN6TFRuYzFlOVE0MmExTXljbXM1OXRiVUVrNWtERWEtY0VYVVRRUURjZ2tJeXlUQlNtRnVUbXZFUi13U24yOE00V2xRNjVUa2RHejAxd09na1Q1cWlHZE1LR01KMmFLNmllaWo4bk01b3NOd1c3X0xHN0FRZzZoX2dJcGZPQlVwdE9LX1dCRjNBR1NXaE9LdFJjbE44bWJBczA?oc=5",
    "source": "Agência GBC",
@@ -1972,24 +1990,6 @@
    "summary": "",
    "id": "f68d32a6c757a5",
    "topic": "imoveis"
-  },
-  {
-   "title": "Operação prende suspeitos de enganar clientes com falsas ofertas de financiamento imobiliário",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPM2JwVTg3LXpGR2M0MDdRSVdqUExaN3lPU0dGYXZYcmthRHZyNC1zVEpMdmV6TDFJTmZPbFYtdTNjbHduUExDT1FkM0pGU2ZqdHNqcTVCdDNiQ2o5LWgzQmNKeU5JNTF4WGVvZjFKQXpkMlRSLW16b29yaGJnN1p3emd5U0hUdWs2bzJFekVfVzJKUzM3U3o2aHdRWWtsTS11bEswNmZ2MzRSb2ptNGlhVUc2NFVwbjZRbFpoa3ZaTkp4XzdWNF9VQ0FwTzlHUE1YaV9ST2VKZ01LQQ?oc=5",
-   "source": "Rádio Metrópole",
-   "date": "2026-11-19T10:45:00+00:00",
-   "summary": "",
-   "id": "b8fad9df682042",
-   "topic": "imoveis"
-  },
-  {
-   "title": "Festival Automotivo Sisprime 2026 tem condições especiais para financiamento de veículos",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNUlB3YjhwdlAwQi1jQzZESjJNUk13cVcyZDNlOVV3cFhiTExnalBjaHpJSGFUOVVBU0tvXzZnNzlvSC0yb3JlUTM4bi1nVW11QU5LR19YclFmeFdIaS0zMVktR2pacXkwTDFsSElmZ0paRTRlWUFPSHZlNGt3ck1UWE54TFNjZWZmRmNUeS02SXZGeW9mZ3MyQWwzRXJsd1BtVlBXdldVY3JVRVY5NVNua25vNDVDUXZrQjJfRVRZQXc3UkZPMmVWMTZTSEQ3Z3NSOHJB?oc=5",
-   "source": "Sistema OCEPAR",
-   "date": "2026-11-19T10:14:20+00:00",
-   "summary": "",
-   "id": "6f95b54d8c3020",
-   "topic": "veiculos"
   }
  ],
  "normas": [
@@ -2344,6 +2344,14 @@
    "unit": "%",
    "date": "01/11/2026",
    "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/telaCvsSelecionarSeries.paint?serie=13522"
+  },
+  {
+   "id": "sgs-4389",
+   "label": "CDI anualizado",
+   "value": "13,65",
+   "unit": "% a.a.",
+   "date": "17/12/2026",
+   "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/telaCvsSelecionarSeries.paint?serie=4389"
   },
   {
    "id": "sgs-226",
