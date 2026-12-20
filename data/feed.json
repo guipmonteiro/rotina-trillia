@@ -1,16 +1,25 @@
 {
- "updatedAt": "2026-12-19T23:50:01.194994+00:00",
- "checkedAt": "2026-12-19T23:50:01.194994+00:00",
+ "updatedAt": "2026-12-20T15:12:01.031225+00:00",
+ "checkedAt": "2026-12-20T15:12:01.031225+00:00",
  "fontes": {
-  "Google Notícias": "ok (+94)",
+  "Google Notícias": "ok (+83)",
   "Banco Central": "ok (+0)",
   "Diário Oficial": "erro: https://www.in.gov.br/consulta/-/buscar/dou?q=gravame&s=todos&exactDate=ano&sortType=0… -> Remote end closed connection without response (+0)",
-  "Câmara": "erro: https://dadosabertos.camara.leg.br/api/v2/proposicoes?keywords=financiamento+de+ve%C3%ADcu… -> <urlopen error timed out> (+0)",
-  "Senado": "erro: https://legis.senado.leg.br/dadosabertos/materia/pesquisa/lista?palavraChave=financiamento… -> <urlopen error timed out> (+0)",
+  "Câmara": "ok (+0)",
+  "Senado": "ok (+0)",
   "Atos na imprensa": "ok (+0)",
   "Banco Central SGS": "ok (6)"
  },
  "news": [
+  {
+   "title": "Patrulha do Consumidor: loja não paga financiamento de carro devolvido e motorista fica endividada",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPazNkRmxpTll1LUdRd3pha1N4S09NTFNzM1J2N05Rd3ZzM3k1aEVhS0JXOHdaNTdFOEdKTkVtNmRwR01UcmtWeXI1akI5a2xvSDdnNTFfZlJCeUs2N2VzdEVaWnBEdmFscDhrU1NxbUJBYmo3MENKYUtoeFhvX3hBaUVRRlNfRDlvZVRMN3U2dXl2MUp4Z2txazZXaktQRHdBcTdadjVmSDJLYW1HbHZ0YktwZlNtSGp4R04xY0trZ2RVaGctcHF6QXE1R2E3ZlZWUHBWNEhjQ3c4a0NmYktNU1gwZW9CaGhmWmVLSXg3S0pQZGI1Z1k0N1AxTi1OOWZqOHc?oc=5",
+   "source": "R7",
+   "date": "2026-12-20T02:41:10+00:00",
+   "summary": "",
+   "id": "dd1cb777f0a0f0",
+   "topic": "veiculos"
+  },
   {
    "title": "Emplacamentos de veículos novos crescem 12,4% até novembro",
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQWNYM3F1d0pjLWR4bFYzcXlBb29kazFGQlBCUnFrek10ZGYwV3BWZkp0czBIQ1ZSOUc4cFBidnVtZlpJbF9wNVBlQzNuaDdWTldSeWMtVXh6MVdIU2h5OE1UYVVSTURUX0FrUXR4MGZsV2tYZDhVdFBmTWt3ZVVaVGs4ajcxNTZCWWV5SnRKYU1TeUFub0dHMC12UTVLS09KdFV0TVdKb0V0Y0hqRVpQd0N6MjhjalZGYm9FZWZLOURXSHVsU3Fr0gHMAUFVX3lxTE9QbDhHa0tJN0JWdjU2aVJzbFlGdVRUX3kycXRVdEJTZWhQWEZKck1xdHBQQUc5VDNKY1hmOGduNlg4QUJCTExrZFBXZnJVRmlOa0t5Nk92cmpYR2dNOFNvUExfLXZxQ2ZZSV9sVmprVW95MTFNSkdWNGdlNFhfc0ZRZ3NGUF9qQ3J6UF9qV0c5N2Y0SEpTbWFUVGRlMFFRTUlGQnhVZ0JVT0dGajdTVnByZnZFMG5BeFFLQWI4UW9ta1NTTkp4QWpQUmljVA?oc=5",
@@ -505,6 +514,15 @@
    "summary": "",
    "id": "523d330b5605df",
    "topic": "imoveis"
+  },
+  {
+   "title": "Detran-MS dispensa vistoria para segunda via do registro de veículos e reduz custos em 80%",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbElJX0d2b0NBWU1wMTZ6cUxjeERuZWpRcmVlY2hiTE94aG9mRUQ3cXI1cU5XVGN4Z2NNOHNNb2Q3c1JxLXNMQnB5SndYZlBHQ3VaUFcxR1BUQ2pFc1JPWlpVM2xCeTVtMGJoRlBYZ0lKNGstUDBGVEJmWGhqOVVlaXBUendLZkhMVVVnd3ZFMUg?oc=5",
+   "source": "A Crítica de Campo Grande",
+   "date": "2026-12-14T12:00:15+00:00",
+   "summary": "",
+   "id": "0d39d0389ba69f",
+   "topic": "veiculos"
   },
   {
    "title": "Divergência entre Turmas do STJ sobre alienação fiduciária chega à 2ª Seção",
@@ -1971,24 +1989,6 @@
    "date": "2026-11-19T22:58:57+00:00",
    "summary": "",
    "id": "f245fa47d99aea",
-   "topic": "imoveis"
-  },
-  {
-   "title": "Com juros altos, crédito com garantia de imóvel ganha força e a Diamante aponta alternativas para empresários dos Campos Gerais",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0zLVdlMTl4akZ0YVBwczZpdThaNS1hT1hwNklBb0hsSHZlNEFHb3FSMmljRW5DNm95blNqeS1peDVBeXR6OFZ4OFZRZDFBVE53bFVtX2w0NGFkR0xjbHhRcXFpQjlUS09QU2VZM1l2SnVfVF94R3J1Y2ZUTGY?oc=5",
-   "source": "Em PG é Assim",
-   "date": "2026-11-19T20:41:16+00:00",
-   "summary": "",
-   "id": "190f17c4a25b60",
-   "topic": "imoveis"
-  },
-  {
-   "title": "Juros elevados dificultam financiamento de imóveis na planta",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQmhjREpWSG5BaWJZUGtBb0xHYWZnX1NQVE9nb1hVMnhKNjRXRi0ydEd3X1hTaW44OWotQzhwQ0N3Sl9VYkVfdGh3Xy1teWtzVF9DVWZJeThTajNWVU04MDNXcm9taGMtZHE3Uk1SUDFKTTdWR0tZWENXT09zSDh5X3BtaXBZRlh3SFJvU1JvTU16akV2aXg2M2hITHV2TVdE?oc=5",
-   "source": "Mirian Gasparin",
-   "date": "2026-11-19T19:27:20+00:00",
-   "summary": "",
-   "id": "87566367743eed",
    "topic": "imoveis"
   }
  ],
