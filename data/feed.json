@@ -1,16 +1,52 @@
 {
- "updatedAt": "2026-12-20T21:28:32.142790+00:00",
- "checkedAt": "2026-12-20T21:28:32.142790+00:00",
+ "updatedAt": "2026-12-21T18:51:34.258616+00:00",
+ "checkedAt": "2026-12-21T18:51:34.258616+00:00",
  "fontes": {
-  "Google Notícias": "ok (+83)",
+  "Google Notícias": "ok (+78)",
   "Banco Central": "ok (+0)",
   "Diário Oficial": "erro: https://www.in.gov.br/consulta/-/buscar/dou?q=gravame&s=todos&exactDate=ano&sortType=0… -> Remote end closed connection without response (+0)",
-  "Câmara": "ok (+0)",
-  "Senado": "ok (+0)",
+  "Câmara": "erro: https://dadosabertos.camara.leg.br/api/v2/proposicoes?keywords=financiamento+de+ve%C3%ADcu… -> <urlopen error timed out> (+0)",
+  "Senado": "erro: https://legis.senado.leg.br/dadosabertos/materia/pesquisa/lista?palavraChave=financiamento… -> <urlopen error timed out> (+0)",
   "Atos na imprensa": "ok (+0)",
   "Banco Central SGS": "erro: https://api.bcb.gov.br/dados/serie/bcdata.sgs.226/dados/ultimos/1?formato=json… -> HTTP Error 304: Not Modified"
  },
  "news": [
+  {
+   "title": "Casa própria em 2027: com juros altos, consórcio, parcelamento direto e leilões ganham espaço",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZ0hUenFXaEtYWExjOU02dEdTYnBKei0zY0Y2YWtyMGZxc1BxZTlxdUdvOU5lOWxITkp1Rk9tUURwTEFKakUtcjZXNkd6R1dIOFduXzJyNTg0S3NmV1BwYmcyMm9JNm44OXotVWZpVzMwV1VCeFhKcnVMTmE5aEFvWEt5UGxDdjJUQmk2YnRaX2pNS1VsM3AxY0FDZGpMMWJhaHFVd2ZEV3pBLUpjeC1zQ3NOUzZXc0pRSmQ1aTl3Vm5rbGdHTFHSAcABQVVfeXFMTmVlVUhKWDBYNTRIMFhxeDdWUDZtVGFMcEkteVFyZEg3TC1BMVp2dzZhclZjWjQ5LWh3Vkp0bnhHNXFhUWZOdDB0TDhubW1tSVBPUTFsdXdkbWhmdVpTZHZxWFFab2FfVk9YaVgxQnZqXzJRWlRhcGh6ZHI4MXRCZHhqV19admpNR280cWltWWNhLTl1eG5zRXltV2tLdEloZjJRWEhYZGwxZ04wSXpzM19QUUt1bVB0eWRGc2x2UThT?oc=5",
+   "source": "TNH1",
+   "date": "2026-12-21T18:05:14+00:00",
+   "summary": "",
+   "id": "3af4a8be225e50",
+   "topic": "imoveis"
+  },
+  {
+   "title": "TJ/PE revoga busca e apreensão de carro por falha na entrega de e-mail",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNLUg2aXNVcGxjZGhTbHZ6bG0zYTM5WmFSM2c4dE9XX3ZvSlpiWGxpYXg4aGtYOHFrOV9DeGhSb0pONmtyZktSMm53VUZpTlBEaFNicVZ6VU1LUDlvYVZUdnZIWGdueldqa3VBRU5HZ242cDkzZVFMU2V0YUJLcnotVWxidE9QQ3JPeEhPQUt4NFRRR0tvRE5RdXBtSURfZUtlZ2RfZnNpWkVQNlFhY1QycGg1Zw?oc=5",
+   "source": "Migalhas",
+   "date": "2026-12-21T17:30:01+00:00",
+   "summary": "",
+   "id": "2cb79929ed4e2c",
+   "topic": "veiculos"
+  },
+  {
+   "title": "Escritório é investigado por enganar clientes com falsas ofertas de financiamento de veículos",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVnNYWjREV203R21WTUNaMUVhUnVxenNFak1ObXNXM3FFdElsOUZsckVUWi0zeDhzenZSbXVzOS1VMEZIaTNuR21hT01ja3gyeGJOZFdUZWFVNGp3Sm5COTNaRlNzWjdqX1B6M0pranZ0ZU42TGRFYmRvQlFib09uQ29WbUhlaGhSeE1TLTJYcHVocFMzSWdjM0poVDlESVpTWXVHQXlfQkJKV0MtY2JaVkZHbzZsZlp6UTAtdmdmRThlMmZp?oc=5",
+   "source": "Pop Mundi",
+   "date": "2026-12-21T13:39:00+00:00",
+   "summary": "",
+   "id": "013f9c165f49d3",
+   "topic": "veiculos"
+  },
+  {
+   "title": "Tributação de LCIs pode frear financiamento imobiliário para classe média",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMlUxLU1DMTRaeGZpTUdiTnlnRjA5elRSVFd4cndYci1JM1dXNEdRZVM2bFA3b0h5RnRNVTRQc1EwdkRIX01jbVc2YkZfbUFENzlmRzlscm9oOWtlNHN0Z3N3MEROQURkZ1dYajFfV3Q5dzhJZEp1V2xWMGxnNVRIVi0wRmFGclJUYXRhMDV2VGlwX0hqUGdJdXJaZC1oZzU1UVo1TUZvS0MtZFJQcEk2ZXd6V1hud3Y1MVc1bllob3FkbTFGSmxBbg?oc=5",
+   "source": "Movimento Econômico",
+   "date": "2026-12-21T07:31:00+00:00",
+   "summary": "",
+   "id": "274c8ff2a26352",
+   "topic": "imoveis"
+  },
   {
    "title": "Patrulha do Consumidor: loja não paga financiamento de carro devolvido e motorista fica endividada",
    "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPazNkRmxpTll1LUdRd3pha1N4S09NTFNzM1J2N05Rd3ZzM3k1aEVhS0JXOHdaNTdFOEdKTkVtNmRwR01UcmtWeXI1akI5a2xvSDdnNTFfZlJCeUs2N2VzdEVaWnBEdmFscDhrU1NxbUJBYmo3MENKYUtoeFhvX3hBaUVRRlNfRDlvZVRMN3U2dXl2MUp4Z2txazZXaktQRHdBcTdadjVmSDJLYW1HbHZ0YktwZlNtSGp4R04xY0trZ2RVaGctcHF6QXE1R2E3ZlZWUHBWNEhjQ3c4a0NmYktNU1gwZW9CaGhmWmVLSXg3S0pQZGI1Z1k0N1AxTi1OOWZqOHc?oc=5",
@@ -1954,42 +1990,6 @@
    "summary": "",
    "id": "9f5d164446b574",
    "topic": "imoveis"
-  },
-  {
-   "title": "Distratos de imóveis chegam a 25% e expõem entraves no financiamento habitacional",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeVpJRHF0bXFRTHMwVmJmREZWRW94WW4zdzgtNUh5dUE0bkJrWm1HcHVQaml0VWRDaEN3T1FDdGJlN1g1TzNLcUtLbk5QS19jTWdwbmJ5cnExM0FCYVNoMmZBWVluUDJ2MENlTG9laVptV0FxVUxxcU8yY0t6OTlLOWtSeHlpbDI0RUFSZFMwa214QQ?oc=5",
-   "source": "Economic News Brasil",
-   "date": "2026-11-20T20:39:00+00:00",
-   "summary": "",
-   "id": "b739683e1ce446",
-   "topic": "imoveis"
-  },
-  {
-   "title": "Caixa avalia reajuste nos juros do crédito imobiliário e mercado aguarda",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUzV1WFV6Qk5yaW9mcWJOdE4zc0V0YkVSY0FQTWZieXlOU2xOVTVMSGJvVmxBUFhYQ09TM245NVhNbmFZM2lGd3lNQWZyRzZTZk9fM3RNX01CaktVNTJQRWdrVTZVYTlRNG1Yb0lSLWN1NlplcG5GYld3R3YyQmljUXNLUWhHUTVIUmxfd1pCVUk5NzFD?oc=5",
-   "source": "Fato Paulista",
-   "date": "2026-11-20T15:00:42+00:00",
-   "summary": "",
-   "id": "61d1f570f8a029",
-   "topic": "imoveis"
-  },
-  {
-   "title": "Revista de imprensa de 20 de novembro: Crédito habitação, rendas e OE2027",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPRDR2Z0RrYW1NemtCdkdGeE5BQWdhcm5vMlhYX1FFVjlLbWNDRGdqNFg1VGdYZlZyanp6U083anlKcm95Q29TamJvX2ZZZ0paT0pweW9jZ0kwNkZXVUYzLS1GUlROVm1WclcwTGduV1IxZUxVVFVkQy1HWWZpN3lCanVjdXE3cUxfVFlBTVpHYUh3V2ZwaUxNUFVocGJHNnVZazh2M1B4aHJEbXZwdG1UM3ZlZUNFRy1sWHpFZElpbUJxVW5KY25Yb2Y2VDNFS1lIamFB?oc=5",
-   "source": "Contas Poupança",
-   "date": "2026-11-20T09:17:54+00:00",
-   "summary": "",
-   "id": "ba6cf85b8620e7",
-   "topic": "imoveis"
-  },
-  {
-   "title": "Condições de crédito ficam mais restritivas no 3º trimestre, diz BC; só o financiamento imobiliário escapa",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNS1Uwa1h6dG44VmtKLURVQW1tMmU2SHN6S2ZkQUZQNEJjMnBndnV1VmJpM3dNaUJmMlNaZXRYY0FiZFBGYlpqblk3U1l0MHJpeTloR19hQklxd1lYSGRTN2c5UE1ndUFkeThLTWgxNWNOaGhQaHpYWUpGRWVjcFdtbTF2ZHZHZG8?oc=5",
-   "source": "melhorinvestimento.net",
-   "date": "2026-11-19T22:58:57+00:00",
-   "summary": "",
-   "id": "f245fa47d99aea",
-   "topic": "imoveis"
   }
  ],
  "normas": [
@@ -2350,7 +2350,7 @@
    "label": "CDI anualizado",
    "value": "13,65",
    "unit": "% a.a.",
-   "date": "17/12/2026",
+   "date": "18/12/2026",
    "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/telaCvsSelecionarSeries.paint?serie=4389"
   },
   {
