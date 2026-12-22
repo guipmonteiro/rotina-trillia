@@ -1,16 +1,52 @@
 {
- "updatedAt": "2026-12-22T02:38:31.240866+00:00",
- "checkedAt": "2026-12-22T02:38:31.240866+00:00",
+ "updatedAt": "2026-12-22T16:39:02.875968+00:00",
+ "checkedAt": "2026-12-22T16:39:02.875968+00:00",
  "fontes": {
-  "Google Notícias": "ok (+76)",
+  "Google Notícias": "ok (+77)",
   "Banco Central": "ok (+0)",
   "Diário Oficial": "erro: https://www.in.gov.br/consulta/-/buscar/dou?q=gravame&s=todos&exactDate=ano&sortType=0… -> Remote end closed connection without response (+0)",
   "Câmara": "ok (+0)",
   "Senado": "ok (+0)",
   "Atos na imprensa": "ok (+0)",
-  "Banco Central SGS": "ok (6)"
+  "Banco Central SGS": "erro: https://api.bcb.gov.br/dados/serie/bcdata.sgs.20772/dados/ultimos/1?formato=json… -> HTTP Error 304: Not Modified"
  },
  "news": [
+  {
+   "title": "Elétricos e híbridos já são 30% dos financiamentos de veículos leves novos no Brasil, aponta Trillia",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOYUxOVzhrRVJ0YXFROHY4NFJzSDlsbkpkUWw1Vm9lbFFkVS1qYUV4UmxZN1JManJoY2VMcDd0WU0zaUtwYXZVblVqQ0lDdE51bVcwTzlFdi1OQlh6c3VydEw2VlJHY0tXX3QzeW1xMlNZUEdaS2pyOXhmV3F2Z05NdWc0MTB5VmgwNDNiMEFYeklQeWc1ODkwY2NqQnc1SXo5bkhDMmdMa1J6V2dwbDhteFVpRzBDQ01ITmZVaUdB?oc=5",
+   "source": "Rádio Guaíba",
+   "date": "2026-12-22T14:45:00+00:00",
+   "summary": "",
+   "id": "58aa086cafe946",
+   "topic": "trillia"
+  },
+  {
+   "title": "Brasileiro leva dois anos a mais para trocar carro zero do que usado, aponta Trillia",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRDBTdnExVXlqbWR2RTItQWNneWtBVmdvUnkwWGw1YzJvUGhjT1VvVmk5TzdPZUVtTFNOT3h3akc4MVI4S29qODc2alZha25DYjg0YXhreWZrVkFMRzlCWGM3dHlUcjJ4X0tSd2tkLUF5Yks4TElfRDkxMkFMVTlLRDUya2lHTmJDRXVWU1JOZmMzYXdQd1ZKSkFRY0NyUHVvS2I3VnVGVkJiQQ?oc=5",
+   "source": "Rádio Guaíba",
+   "date": "2026-12-22T11:45:00+00:00",
+   "summary": "",
+   "id": "ae36fd2ab82d01",
+   "topic": "trillia"
+  },
+  {
+   "title": "Motorista quita a última parcela para vender o carro ao vizinho e descobre quem tem até 10 dias para avisar o Detran",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5FSlhBU19CdlY0NDdxanpybG40b0NKcDNfNmFVVkpkdEhlYnJhR1V4MHQwejBDY0k3dXV3eWl2S2dDZm04MklBVVR3dGppOW5leXB3RklDQllIWmpkTV9QdkR1NmlSQmd5di0wQ3p2Y1R2TVpNX1JCQnVoZw?oc=5",
+   "source": "www.brasileirao.com.br",
+   "date": "2026-12-22T10:59:51+00:00",
+   "summary": "",
+   "id": "d94ed31e0f2800",
+   "topic": "veiculos"
+  },
+  {
+   "title": "Financiamento imobiliário vale a pena em 2026? O que mudou",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVGQ2WVdUa1JKNm9hYzBiVFowMHdkM25reFBvYm80dkxjYTZGWDM5cVpMN0wzMzc5eGtwU2JNMlNFSkdMcmhvVWFKTmJqR1FfVGk2ZDlEZ3NkdUVnM0Q0aEpudlZwRGpJMEkwWHFGbTJwSmpNbkhJSHF1UFBPYnlsS2M4Y1d6Z0xW?oc=5",
+   "source": "Investidor Sardinha",
+   "date": "2026-12-21T21:35:40+00:00",
+   "summary": "",
+   "id": "dce4170d24fcc6",
+   "topic": "imoveis"
+  },
   {
    "title": "Juros do financiamento imobiliário: por que subiram se a Selic caiu",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMkNOWjJYWkFUTU1hRUYtYmZQNjUwbnNGaXR3a1I2LWpKQzFUMTczOVJ2TU5xVm5TUlRScF9jLXhaOWFiTDJibVN0TGU1elRoM3Y5NGJ3ajNnZHFCN0RSZjRHaEdnbDlwLVlrSkNqM3JlbmlSb3NPS3ZteUc2Y19lTXpab0IyWUJlMGFzMWw5cHRfZU1YSW04TFdn?oc=5",
@@ -37,6 +73,15 @@
    "summary": "",
    "id": "2cb79929ed4e2c",
    "topic": "veiculos"
+  },
+  {
+   "title": "Crédito Habitação em 2027: Como proteger a prestação?",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeU5iLWEycWpPT1M1RU1MbWNuNjZOOGVFY0FkTmh3YTlSb21NS1ZHdmdpREd6RXd0XzlNdGdrVEpMMTBxclFWNUktalFCTkxXMTFGdVVyUTVFMDQ5anRyOHl0ZGpZME9DeFhNNDZtelBUNG5wUUJKYXpxS2ZpQTZuRnhLWHFxdURCN2hocTE3bS1DWk51eDNmZTRNVmdrTXh6eWl1bURoMzNxQQ?oc=5",
+   "source": "Doutor Finanças",
+   "date": "2026-12-21T16:30:16+00:00",
+   "summary": "",
+   "id": "bde92041a5daf6",
+   "topic": "imoveis"
   },
   {
    "title": "Escritório é investigado por enganar clientes com falsas ofertas de financiamento de veículos",
@@ -1767,6 +1812,15 @@
    "topic": "imoveis"
   },
   {
+   "title": "B3 mostra avanço do crédito para veículos eletrificados no Brasil",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUzJLNTRNY2hIZE1GQVZjb2RVaURxVmpXUDB2Q0pvMkxrOVY1OGt4VVBaRUIyZGphUEdVZEF4cThnLS05dndQeVVHYXd5S1c3MXRBNW1ZTE9SbXVmem53Z0RlZ2U0UC1VcWF2VDZRU1ZWUUpzTmNQZ2l3QjE5RDdKRkkxSDBEMU1XQkVrWmY1U0ZuOWpiMmJSSXlESEc?oc=5",
+   "source": "Traders Union",
+   "date": "2026-11-25T08:00:00+00:00",
+   "summary": "",
+   "id": "ef0ab0e42bfac9",
+   "topic": "veiculos"
+  },
+  {
    "title": "Financiamento de veículos pode saltar para r$ 1,5 trilhão no país",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVUxJVDVGSlhSaHpkTG5TdXZMOGd2YUUwVkp1aXpfUjFxZHZibVZ1Tjg0dWJPUUZkbk9nUmNHRmQ0TjdjSnhQbUN2bm81Q2RGcWVPdlVGWDc1UnIzN2dQcjdZNUVkTzlObUpXSnpNbi03cE4wUUJHUElXblRfZGpzRFZhNEVVSWw1WERVdXY2OHcwV1I3QWV2UzNKajY3eXpZYk5vUTFB?oc=5",
    "source": "Agora Litoral",
@@ -1935,60 +1989,6 @@
    "date": "2026-11-23T11:21:57+00:00",
    "summary": "",
    "id": "302e777ec933a9",
-   "topic": "imoveis"
-  },
-  {
-   "title": "Nova lei do Renave já está valendo: veja o que muda para lojas e bancos",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYll1ZGdlUUtJZHFpYnhJMW44ZFZfSURIYk5WOU5vMXBUNGJoMWUzTnFuZFlvcGJoLVVtQ0ltUV9iUFFHLWNJeVBVc0dwak05d1hBWmRKYzQwUWV1Zmk5ZVRESzVjLWptWVUzc1V3YXJtQXdBYUdDVnlQd2tjUUJieEU4b1B6UXV1WlpWR1dyQjdDM2t0Mm5SY3pWUzJOWW95RVRiVlAxdFl5NHA3VVZ3OEJGMlhJcHBfdnNyZGdCR1E?oc=5",
-   "source": "autoshow.com.br",
-   "date": "2026-11-23T11:21:14+00:00",
-   "summary": "",
-   "id": "82a6b08fda7c80",
-   "topic": "veiculos"
-  },
-  {
-   "title": "CashMe recomenda consolidar dívidas com crédito imobiliário",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOV2xYZFJWU2d5M0dpOC12X2p4VUVXZzZhQmdHR0EyS05mdEo2bm0tQzNEaThGOE1xZlhTZUlBeXE3WUYyOWhPUGlWMHgzdHR5NFhjODNMWWQ4VHdvVGF0eXg1U0ZjeEVCbEwxSjZFS3NmYzNJSk1LQ2RKc0JHM1A1d3F0SW43c0tQVko5V2hjWkN2c0c5aTdhYmlJV18wZEs3dmhlMGNiQTVpQTVpLWRUVmVLREx3TGE1ZHUyVGIyRnExdXc3UEHSAdQBQVVfeXFMTm9PeGxkZ3VrUGZiNm5sUHIzZ1dYTjF3WmtURi1ibW9XaUJ6cm84V0hwR0U5TndZRVRzX1hwN1lVcHBRU05zbGlHWmQtYzRLODhDMVZsTlRMd3pHd3l4RVpNN1R6MFlQeFN5WlVTVGpSYjlSV3REamhwdGxnNG5SbENuYzJsd1A4dW9CQ2I4RHZVNF9HemhodHhhSTFOLXNNWVRMUG9wVDlBNmtMbHdWWjZZMXRBcVRCa21vWGpsNk1ScGZ3cVFOUll1eWxCbzlsbV9BdTA?oc=5",
-   "source": "Valor Econômico",
-   "date": "2026-11-23T08:00:00+00:00",
-   "summary": "",
-   "id": "0208578d0863fd",
-   "topic": "imoveis"
-  },
-  {
-   "title": "Detran-MS dá 10 dias para retirar veículos apreendidos antes de leilão",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcWl2NmRxcXhJdzZ3bXJmMWN2VmtFcDdmdUQ3eGE2Vl9QYnpqRm5tMkI4RmpLNkxheWJ0Tkg5YTBiMGVfeHg5VkxtcXZ2cERjUk9jTjdXb0RHRGJmZmItMm82MzNvenE4d0RDYTNXSUM5b0FYREhoUDB6cDMyeFhXNHIybHRGQmxjNkp6b3JhWnBaSnBCZnAxU2Q1Z1M5TV9n?oc=5",
-   "source": "Midiamax",
-   "date": "2026-11-23T08:00:00+00:00",
-   "summary": "",
-   "id": "c7ec351d788f88",
-   "topic": "veiculos"
-  },
-  {
-   "title": "Consórcios de carro com as menores taxas | Ranking 2026",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUUVZOGFzaDROaVhoZUM2TkxfNUxIYnpXUlV5UFhEQ1Q3WFZIVlc2TzF4VzNPS0lJNVladVh2czNqQ1lSeFBYaVFxd01fQlRvQUtZN1hPU2IxVnZVNnhfVmFESS1kQ0o5VnlEWTV0azNKV0FXdlF2amZqVHUxWjdLdFVqbDN5Ri02dUE?oc=5",
-   "source": "iDinheiro",
-   "date": "2026-11-23T08:00:00+00:00",
-   "summary": "",
-   "id": "a188e4a391a052",
-   "topic": "veiculos"
-  },
-  {
-   "title": "Itaú entra no Minha Casa, Minha Vida e começa a oferecer financiamento imobiliário",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTHpIT3pjajMyQXpOdnQtLTNHa2xKNGN6TFRuYzFlOVE0MmExTXljbXM1OXRiVUVrNWtERWEtY0VYVVRRUURjZ2tJeXlUQlNtRnVUbXZFUi13U24yOE00V2xRNjVUa2RHejAxd09na1Q1cWlHZE1LR01KMmFLNmllaWo4bk01b3NOd1c3X0xHN0FRZzZoX2dJcGZPQlVwdE9LX1dCRjNBR1NXaE9LdFJjbE44bWJBczA?oc=5",
-   "source": "Agência GBC",
-   "date": "2026-11-22T21:00:00+00:00",
-   "summary": "",
-   "id": "81faa6bdef967f",
-   "topic": "imoveis"
-  },
-  {
-   "title": "Fintech ‘copia’ modelo do Minha Casa, Minha vida para crédito imobiliário",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNb0VDcm1ZZXdNSThhUktjdEg4TnhNN3NjYVI2cGZ4SGtZMVl3UjZwZnM3YU1DWkZGRThZNEVOZmN5TVFnaFRYZ3l3UHJNRU9XYmhURU5udEdkbG9XcW9YS0RmZXB1WWFDc2otRnVQTHpiNFdtQXduNWNrclhjUHMyOWJTQ2NmWGpVUEJyVkI5RUNVSkZQc2lJSlc2clpGVlRxeDcyM1kxMEpOSUhZb283bHFsbjFqZGZhNW1Wa0RON0nSAcYBQVVfeXFMUHhXMDNsdG1fZVNiQ3hRa1Awb2VmMVlOU0FCSHJWamNLdWprNThHME1ISEpCM1RoVlFnVEM3MGV5ck5ET3BkdjJFcURzLVdQZmI5UTJDZWpYUmdRclgyOWFyejRiLUFxeDNuTXJ0RmhBemVRYllrd0tDVElwdFcwTXJpencxT24xczFkaWhKVHNxcTVKeURra29aS0xmWU1BVERKa2RuaGRhM3JqNHlhSGhjRTg2cW9oTjNyQkw4bjQxeTN3cnhR?oc=5",
-   "source": "Estadão",
-   "date": "2026-11-22T08:00:00+00:00",
-   "summary": "",
-   "id": "15819010fd0f66",
    "topic": "imoveis"
   }
  ],
@@ -2350,16 +2350,8 @@
    "label": "CDI anualizado",
    "value": "13,65",
    "unit": "% a.a.",
-   "date": "18/12/2026",
+   "date": "21/12/2026",
    "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/telaCvsSelecionarSeries.paint?serie=4389"
-  },
-  {
-   "id": "sgs-226",
-   "label": "TR (diária)",
-   "value": "0,1105",
-   "unit": "% a.m.",
-   "date": "18/12/2026",
-   "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/telaCvsSelecionarSeries.paint?serie=226"
   },
   {
    "id": "sgs-20749",
@@ -2368,14 +2360,6 @@
    "unit": "% a.a.",
    "date": "01/10/2026",
    "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/telaCvsSelecionarSeries.paint?serie=20749"
-  },
-  {
-   "id": "sgs-20772",
-   "label": "Juros PF – financiamento imobiliário (mercado)",
-   "value": "14,05",
-   "unit": "% a.a.",
-   "date": "01/10/2026",
-   "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/telaCvsSelecionarSeries.paint?serie=20772"
   }
  ],
  "agenda": []
