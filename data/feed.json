@@ -1,24 +1,78 @@
 {
- "updatedAt": "2026-12-22T16:39:02.875968+00:00",
- "checkedAt": "2026-12-22T16:39:02.875968+00:00",
+ "updatedAt": "2026-12-22T22:56:59.206634+00:00",
+ "checkedAt": "2026-12-22T22:56:59.206634+00:00",
  "fontes": {
-  "Google Notícias": "ok (+77)",
+  "Google Notícias": "ok (+87)",
   "Banco Central": "ok (+0)",
   "Diário Oficial": "erro: https://www.in.gov.br/consulta/-/buscar/dou?q=gravame&s=todos&exactDate=ano&sortType=0… -> Remote end closed connection without response (+0)",
   "Câmara": "ok (+0)",
   "Senado": "ok (+0)",
   "Atos na imprensa": "ok (+0)",
-  "Banco Central SGS": "erro: https://api.bcb.gov.br/dados/serie/bcdata.sgs.20772/dados/ultimos/1?formato=json… -> HTTP Error 304: Not Modified"
+  "Banco Central SGS": "ok (6)"
  },
  "news": [
   {
-   "title": "Elétricos e híbridos já são 30% dos financiamentos de veículos leves novos no Brasil, aponta Trillia",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOYUxOVzhrRVJ0YXFROHY4NFJzSDlsbkpkUWw1Vm9lbFFkVS1qYUV4UmxZN1JManJoY2VMcDd0WU0zaUtwYXZVblVqQ0lDdE51bVcwTzlFdi1OQlh6c3VydEw2VlJHY0tXX3QzeW1xMlNZUEdaS2pyOXhmV3F2Z05NdWc0MTB5VmgwNDNiMEFYeklQeWc1ODkwY2NqQnc1SXo5bkhDMmdMa1J6V2dwbDhteFVpRzBDQ01ITmZVaUdB?oc=5",
-   "source": "Rádio Guaíba",
-   "date": "2026-12-22T14:45:00+00:00",
+   "title": "Minas é o segundo estado com mais veículos financiados no Brasil em 2026",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB6VXhaVlJodGs5QXZ5NmFEbml5VFZuazNNam5jMzNSdlM5V2JqTDVGQjNOeUlhZTNtMFE2aFQ1WTU1SGtkQVoya3MxUU9hYXhkSURBRVFWWGJRaUQta05sY1B4T1B6ajFWSUljOVZnNnBrWEJ5Ymdj?oc=5",
+   "source": "Diário do Comércio",
+   "date": "2026-12-22T22:22:00+00:00",
    "summary": "",
-   "id": "58aa086cafe946",
-   "topic": "trillia"
+   "id": "62b42f620f5423",
+   "topic": "veiculos"
+  },
+  {
+   "title": "Paraná tem terceiro maior volume de financiamento de veículos do Brasil em 2026",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObTB3Y28yTThZbVBOYUUxT3V5eGQ1VUFVWWxpZk91R0dkMUprTzNmbV9QN2dQRGNxcy01Mk1qODc0Y2p3d0tFalE5TVRWUDRFTEJsY3FSeGJvckJnUUxqNHZZamVIZmZKS1phTU5qR3FnZmx2a3NtNEZrNzRUbEdLLUNvWFBKb3J5U1lPakhONl95bWZSNXNpOXZpVERKaDk1cHBIT0xWWFlMaEtXWW5VZTBjb3J0MHJuT1E?oc=5",
+   "source": "Mirian Gasparin",
+   "date": "2026-12-22T21:50:28+00:00",
+   "summary": "",
+   "id": "100ffb70f36d9a",
+   "topic": "veiculos"
+  },
+  {
+   "title": "Financiamento de veículos no Ceará cresce 10,3%",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPaXVkMnAwT1pvUEdzdjZEeVYweEtSdmRfTzJUZ25jZVFOMUdKQ0tLcUhjYVF4UXJyb3ZFVkVoOHhnemJadkR4Ni1rNzBJZXpzb3ZiVmVJQVFyNjVmMkVpMFhSbkZFRDAwSmM2MmxjdGpHZE5KRHNTdHVnUG1PU3hHNnQwRGdOSW9CemJGbm9SZVRENjQyajlXVVdSQXMxTmVyWXBCNzV2Z0hYVnhOSnJfY2NYc0s?oc=5",
+   "source": "Portal IN - Pompeu Vasconcelos",
+   "date": "2026-12-22T21:47:00+00:00",
+   "summary": "",
+   "id": "fe6c25971a0218",
+   "topic": "veiculos"
+  },
+  {
+   "title": "Nordeste lidera crescimento do financiamento de veículos no Brasil",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRWlYMmkyUUU5SjRCREJTTzlOS1JvcTBaYVdqdzkxQmNubnRKLWVQZjZUOWlmSzF6cmVfQTdMb2l1ck05em9xVzBLT0duQm1QR3R4czRnSTZIallsUTdtR29VYzZpWExIZTUzN2hITk9QVGV1NDByOW9rWG5pd3Rfc2wwSWNIUXo3ZHV6dlE4N2FZOHZKdHhEcHMxUzJQLTQ?oc=5",
+   "source": "Paraíba Business",
+   "date": "2026-12-22T21:00:00+00:00",
+   "summary": "",
+   "id": "f47cd3042df109",
+   "topic": "veiculos"
+  },
+  {
+   "title": "Elétricos e híbridos já são 30% dos financiamentos de veículos leves novos",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZVV3X1dweFl1aWhiOUlOTERNZVg1N2Z3SnJTcnFJVW5sLVc3Qkl0ZlhTTEFFdXZYNm0zdmN5ZGh6MDRqQWJtX2EyWkc2c1RQTFBTY0VxeVExY3hQLUc5d3lRLXpMZkN4RXVFaEZLQ3RKdEw0MGsyRVZKcWRlSG84Rm1zT0pIMlpmSmxBSFRDUHlyNGp1VkVTUEJGazFSaTZDeVlvLTBBYi1sdXpOUFBZYmN6WDRzWEU?oc=5",
+   "source": "Monitor Mercantil",
+   "date": "2026-12-22T19:32:30+00:00",
+   "summary": "",
+   "id": "eef0bc4f5fa76d",
+   "topic": "veiculos"
+  },
+  {
+   "title": "Financiamento de carros elétricos e híbridos mais que dobra em um ano e chega a 30% dos carros zero",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdDRZSWwyd21EUVpLUkV4UXFleXBmSUF5RUZGb1E1Y0REd3dkd3doN1pHQnFhc29MZEQ5ejhCeHQxanVZMDdrc1U4a0JPWVdVUDdwMlhUWUJRemdUT0s4SmhaRmRFekpYM1BZX1JtVy1DTnBQMTBqUXNRNEl6akcwdkVB?oc=5",
+   "source": "ND Mais",
+   "date": "2026-12-22T18:20:57+00:00",
+   "summary": "",
+   "id": "ea010ab9e0c25c",
+   "topic": "veiculos"
+  },
+  {
+   "title": "Financiamento de veículos eletrificados dispara 138,3% no Brasil em 2026. Elétricos e híbridos ampliam participação no mercado",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPQ3ZmVzZHcWxyVDBKd2dLdEsxRmFyODRWQmdMVE5SRlF1N1VpaFR3RWppQ2dlSjNPZWprRjdub0E2TW05V2lXQjJQVHZoeXloLXAtV01sQ1lrTVc3VjV4TExuYVhSdGttdWlYdTRRc1RLRVdnYU50dzdVQTNuaGlzaUtOOExORkQyUzFqUW5wWUM3SXdhbFFUWkNLZzhPYlNZQ1luNWgtaVNDdlJ3Qm90THJFTngtMk1DQmhfcENfcFdYYi1ORlZ3YmdSbURJN0wtMjdjMjRjdXNUNjZsVlBwMTkwalk1dUx1WnhoNzMyOWhwQQ?oc=5",
+   "source": "ADVFN",
+   "date": "2026-12-22T18:15:30+00:00",
+   "summary": "",
+   "id": "78b22c16b190d7",
+   "topic": "veiculos"
   },
   {
    "title": "Brasileiro leva dois anos a mais para trocar carro zero do que usado, aponta Trillia",
@@ -55,6 +109,15 @@
    "summary": "",
    "id": "00dba3d22240ee",
    "topic": "imoveis"
+  },
+  {
+   "title": "Detran-MS ajusta regra de vistoria para documento de veículo",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYVI2VzRZUnRyby1VbVRIUi1ldDhaV2lmT1pEY0hnU1FSSnhkZ09kWEpETnRDcW9IcWt6cjg5UWowX2t3T3hxM3otazlQVmtBWEJGbTF4aFJGSDMzOWx3aXcwM3YzZUdrNGczN1pPaDZUQ0dRc3RxY09MVHBqTEx2V29TcVR6NjhaMGkyWDVKZkVvRkE0MDJidTRFX3dXSS1y0gGgAUFVX3lxTE12ZEhZS0xZTkl5dGhtR2hzclpPUmlyTEtJMFMxTXBsMTJGX2gtd2FiZ0xSRHN4T2dna2NhbXlBUEdYVDBYWTZDZEx4SkZvR2dxRDJWVGZaM3dZbnJTOTVhQ0xXR3ZrWm9pMERseTc2VUc2Vkp0WkhBSXZVYlN0dy1DRUJrR0dUZDJDR29qRUVnc1FhdWxseVBNYi1VeTJqaUU?oc=5",
+   "source": "diariodigital.com.br",
+   "date": "2026-12-21T19:55:00+00:00",
+   "summary": "",
+   "id": "ebc7d070700a08",
+   "topic": "veiculos"
   },
   {
    "title": "Casa própria em 2027: com juros altos, consórcio, parcelamento direto e leilões ganham espaço",
@@ -244,15 +307,6 @@
    "summary": "",
    "id": "0a3b215eeecbd1",
    "topic": "imoveis"
-  },
-  {
-   "title": "Detran ajusta regra que dispensa vistoria para documento de veículo em caso de gravame",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbmg1enpzaEpIR25nNzJnbTlYdk9lMHFLekt4X2ZnRkhaTFBHclpmcHkzT3FPenBwTnBtcERaTHdjMHlsSlRFRTVLOTBkWjhxSF9rZERLcEFSbXpXSFVWOEtzTDZORnJtclZqcDRieW5BZUdhRVkyYWtTNzZPTXZJanJhY2VDUDRnNzZreWNPelpZbEZFNmh1MWJabjJPTkRmVzh4dnY0ZHNySTZrQlFRdzFmOFBhM01tRnc?oc=5",
-   "source": "RCN 67",
-   "date": "2026-12-17T21:28:54+00:00",
-   "summary": "",
-   "id": "d4989c3a3b135d",
-   "topic": "veiculos"
   },
   {
    "title": "Conselho do FGTS eleva limite e reduz juros do Minha Casa, Minha Vida",
@@ -1936,60 +1990,6 @@
    "summary": "",
    "id": "a7844a9840906f",
    "topic": "imoveis"
-  },
-  {
-   "title": "Home Equity para empresas: capital de giro ganha importância no planejamento para o fim do ano",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNOHZqZklLRkoxY1lXZjdrQTRJSnZMckZqRmJpSi05Y2loenZyUk8xRG5oc3pzWkVzSDNKS0dzdkZXY1JfTUdzTkREdlNqcTZIWnptY3owSVI3SVcwLVpHenBIc0FpaHZ6RjRvenVaMXU2bC1CSUloaTc1OERyUFh3RkdDMGlZdUsyRUpGeXlJTlRZZ25QZm9hck9obkY0dEtzMWpqT2lNUEpuem1BNEZtMVB0ZDhJZTlSc1RIMmwtUi1DRVdLT2xFYlplNW51X0ZpRXhyQ2JnVUlCNjg?oc=5",
-   "source": "Sala da Notícia",
-   "date": "2026-11-23T17:57:49+00:00",
-   "summary": "",
-   "id": "b4a9c6ac0ac68a",
-   "topic": "imoveis"
-  },
-  {
-   "title": "JC Metro Quadrado debate reabilitação urbana e crédito imobiliário na Região Metropolitana do Recife",
-   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNWTdfQXg3Q0Ytbm14VW5xT1ZNQUJZUy1zOEI5c0lWM1AzamQtTGt0Wl9hNEZ0RUZfZ0JyanJmc0FmZDlrLWk1OE9VaFl3N1lYUERRZEI0LWdhRkJTVENacHp5a2t4X3AxdXN2c2pnZXgyRkJHUlRXT2FjMEkxY1YxTFkxdHpsWXRIdU9XNlg4MDZFV09CcktyQldleUw4NEg5VzZvNFVXNWU3U2FjMTFHejdpaU1kc0lSVFh2OE1UNThLejhkOXYzM3ZRMHYySUt1WTlJZkpMd1ZpNHVqMFVLaEE5ZG5uMTE4LWJTcWF0ckwtbVk?oc=5",
-   "source": "JC",
-   "date": "2026-11-23T17:00:02+00:00",
-   "summary": "",
-   "id": "8a47a64bcd10ad",
-   "topic": "imoveis"
-  },
-  {
-   "title": "A venda foi assinada, mas o financiamento imobiliário não saiu | #SBTNews",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1TNjNLQndBWkRRXzFONEdBbWdYWlNUZnhVQ0RmU0xmei11NTc1ZUpobFJFOUJieVFtYXEySm96ZDMtRzJILWFITmg5TWl1Z1RFcXY3cDJDZm4?oc=5",
-   "source": "SBT News",
-   "date": "2026-11-23T16:25:58+00:00",
-   "summary": "",
-   "id": "1095d04c061478",
-   "topic": "imoveis"
-  },
-  {
-   "title": "Nem à vista nem financiado: como os ricos usam o consórcio para comprar sua Mercedes",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQ29PRnNFZ0JBcVNBLXN1Zl9ZMnQ3cHpFVlJua2xFakFGaExIaWVKNG5DQjZ6Nm5Ra1RiZ1RSQ2Z4YmZUOFQwYWl0MGNDXzdFZl95Ry1qSlJQeW1rUHd4ZWRwb0NLTDlKajVqMkJ4dlM3bmMxMV9ETHJ4Sm9WSHNwNzhGZ3ZnQmpiaExMd25pazVDRnFraHMxSjV4UjNSVk8yckQwQ3oxZXp6RWNyd0EtVWl6a2dwTVFXVlRzVk4tVld2SFE?oc=5",
-   "source": "Exame",
-   "date": "2026-11-23T16:14:23+00:00",
-   "summary": "",
-   "id": "f887e19a87df07",
-   "topic": "veiculos"
-  },
-  {
-   "title": "Estudo aponta Consórcio QuintoAndar como a rota mais vantajosa para realizar o sonho da casa própria",
-   "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOTTJfVDBQemZiSkZWOUdyNTk2TnY1Z1JGa05FZ2RPTkhadXdZM3FIVjU1aHRzZEZ6cEpzQUpybDFHbDh4eG8wOUJZV1AzVVk5TThsUjdVRHFtSVVWbTc4ODRnc2xkaDVVZzVxRnJHSmxaZHRXQ0JPVjRsMHRSa1R6QUpqZlc3bEJiYzlSdnNUMUVKb3RnS3FRc19oUGdHMW12TDRnRl8xY2JBLWc5cmkzSWJNRkNrUXJaOEZmS1puQW82NVZXV0FmV2szZFF2aGFtTEpLY3dzSkhodHFpSXJSdDFRclVVbG5UYzVBYjZVbHZ6V1Z6OTJEanlJdTU2NElMQjhsT25NdUZJQmR60gGbAkFVX3lxTFBsOEpsUXFhSm1KTkU2dU51dFpkTUd5cGhvNzVvTGdJcmYwR3liV2JRaDJwY2M5bi1lRW1SSUo1d0s4dnFrR2x3Rmo4UGdTWEdZZUd5UnRxUGVPNG9renRsUnQ3N3Z4Y2NsOEhXSWRwX3JncDJ5aGhaYm9zYWRjbk5ScV85bFpBbk5VcV9tY2JwbmRpOHdUN3VpOU1mM3ZUb2lKempkSE5UYW00M1pyNkdZcEN0NUU1OU1zNjRGaklyY0NreHlKYWhlc3Fub1FGR1l5U25uN1pUX2tOdEZiakpiWkQxTkxWb3JLT1RMQ1dhT0V6eWxZNzdtR3k4NlhyajExUXZaRkV1UVFhRV9BV1AzWFJMS1hVdnFhZDQ?oc=5",
-   "source": "G1",
-   "date": "2026-11-23T15:30:25+00:00",
-   "summary": "",
-   "id": "5cefb638745549",
-   "topic": "imoveis"
-  },
-  {
-   "title": "Minha Casa Minha Vida: quem está com o nome sujo pode conseguir uma casa pelo programa?",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNeUNIaWJuWVVlamZHRm5uUnNkbEZ2TjJWUHdJRlNhbl9WSU50ZE9td3Q1VkFTd005YkN0QzRhS0RCV05iTnJqOWNFUXd0REtYTHp0TXNNNm9sWmNfSnF0dlhWSko0UWZfUTlyNlgxZU1ZVFBoUFp5TDdoX0E5TzB4d0VDMk1PV3g4QXA5LUNBdXVDVEgwRzQ1UVFmaHNWd2MxeTRwTzc3em9oZUw4OG9oRnQxdW9rcURBckhGTA?oc=5",
-   "source": "Agência GBC",
-   "date": "2026-11-23T11:21:57+00:00",
-   "summary": "",
-   "id": "302e777ec933a9",
-   "topic": "imoveis"
   }
  ],
  "normas": [
@@ -2354,12 +2354,28 @@
    "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/telaCvsSelecionarSeries.paint?serie=4389"
   },
   {
+   "id": "sgs-226",
+   "label": "TR (diária)",
+   "value": "0,1688",
+   "unit": "% a.m.",
+   "date": "21/12/2026",
+   "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/telaCvsSelecionarSeries.paint?serie=226"
+  },
+  {
    "id": "sgs-20749",
    "label": "Juros PF – aquisição de veículos",
    "value": "26,32",
    "unit": "% a.a.",
    "date": "01/10/2026",
    "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/telaCvsSelecionarSeries.paint?serie=20749"
+  },
+  {
+   "id": "sgs-20772",
+   "label": "Juros PF – financiamento imobiliário (mercado)",
+   "value": "14,05",
+   "unit": "% a.a.",
+   "date": "01/10/2026",
+   "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/telaCvsSelecionarSeries.paint?serie=20772"
   }
  ],
  "agenda": []
