@@ -1,16 +1,25 @@
 {
- "updatedAt": "2026-12-21T18:51:34.258616+00:00",
- "checkedAt": "2026-12-21T18:51:34.258616+00:00",
+ "updatedAt": "2026-12-22T02:38:31.240866+00:00",
+ "checkedAt": "2026-12-22T02:38:31.240866+00:00",
  "fontes": {
-  "Google Notícias": "ok (+78)",
+  "Google Notícias": "ok (+76)",
   "Banco Central": "ok (+0)",
   "Diário Oficial": "erro: https://www.in.gov.br/consulta/-/buscar/dou?q=gravame&s=todos&exactDate=ano&sortType=0… -> Remote end closed connection without response (+0)",
-  "Câmara": "erro: https://dadosabertos.camara.leg.br/api/v2/proposicoes?keywords=financiamento+de+ve%C3%ADcu… -> <urlopen error timed out> (+0)",
-  "Senado": "erro: https://legis.senado.leg.br/dadosabertos/materia/pesquisa/lista?palavraChave=financiamento… -> <urlopen error timed out> (+0)",
+  "Câmara": "ok (+0)",
+  "Senado": "ok (+0)",
   "Atos na imprensa": "ok (+0)",
-  "Banco Central SGS": "erro: https://api.bcb.gov.br/dados/serie/bcdata.sgs.226/dados/ultimos/1?formato=json… -> HTTP Error 304: Not Modified"
+  "Banco Central SGS": "ok (6)"
  },
  "news": [
+  {
+   "title": "Juros do financiamento imobiliário: por que subiram se a Selic caiu",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMkNOWjJYWkFUTU1hRUYtYmZQNjUwbnNGaXR3a1I2LWpKQzFUMTczOVJ2TU5xVm5TUlRScF9jLXhaOWFiTDJibVN0TGU1elRoM3Y5NGJ3ajNnZHFCN0RSZjRHaEdnbDlwLVlrSkNqM3JlbmlSb3NPS3ZteUc2Y19lTXpab0IyWUJlMGFzMWw5cHRfZU1YSW04TFdn?oc=5",
+   "source": "Investidor Sardinha",
+   "date": "2026-12-21T20:44:42+00:00",
+   "summary": "",
+   "id": "00dba3d22240ee",
+   "topic": "imoveis"
+  },
   {
    "title": "Casa própria em 2027: com juros altos, consórcio, parcelamento direto e leilões ganham espaço",
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZ0hUenFXaEtYWExjOU02dEdTYnBKei0zY0Y2YWtyMGZxc1BxZTlxdUdvOU5lOWxITkp1Rk9tUURwTEFKakUtcjZXNkd6R1dIOFduXzJyNTg0S3NmV1BwYmcyMm9JNm44OXotVWZpVzMwV1VCeFhKcnVMTmE5aEFvWEt5UGxDdjJUQmk2YnRaX2pNS1VsM3AxY0FDZGpMMWJhaHFVd2ZEV3pBLUpjeC1zQ3NOUzZXc0pRSmQ1aTl3Vm5rbGdHTFHSAcABQVVfeXFMTmVlVUhKWDBYNTRIMFhxeDdWUDZtVGFMcEkteVFyZEg3TC1BMVp2dzZhclZjWjQ5LWh3Vkp0bnhHNXFhUWZOdDB0TDhubW1tSVBPUTFsdXdkbWhmdVpTZHZxWFFab2FfVk9YaVgxQnZqXzJRWlRhcGh6ZHI4MXRCZHhqV19admpNR280cWltWWNhLTl1eG5zRXltV2tLdEloZjJRWEhYZGwxZ04wSXpzM19QUUt1bVB0eWRGc2x2UThT?oc=5",
@@ -579,6 +588,15 @@
    "topic": "veiculos"
   },
   {
+   "title": "Crédito Habitação Jovem: Garantia pública prolongada até ao fim de 2027",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMUkwZDh1TGd5d1h3SzBabmU3ODJTVDFoekFZTWdCVGRpOUs1eEZlRFFuYjU1V3UtOWREQ25hV3c3Q0YwWFpXaGZQYVVzR1lBYTVZZWs4ak1HTU1pR29ySlJiZDJVd09HVDhJc0IyNGxDZjJLZkxtYUxWSG91eEJvRzNjRVd5VFZsSlg5VzdTRlhKa1ppX0Y0UEtXZnFpNmdncEJGWTRKanF6QUlYbnpnZV9MNFZWdElQdGw4Y19WdHk2aVh1VGVjTEh2UndTd3B5?oc=5",
+   "source": "Doutor Finanças",
+   "date": "2026-12-14T08:00:00+00:00",
+   "summary": "",
+   "id": "c00d36d3cfe6a4",
+   "topic": "imoveis"
+  },
+  {
    "title": "LCI perde isenção em 2027 e pode deixar a parcela do imóvel mais cara; veja a conta",
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPeHZBTXcxVTRadWwwVHduOUtYWVlkcXhtNlRDa1ZRUThmWkFVTzByU1A3dEtsZHBydTM2NmpOZWZuV0tranJiRGgyQUdtbUhOb2ppSFFodVpNdjdVMnAwd0U0S0dDVFB1bWxzZFdZUGNRcFFQeGg4NXk4ZE1SbEh3N0JmczV0TGhMdVVNRmxtbmdsVHo0SVd1Zm9sU0hzTVJKcVpha2VzTzk5cjlFeWoyOGpjNm1XVlo0eEE?oc=5",
    "source": "Exame",
@@ -684,6 +702,15 @@
    "date": "2026-12-10T08:00:00+00:00",
    "summary": "",
    "id": "0508bef0f915cf",
+   "topic": "imoveis"
+  },
+  {
+   "title": "Falhas nos sistemas da Caixa atrasam financiamentos imobiliários e até análise de laudos de engenharia fica sem previsão",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPeEZycDRFMnVZRjhWc1FDam5OZzM5ZGRGS2xnYnhNYy1sUWNYUEJORkxPbWx4aFV1YlBqQWhjaUFidkpialA2SGVSN2JnbFRCU3hpRXA2U0E1RHB1cTVWX1FWZ0x2VzAwcHZNR1d0SXZ2ejVoOW1zeDBGM2RmZFJsck5lVGx0NFRxaEtzamZZM2ZTaU9xc1p6TVF6Q1A0RHB3MVIyWk9zMVdsT2UxU2VmVVNVQmN6bk54Q0hIdWd5NS1WRllmZkZndnRIUDh2bmk5MGdFZ1lfVWV3NHVLUmlEMEFzMGNiQ3lZYm9Obg?oc=5",
+   "source": "Gazeta de São Paulo",
+   "date": "2026-12-10T08:00:00+00:00",
+   "summary": "",
+   "id": "e234ab68945f88",
    "topic": "imoveis"
   },
   {
@@ -1963,33 +1990,6 @@
    "summary": "",
    "id": "15819010fd0f66",
    "topic": "imoveis"
-  },
-  {
-   "title": "Bancos esperam crédito imobiliário estável no 4º tri, diz BC",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTURIdG5kR0ZYTnJzQTYwYWpucU44MVBVaUd6eE1ZTWd4WlQwQW80clc1bzMtUWQtVllXZWNTeXo4RGxlMjdILVRjaF9TVVVzQU5iLUJ0aWZFWGR1MmZ2Znl5eWJWZkh5azVuVVlzMFh1eWpGODlWcmJhWV9pYTlSM3BVQVBUVlVj?oc=5",
-   "source": "Let's Money",
-   "date": "2026-11-21T11:00:21+00:00",
-   "summary": "",
-   "id": "201ad98105eaa0",
-   "topic": "imoveis"
-  },
-  {
-   "title": "Famílias com renda de até R$ 5 mil podem receber desconto na compra da casa própria pelo Minha Casa, Minha Vida e reduzir o valor da entrada e das parcelas",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONGpVaHhXVElqZEFYcXRWOGxhc1p2cEItUnBsaEtzZE5FcV9PYVB5NDZBTHBTbHdCQi1fSVdxWk1RQVEtcHFFNDlPMzJHWl9RdW80RjlSUjB6QjlnNjJYWmh4RWV3ZnZsVi1pbEhpeVg5aFJEV0RJOTZ4Rk5aWGJmUXhOR01VTlAydmNHWl9YSWFOcXdNRlVlUzNXUHBNWkJJZC11NDRxZ1RpeVJ6ZEI3Q2pGWlBsaWJaUkwxSEc2R2dOTXNH?oc=5",
-   "source": "Brasil 247",
-   "date": "2026-11-21T00:25:00+00:00",
-   "summary": "",
-   "id": "970bef04d3e1d3",
-   "topic": "imoveis"
-  },
-  {
-   "title": "Cancelamento de imóveis chega a 25% e expõe entraves no financiamento habitacional",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeVpJRHF0bXFRTHMwVmJmREZWRW94WW4zdzgtNUh5dUE0bkJrWm1HcHVQaml0VWRDaEN3T1FDdGJlN1g1TzNLcUtLbk5QS19jTWdwbmJ5cnExM0FCYVNoMmZBWVluUDJ2MENlTG9laVptV0FxVUxxcU8yY0t6OTlLOWtSeHlpbDI0RUFSZFMwa214QQ?oc=5",
-   "source": "Economic News Brasil",
-   "date": "2026-11-20T20:39:00+00:00",
-   "summary": "",
-   "id": "9f5d164446b574",
-   "topic": "imoveis"
   }
  ],
  "normas": [
@@ -2352,6 +2352,14 @@
    "unit": "% a.a.",
    "date": "18/12/2026",
    "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/telaCvsSelecionarSeries.paint?serie=4389"
+  },
+  {
+   "id": "sgs-226",
+   "label": "TR (diária)",
+   "value": "0,1105",
+   "unit": "% a.m.",
+   "date": "18/12/2026",
+   "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/telaCvsSelecionarSeries.paint?serie=226"
   },
   {
    "id": "sgs-20749",
