@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-23T16:29:27.765466+00:00",
- "checkedAt": "2026-12-23T16:29:27.765466+00:00",
+ "updatedAt": "2026-12-23T22:49:54.023361+00:00",
+ "checkedAt": "2026-12-23T22:49:54.023361+00:00",
  "fontes": {
   "Google Notícias": "ok (+88)",
   "Banco Central": "ok (+0)",
@@ -8,9 +8,63 @@
   "Câmara": "ok (+0)",
   "Senado": "ok (+0)",
   "Atos na imprensa": "ok (+0)",
-  "Banco Central SGS": "ok (6)"
+  "Banco Central SGS": "erro: https://api.bcb.gov.br/dados/serie/bcdata.sgs.226/dados/ultimos/1?formato=json… -> HTTP Error 304: Not Modified"
  },
  "news": [
+  {
+   "title": "Financiamento com poupança salta 27% e soma R$ 176,9 bi",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTjFTVFQ5SllTZ2EzSjN5ZG5oaGlRNUk0N0M3Z0JuZlNRTUtrNnFJTjV5aDNkRFNmelZQa3FXYVdUR2ZiM1VpSEVkODlvc016MGwwck1IQ1I1WWF2YnVPNVhMU0dkTmJhaWxncmZSOFBORy1vc2JVTXNtSjJVQVV2SnltX3p5b1Vz?oc=5",
+   "source": "SpaceMoney",
+   "date": "2026-12-23T20:37:03+00:00",
+   "summary": "",
+   "id": "86308d8ae90758",
+   "topic": "imoveis"
+  },
+  {
+   "title": "Crédito imobiliário com recursos da poupança tem 2º melhor novembro em 25 anos",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNa08yeEh2MmdsbE9fYWl3S3hwbV9rTzF6UkpYekExUGYtZkJOQ1RFcE1ldkVpNnlrWEdMOU0tMi1TREdCN0xSM2hCMXJUVVUzdno0RzlTOXRwZzFOdDNHME5OU051Q0Y0TTROajN2TEVQeUNsa0R0ajNIb3R5Y2dSZEVFVDQwZVQxSVNYdXJjRHZKYmhucS1kX2N0ZnA4bDVPdnJxZHVVc1pSMWotZEFtY2NaTl8wT1EtSENOMjNZTWdJWFluZjFsdGdGNTdsRlRZ?oc=5",
+   "source": "Monitor do Mercado",
+   "date": "2026-12-23T19:45:28+00:00",
+   "summary": "",
+   "id": "390bce1840ba5c",
+   "topic": "imoveis"
+  },
+  {
+   "title": "Financiamento imobiliário com recursos da poupança cresce 27% em novembro, diz Abecip",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQVDN6Mks1SDhwdHdWRDlaN0gxaE41TGwxS3hTVzh0STkxcXpTYmt2VXdIcmdrbFNGbE9RelBvV05fVHZBTUJxTDZaSE44dm9KN3RFclI2UktMZUxqaWVZNVlJeXY5SDhsLWlldl8zcGpqNDc5ZU1mMXlvblB3Z1I1X0VNMm9qeGJYNlpGVWZKdWtRNUY4Nk9mT3NKNjhLMDNGem9oRnY4TmQtdHgxWHM3MFNDWnp1bHZGWC1sUUg2dC1EUURDbHRHY0RYOXVCcjBrLUZObEdFblk3RHppTlpUNGVXUnNIRjZDcEJWRktfUdIB_gFBVV95cUxPWHVqd2xPMzNaNkJVVndVOEJFNGRWWHM1RXRSU3RaQ3NzYmQ2RExKNFgydWMtWV9peS1ndnZta3d1OHRFTDdJZjhaV2VGQnhneHk1SE1vLTlQVFhhYm03c1hsdkVCdnJmemNBMFE1MzN4TU9vUnBGeXJwa0ZnZnhvQjFmSnd0X2pZYnRteU4xRmNROEpTMGtMRTZJMVQta2JNMlVQaUxYVTR5R19hcWowMzhWb1JGOEo1X1FzS2tSUk9Sa3RNZFJvbXFiVzFlQmxycXpuTDdnSzAwUGdiQks4Mm1VLUNLbXJ4b1B0MHB4ejhqdFR5cUY1a0lBeGRKQQ?oc=5",
+   "source": "Valor Econômico",
+   "date": "2026-12-23T19:02:33+00:00",
+   "summary": "",
+   "id": "0dc5728c946a27",
+   "topic": "imoveis"
+  },
+  {
+   "title": "Financiamento de carros elétricos cresce 138% em 2026",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBiZnpVNHhvWVNYYnhFTG04aWxWQU9hZmpGd1lsTmFDNEhaaWZ1UEs4cGhTOFBIRWY1T1FndS1kT3BvSF94REI3RmFrR0ZmdnBla20wQUdSZDZ1S2t1cHFQVW1uaEJOUzg2ZXJTTnF3WlBGTzk5OWkzMW1n?oc=5",
+   "source": "Canal VE",
+   "date": "2026-12-23T17:52:25+00:00",
+   "summary": "",
+   "id": "e9273b6591a26c",
+   "topic": "veiculos"
+  },
+  {
+   "title": "Financiamento de veículos cresce 8,1% em Minas Gerais em 2026",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSU9lOW9GZXRIazU1d1h1SmNHQ2VfNHZkY1lfTnVFNVBoWmJIRkFEVGVTMFVtSzV1cVVwTE9wX1VnZi1hV0dkZjJDdFpiQ3VTb0xnbGNRemlocEhyWnYyY2tuSklWRVBONkp5aXVRa2dtV0ZkQUljd1FEREhlRWVRVldQellSaGpPZkhmY2RuVHYtVFl2RE5ERjNlbWdLMXB1ZDZJbTkzd3FHblMyV1FSVkVR?oc=5",
+   "source": "Vrum",
+   "date": "2026-12-23T16:11:00+00:00",
+   "summary": "",
+   "id": "6643d6931312cc",
+   "topic": "veiculos"
+  },
+  {
+   "title": "Minas é o segundo estado com mais veículos financiados no Brasil",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWmtpWDEzNTlLY1ZJcWtHLXMwbWFXTVYxMXVlREdmWFVXVWpEMFJLVmMzWVI5V2EwbGVSc3JMQjY2RUx4MnNfN3F5MERkdmI5a0dQSGE4cE5pRkdUOVZoTHJfbmM2WVBicGtSSlJzbW9ldnhmamExSGI2S0RkOFBvUWF6QV92MUJXNmRNVjJOeC1KUmNlbzFnbXpGaVFwbVI2OU1WYXpPYmZkS2lpMTNoekdqcWwwZw?oc=5",
+   "source": "Cidade Conecta",
+   "date": "2026-12-23T16:00:02+00:00",
+   "summary": "",
+   "id": "06b2add585e8ea",
+   "topic": "veiculos"
+  },
   {
    "title": "Detran defende parceria de R$ 97 milhões ligada à Rede Bridge",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdVFTMmlWcl91RWFEd3pob25VYWhSUnpJS0ZDb0hkZk5hX2c0ZUlGVW5OMERoZS1haDFJMWcySzFZLTdrazl2SEUxQkhBWGJkX281em5BYllrcklHUHNIM0tHWEpSMlhNSDVTTTR5bGx2WHBpeC1xZG1RT2JFOHF1Y0VkaHZNNFc0a2ZYT3ExUGU0RkEzNi1Ba0pvaGtIU3pEcENHWWFPUkdyQXNmaXc?oc=5",
@@ -36,15 +90,6 @@
    "date": "2026-12-23T11:00:00+00:00",
    "summary": "",
    "id": "0e5e1da7589528",
-   "topic": "veiculos"
-  },
-  {
-   "title": "Financiamento de veículos cresce 14,1% em Pernambuco em 2026",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSzIzN0hCQUIwMkd3bnVadENGUHV2YTFrSXc2SFB6YXdOR0hiZ1RZYmp4RU1PWHpTZEVuZUtFamplXzhJT1E4MnE4aUlOcDRIekRUdEw0WlNiU0JtODBNN0NQdW1EWXhBZ0JWM3lqZGlMR1pRWnVIYmFIcXNOZVdqOTlCX3lRMWkzTUNkTQ?oc=5",
-   "source": "Rádio Cidade 99.7 FM",
-   "date": "2026-12-23T10:08:00+00:00",
-   "summary": "",
-   "id": "327cb4833fdb23",
    "topic": "veiculos"
   },
   {
@@ -81,15 +126,6 @@
    "date": "2026-12-23T01:00:00+00:00",
    "summary": "",
    "id": "0894ca00efd204",
-   "topic": "veiculos"
-  },
-  {
-   "title": "Minas é o segundo estado com mais veículos financiados no Brasil em 2026",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB6VXhaVlJodGs5QXZ5NmFEbml5VFZuazNNam5jMzNSdlM5V2JqTDVGQjNOeUlhZTNtMFE2aFQ1WTU1SGtkQVoya3MxUU9hYXhkSURBRVFWWGJRaUQta05sY1B4T1B6ajFWSUljOVZnNnBrWEJ5Ymdj?oc=5",
-   "source": "Diário do Comércio",
-   "date": "2026-12-22T22:22:00+00:00",
-   "summary": "",
-   "id": "62b42f620f5423",
    "topic": "veiculos"
   },
   {
@@ -1731,6 +1767,15 @@
    "topic": "imoveis"
   },
   {
+   "title": "Bancos não confirmam aperto no crédito imobiliário e esperam estabilidade até o fim de 2026",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNa1Y1SVAyUjU3REk2bU5DZERUMzlGYVd2Q0syOVNVejlEbjE1dWI5djdkelA4OEpwVHBBNGM5d3NiQWN4SEszMkFPX1R3VXFoYTZVRkF1S2dpbnVwbkNub1lNQ2NVc29WakNvTVljOEdEeFVobjBqcnZCaS1oRW5kZDF3RWRkNDhNbjczWmNMSHp0QnlI?oc=5",
+   "source": "portas.com.br",
+   "date": "2026-11-26T08:00:00+00:00",
+   "summary": "",
+   "id": "070362c5885a43",
+   "topic": "imoveis"
+  },
+  {
    "title": "Órgão regulador do Reino Unido identifica erros no cálculo da indenização por financiamento de veículos em meio a uma disputa judicial",
    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAzNktwUFlLdkJvdWZicVRsV2JVZWVNcVUxa0tlX2liVXpmSE5QNEgtdEw4RHplRHlrYTNoVmYzMXVDdTg4Y3ZsWC1id0Vza1hQLUFfakhsdXAyN3Nhbk92emIyM0d0X3RDaTJzcG81UXI5VkdhTkdz?oc=5",
    "source": "TradingView",
@@ -1944,51 +1989,6 @@
    "date": "2026-11-25T05:47:15+00:00",
    "summary": "",
    "id": "09e36a93c33791",
-   "topic": "veiculos"
-  },
-  {
-   "title": "3tentos usa barter e alienação fiduciária de grãos para reduzir risco com produtores",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTFVaaENEVFZCT3JTR0xxMEVnUEk0QjRYTXROUHd0emtvSUpIeVdFMjBZXzNFSkNQZTBCQ3NiS2E5TEhQQjVzb3RBb1hKX05CRWlMOWVGeVZTSnR1LVVYa3hMX0VSYXozVkZYdWtpY0hFZERNcjNYTnpzWTlqTGhia3NRQjJrOG5QNTRDNlVlSlJ1dVdMb3JvNUFvOWxRU2hFNlcwSUFjaHZjWnM5Y2g1Q3hLRmVxS01hWEVlQWhkNEZLQdIB1gFBVV95cUxOdl9kakE2a05NeXA1aEhjZ2dELUFrQUhTbGpaV3hTcmNhYXU5TlBRaWlva1poU2hQOHJmOTk3VDNPWl95dTlucV8wM1NxNXVOQTdxemNJVGV6bFZ3OFI1MGFrTjNoZkxDR2JVVnZ1b3BzWDl0YWtHd2JuX3hGY19BMDRDUTk4SzZNdUlsNDFfcjl3aGhsakMtWVlfWm5tMlFiSUZfVl9oSjQ0RW11cE5XNDZLNWVJQVBSWlNOdGljYXZOeGtyLWFsSGlLSm1LbV9mYTdsQXRB?oc=5",
-   "source": "Bloomberg Línea Brasil",
-   "date": "2026-11-25T03:09:17+00:00",
-   "summary": "",
-   "id": "bdbcf49f0a4cea",
-   "topic": "garantias"
-  },
-  {
-   "title": "Itaú entra no MCMV e desafia domínio da Caixa no financiamento imobiliário",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTWt2RGhxUU0wWTY3M1BybnhxOGNhZ2x5MkVMMVNZNG51VXBJZUxUNUJqVHQ1ay13cjFzSVJwbGtwVHBOeVZ6T1d5UUFlcXUwOXdnRTladFU0TXVobWk1MXJ0VzJxZmwzTWFwMEF6VTJ6TlZobHJzVXZrQ3JGaS1xaTFvdzljWl9QUzlXQ3NBSmdrc2J4aWxUOVkxa1dUOVhFZElKMVJvcWlJY3M5ZjNj?oc=5",
-   "source": "Brasil 247",
-   "date": "2026-11-24T23:14:08+00:00",
-   "summary": "",
-   "id": "b6c56837046cf6",
-   "topic": "imoveis"
-  },
-  {
-   "title": "Itaú passa a oferecer financiamentos imobiliários pelo Minha Casa, Minha Vida",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWFl5ZzVkdFo0NUV3LVdvcVNET203dzhqN2JCZS1NN2pjSnQ4UWtZOFFtNGd0RlVseDBPM0ktb2JWR2FFZGhJVWVNa0sxNlViVTRNWGxkQ0FQQ2dRUUVCclhIRF9BWnVqTXZaMnMxYlVCcURjTGdLamFjX3lwN1hDYkdPZlQ4Rm53YmxyYjVhdVowYVhERFZiY1hhX1N1bVFyeVMxUkJrLTNwN3ExM0U5Sm5OYWJjbFBkbkpISDQ3LWRmZw?oc=5",
-   "source": "Times Brasil | CNBC",
-   "date": "2026-11-24T23:11:00+00:00",
-   "summary": "",
-   "id": "f2a40e77b34564",
-   "topic": "imoveis"
-  },
-  {
-   "title": "Financiamento de veículos soma 671 mil unidades em outubro, queda de 3,8%, aponta B3",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQZWl3eDlYNzg5YXJmVHFGaXY3YVJsZ3dtcld4Z21pdVIyNFgyVzI1MW13RFdXQUVRUkdoNVRIMEJHbVlMaVptRkl1SmxGbHpyRUFSc1FIMEQwTVZQZ0VMeERvM0Qzck9BaXd4RXlwLUphcXg4ZDRIX1FsaERBby02YnpZMWcxWlp2OVp5N1BTbXlTd1JUZ0xVZk1ROTMtLW9DYWc3SF9VLVpjTGxYTUtTazYwdnlha0tEazNzcFlRM1A0eHdEWnJUd21ETVJ0YzU2LTBkRnFHdHpzUy1hX1HSAewBQVVfeXFMTlJpdW5zcHJJOGFfOURwOGFUS0c5NVNzb1dFM05ZMUc4Zk82YWxhNHVOeUdkUXc0SS1ER25NYnJiU0c5ZEhEM2htWlJrU1Ftb1Z5QWZSTW9fVGtnREc5RG9WTVdQMnRGUmJreEVvLXJVZlo3ZVdoQUgzTUxUcDRkcmJZWFBpNzByZWlLa0w3bFhXMlVuc0NzLUh6TnQxR2VDUjBjUkpRVnYyOFFJS3NaZnNVZUVEYTZqYnpmYTQyckpOVGZHMnBPNU8tWERDaGYyVzUwekJjRlFmdEI1VEh4NHdNdVpGb0IzLVNYTkg?oc=5",
-   "source": "Valor Econômico",
-   "date": "2026-11-24T22:44:27+00:00",
-   "summary": "",
-   "id": "ca115d2ecb0905",
-   "topic": "veiculos"
-  },
-  {
-   "title": "Feirão do Sicredi oferece financiamento de veículos com taxas a partir de 1,29% ao mês",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbXRPb1RXMmhTNk1NYmI5TW5URUQ0S3N4SjkzNnhvOWFhaVhxSEt6Q1k4LUE0aVdnZlh6SVZYQzY0WEJmRnFZbVpDQWJoZTdhd1dJb3d0M0E2MzlxOFpqRUVCVUprdzgtbVQ5eVNKWVZMSkRocGp5aDZYbFlUcnhVWWhfSmZhNk9TcjI1SGVJYnR6UQ?oc=5",
-   "source": "YacoNews",
-   "date": "2026-11-24T20:36:56+00:00",
-   "summary": "",
-   "id": "338f487c9683f7",
    "topic": "veiculos"
   }
  ],
@@ -2352,14 +2352,6 @@
    "unit": "% a.a.",
    "date": "22/12/2026",
    "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/telaCvsSelecionarSeries.paint?serie=4389"
-  },
-  {
-   "id": "sgs-226",
-   "label": "TR (diária)",
-   "value": "0,1688",
-   "unit": "% a.m.",
-   "date": "22/12/2026",
-   "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/telaCvsSelecionarSeries.paint?serie=226"
   },
   {
    "id": "sgs-20749",
