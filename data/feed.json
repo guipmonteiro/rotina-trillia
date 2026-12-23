@@ -1,8 +1,8 @@
 {
- "updatedAt": "2026-12-22T22:56:59.206634+00:00",
- "checkedAt": "2026-12-22T22:56:59.206634+00:00",
+ "updatedAt": "2026-12-23T16:29:27.765466+00:00",
+ "checkedAt": "2026-12-23T16:29:27.765466+00:00",
  "fontes": {
-  "Google Notícias": "ok (+87)",
+  "Google Notícias": "ok (+88)",
   "Banco Central": "ok (+0)",
   "Diário Oficial": "erro: https://www.in.gov.br/consulta/-/buscar/dou?q=gravame&s=todos&exactDate=ano&sortType=0… -> Remote end closed connection without response (+0)",
   "Câmara": "ok (+0)",
@@ -11,6 +11,78 @@
   "Banco Central SGS": "ok (6)"
  },
  "news": [
+  {
+   "title": "Detran defende parceria de R$ 97 milhões ligada à Rede Bridge",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdVFTMmlWcl91RWFEd3pob25VYWhSUnpJS0ZDb0hkZk5hX2c0ZUlGVW5OMERoZS1haDFJMWcySzFZLTdrazl2SEUxQkhBWGJkX281em5BYllrcklHUHNIM0tHWEpSMlhNSDVTTTR5bGx2WHBpeC1xZG1RT2JFOHF1Y0VkaHZNNFc0a2ZYT3ExUGU0RkEzNi1Ba0pvaGtIU3pEcENHWWFPUkdyQXNmaXc?oc=5",
+   "source": "Francês News",
+   "date": "2026-12-23T14:34:00+00:00",
+   "summary": "",
+   "id": "58ac4472bb3ff6",
+   "topic": "veiculos"
+  },
+  {
+   "title": "A renegociação de dívidas rurais deixou de ser apenas uma decisão financeira e passou a envolver diretamente a preservação do patrimônio do produtor. O avanço da alienação fiduciária nos contratos de crédito rural aumenta o risco de perda da proprieda",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE41V3MtYUkxZzhPb0xTRS1aa0p0MGtIaDAwSXowMzh0QUNFWFVBUjBTUVVYM0Eza3c5dm4tRUtEOW5lYmZtX2g4NkFQLU14aTRfaFE?oc=5",
+   "source": "Instagram",
+   "date": "2026-12-23T12:15:23+00:00",
+   "summary": "",
+   "id": "93a66c126c436e",
+   "topic": "garantias"
+  },
+  {
+   "title": "Financiamento de motocicletas mais que dobra no RS em 2026",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMXB5aWlyb2ZwbHZIYTNaTnA4NlZya3JSWTNyV182OElqNnRXNVd1UjBLTnlWdWJIbThVNXY5eVpodnA2RUplVHBYUURQTnh3R1RwUDBtcHR4c0UzUHRJQkZaZEZnT0FkNTZtZ2ItTE1JUnRNUlp6aVF3MkJXc1dJcGRYNlotb1lN?oc=5",
+   "source": "Rádio Guaíba",
+   "date": "2026-12-23T11:00:00+00:00",
+   "summary": "",
+   "id": "0e5e1da7589528",
+   "topic": "veiculos"
+  },
+  {
+   "title": "Financiamento de veículos cresce 14,1% em Pernambuco em 2026",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSzIzN0hCQUIwMkd3bnVadENGUHV2YTFrSXc2SFB6YXdOR0hiZ1RZYmp4RU1PWHpTZEVuZUtFamplXzhJT1E4MnE4aUlOcDRIekRUdEw0WlNiU0JtODBNN0NQdW1EWXhBZ0JWM3lqZGlMR1pRWnVIYmFIcXNOZVdqOTlCX3lRMWkzTUNkTQ?oc=5",
+   "source": "Rádio Cidade 99.7 FM",
+   "date": "2026-12-23T10:08:00+00:00",
+   "summary": "",
+   "id": "327cb4833fdb23",
+   "topic": "veiculos"
+  },
+  {
+   "title": "Busca e apreensão e a recuperação judicial",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1vbGMtWDJlb1VpT0FtOHFpVjFVRUZuZkw0RTlZV1VjOFlnd2c5cmJSTzdMSXZacl80VXRMTFFfaGh0aEVMX21hNTRLcjVwTDhWeGlTVmROZ2hVbUdRTWoxX2dtQUhieW5mRWRQYw?oc=5",
+   "source": "MidiaNews",
+   "date": "2026-12-23T09:30:00+00:00",
+   "summary": "",
+   "id": "b55a2acdbf5db2",
+   "topic": "garantias"
+  },
+  {
+   "title": "Alienação fiduciária ameaça terras e máquinas de produtores rurais",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPaVRRb3VhNDhWTW9meGI2SlUzWHBKRDJYeERYWDdHSjUxSjA5T01NTnNIMWFGVE1YdFhlT3lJVHpSVmh0OTdxSFV3MjJjWHNzZXpheWs4dHl4TDlHdkpiQnhKSkI5Z1NfdVpTVDRpSnNHSzlxd0RManpTRVZYMV90RUJOcF9fSHFrZkVscEgxaS1HcFBSTGpWaDU3TTA2YUlPZHFEbmYtb1o2UmJEOHZ5ejlNRHpZYmVLbDFB?oc=5",
+   "source": "rioverdeagora.com.br",
+   "date": "2026-12-23T09:12:00+00:00",
+   "summary": "",
+   "id": "6037228ac6cdbb",
+   "topic": "garantias"
+  },
+  {
+   "title": "Compra de carros: dez dúvidas sobre consórcio e financiamento",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQm4zTDdqRUxrd0lrMDlVa0wzSXlZRU95ZEh3akFkR0o1bXRZNGZ2WW8tTEVLS2xNV1ZlSmtSOXJqRjlfcXFISmhfVnhranozaFpzUnR0TU1FdjZtZkkyZU1pRE9sd1pLMl9sWmgtSEstTmVzNmV3cTVuSXVLdVdJSjRjTEpRMHhXZ05rU2puaXVfVlE4elU3eG90VGY3QQ?oc=5",
+   "source": "GuairaNews",
+   "date": "2026-12-23T01:42:38+00:00",
+   "summary": "",
+   "id": "19ce396263e37a",
+   "topic": "veiculos"
+  },
+  {
+   "title": "Financiamento de carros elétricos e híbridos chega a 30% no País",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYkluUjFPSF9uMVhhRFp6dWs1MzhEQjJjSEE2Q2FlSWVWeFBleW1MYVN4WjRHV3Boc2w4UnNxbEFOVl9xNm9JVDRqcVJMRnhMQXMyZHltZXE1NzJGLTBQcTQ4S3gwem1vS2FQQkpBdjczRFdNcVBiSW1HWjY4N2tDZ2NTLWZ5YTJxb0FwMDZxQ0RjMzZPOXk0ZXFNdkk2YVByVkpnbm1KazNpR2hIY2x0Z9IBtgFBVV95cUxPWmE2dGtZdDZxVllZSzhlRGszNTNOTGJGSk9tdFZVbk00N2d2UUVhTEJQdHFKRWV2bnNORkxnci1uMzNEdEtpWmw0bnlJUlNIRGwwOXR2Q0ZMMzdkRFRxekNic2EyNUNndW9ZUHYtZDR5X1Q1cHBDM0NocFFCRkZjcjdSaWRCY2toZklWY1lNN1Jpb2lQb3hEVkNkRFN1ZTdaeHhQUjNhU3drVHpHYk4tandVT1pIdw?oc=5",
+   "source": "Bem Paraná",
+   "date": "2026-12-23T01:00:00+00:00",
+   "summary": "",
+   "id": "0894ca00efd204",
+   "topic": "veiculos"
+  },
   {
    "title": "Minas é o segundo estado com mais veículos financiados no Brasil em 2026",
    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB6VXhaVlJodGs5QXZ5NmFEbml5VFZuazNNam5jMzNSdlM5V2JqTDVGQjNOeUlhZTNtMFE2aFQ1WTU1SGtkQVoya3MxUU9hYXhkSURBRVFWWGJRaUQta05sY1B4T1B6ajFWSUljOVZnNnBrWEJ5Ymdj?oc=5",
@@ -30,15 +102,6 @@
    "topic": "veiculos"
   },
   {
-   "title": "Financiamento de veículos no Ceará cresce 10,3%",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPaXVkMnAwT1pvUEdzdjZEeVYweEtSdmRfTzJUZ25jZVFOMUdKQ0tLcUhjYVF4UXJyb3ZFVkVoOHhnemJadkR4Ni1rNzBJZXpzb3ZiVmVJQVFyNjVmMkVpMFhSbkZFRDAwSmM2MmxjdGpHZE5KRHNTdHVnUG1PU3hHNnQwRGdOSW9CemJGbm9SZVRENjQyajlXVVdSQXMxTmVyWXBCNzV2Z0hYVnhOSnJfY2NYc0s?oc=5",
-   "source": "Portal IN - Pompeu Vasconcelos",
-   "date": "2026-12-22T21:47:00+00:00",
-   "summary": "",
-   "id": "fe6c25971a0218",
-   "topic": "veiculos"
-  },
-  {
    "title": "Nordeste lidera crescimento do financiamento de veículos no Brasil",
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRWlYMmkyUUU5SjRCREJTTzlOS1JvcTBaYVdqdzkxQmNubnRKLWVQZjZUOWlmSzF6cmVfQTdMb2l1ck05em9xVzBLT0duQm1QR3R4czRnSTZIallsUTdtR29VYzZpWExIZTUzN2hITk9QVGV1NDByOW9rWG5pd3Rfc2wwSWNIUXo3ZHV6dlE4N2FZOHZKdHhEcHMxUzJQLTQ?oc=5",
    "source": "Paraíba Business",
@@ -54,15 +117,6 @@
    "date": "2026-12-22T19:32:30+00:00",
    "summary": "",
    "id": "eef0bc4f5fa76d",
-   "topic": "veiculos"
-  },
-  {
-   "title": "Financiamento de carros elétricos e híbridos mais que dobra em um ano e chega a 30% dos carros zero",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdDRZSWwyd21EUVpLUkV4UXFleXBmSUF5RUZGb1E1Y0REd3dkd3doN1pHQnFhc29MZEQ5ejhCeHQxanVZMDdrc1U4a0JPWVdVUDdwMlhUWUJRemdUT0s4SmhaRmRFekpYM1BZX1JtVy1DTnBQMTBqUXNRNEl6akcwdkVB?oc=5",
-   "source": "ND Mais",
-   "date": "2026-12-22T18:20:57+00:00",
-   "summary": "",
-   "id": "ea010ab9e0c25c",
    "topic": "veiculos"
   },
   {
@@ -153,6 +207,15 @@
    "date": "2026-12-21T13:39:00+00:00",
    "summary": "",
    "id": "013f9c165f49d3",
+   "topic": "veiculos"
+  },
+  {
+   "title": "Como conseguir financiamento de carro elétrico no Banco do Brasil (BBAS3) pelo Move Brasil",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNV2ZRaXlwUmRlY0ZfVjBfbmwySDRDa3NCZGM0bGN0d1ljVUx6QjZHS0JtSFpTVVhGTE1WQ2wzLUR5bEoxSExBMU5rcTVuNG9MLTJtTV9hN1NYRHFhOUlhZEJtWk9jT3JMczVOc0xIU3h5Tk5iVmJHMW9mN1RNYVRSNFdRalVHQm83MGxiVDBNSmRLWXBhZlB0YUZoOHdYOW9fMXVDdWlYdlNVWnVnWkFWWlJpMA?oc=5",
+   "source": "Money Times",
+   "date": "2026-12-21T08:00:00+00:00",
+   "summary": "",
+   "id": "497c545bfbe62f",
    "topic": "veiculos"
   },
   {
@@ -406,15 +469,6 @@
    "summary": "",
    "id": "bd8652f3a5fdb0",
    "topic": "imoveis"
-  },
-  {
-   "title": "Consórcio e financiamento lideram dúvidas sobre compra de carros",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQamRnQkRrQ0tqVVlGM0ZRSktCR2JuRDVMVFd3SHMyVXZuNmxscHZUelMwc0hwSWt6OThaMU5KeTAza1Zjbi1wTHlneW9LRm9oMkpvX1p5aS0yWGNGTFFHYTgtU2VqcHppdEg3NXdJM19EOVAycTdyZ2I5WWNSMFZLUF9DSWZVOFFlZjNqbU43a2RXY29IdV9zZGpkTHk?oc=5",
-   "source": "Paraíba Business",
-   "date": "2026-12-16T13:30:00+00:00",
-   "summary": "",
-   "id": "7a128dd510f7ae",
-   "topic": "veiculos"
   },
   {
    "title": "Detran-MS deixa de exigir vistoria para 2ª via do CRV do mesmo dono",
@@ -1209,6 +1263,15 @@
    "topic": "trillia"
   },
   {
+   "title": "Atraso em financiamento de imóveis e veículos pode levar à perda do bem e à continuidade da dívida",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRWVMUmsxNXd0eXFLOVRWNlVPRHNlNTBkVDROR0pEcTZ0cVJVRkpESHNVVFVUWl9tS2tsUmxXcVlQSUFUZmd5NjRWS0M1QmZYNFFRcy1BX1VZSjc0UWx0ZE14QTJtRGtrVmRwekdGY0s4SDM2b3dERVZHUDlwdDB2NUVvOFBqVE5SM181MGcwa0ZxZHRTaGIyb3Z0ZjVtd2VPR3daRXZLZjg3M0F4eDlpQmhuWlBCRDI1dHhIR25xM09pcEFZ?oc=5",
+   "source": "CBN Ribeirão",
+   "date": "2026-12-02T08:00:00+00:00",
+   "summary": "",
+   "id": "20f3d4fc0ef5ba",
+   "topic": "veiculos"
+  },
+  {
    "title": "Financiamento de veículos no Ceará cresce 4,9% em outubro",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8xangwQ1lfVHJEdnVfeS11YmMtYkpQblBFRFN3WTlVT2FQbjJkRlNpNElrQXk4cFE1ZS1ZWXN0Z0otZEw3eWxGVUg0QlM2SEY5M3B6QVcxejVGV0xHRXEwYzRIN1gwRU5ldHNTLUJ3T250UmM?oc=5",
    "source": "Sobral Online",
@@ -1927,69 +1990,6 @@
    "summary": "",
    "id": "338f487c9683f7",
    "topic": "veiculos"
-  },
-  {
-   "title": "Financiamento de veículos cresce com usados e projeta recorde em 2026",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeFloOXBtSkV5eGp4TDBxdURWVlpyWGZtLUVzS284LTVwajBVaFQ0QWFyRDhvblVYa1RkVVVyaFBSYkl0OXI1RGtGbXBaQWNfWkhmTkdNQXBRTDNNMlg2UFdyUU9mWEJLeUh3Y212NlpiQ1FnaS1uM1R3NmF3bW1oQXRlX0daQzRxcGNsN1VpWm1HRl9XYXg3VTZnLVF1Y2NFam5UY3V4Yk9oTUpEdlQyUndoM0RiMnk2bFlGc0NvZW8?oc=5",
-   "source": "Vrum",
-   "date": "2026-11-24T18:47:00+00:00",
-   "summary": "",
-   "id": "65ae44ba7f5c9e",
-   "topic": "veiculos"
-  },
-  {
-   "title": "Bancos não confirmam aperto no crédito imobiliário e esperam estabilidade até o fim de 2026",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNa1Y1SVAyUjU3REk2bU5DZERUMzlGYVd2Q0syOVNVejlEbjE1dWI5djdkelA4OEpwVHBBNGM5d3NiQWN4SEszMkFPX1R3VXFoYTZVRkF1S2dpbnVwbkNub1lNQ2NVc29WakNvTVljOEdEeFVobjBqcnZCaS1oRW5kZDF3RWRkNDhNbjczWmNMSHp0QnlI?oc=5",
-   "source": "portas.com.br",
-   "date": "2026-11-24T17:43:46+00:00",
-   "summary": "",
-   "id": "070362c5885a43",
-   "topic": "imoveis"
-  },
-  {
-   "title": "Financiamento de veículos cresce 9,7% em Pernambuco, impulsionado pelos pesados",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYkNHQlZFTVJlTTk4LUc2TFo3Z21VdkJyM3NYaF80cG1fVWtSQmx5QlJzeTZRTHZSZGhzd1RQZko1R3Juam9DMmctb3N1MmxOZVZSSmx0b2JtSERqa2lJOW5PQTYzRjYwYy1QYXIwU0k5RUd3cmtDU0hCclRlSnBodVZsLVNUakJoY3ZLNTRldHE3TFYyY3N5TXVhemJCME9VR3N0QlVWeUNvTE5TWXF5SGxNcFRGV2NhczNodDBaNTI?oc=5",
-   "source": "JC",
-   "date": "2026-11-24T10:33:44+00:00",
-   "summary": "",
-   "id": "aa19bda24db0ec",
-   "topic": "veiculos"
-  },
-  {
-   "title": "Financiamento vs Consórcio: Avalie o Custo do Imóvel",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRzNhWlNTZlgzMFpEckJVdDA0TUVFeXQzamh1OERyTzZ6Zjg2Yi1TYVpyT1E1b0JwekFJOUliVUMzOGdfNFFfcGxDNy1hVnBmS29zSGZ5MEx2czZYc005MGYyYUktd3B3d2R2SGJOYWVfeFFzeVRDT0QycjlfRVdMYnl6T2dNWThBdnR2NmJoVDRXdkJqNXNrUzBvUlFIbDQxbkxqdXYyTlB0RmR6TUtoWQ?oc=5",
-   "source": "Portal Hortolândia",
-   "date": "2026-11-23T21:00:50+00:00",
-   "summary": "",
-   "id": "fb536c2cbe240d",
-   "topic": "imoveis"
-  },
-  {
-   "title": "Alongar a dívida agora ou esperar: o crédito com garantia real depois da eleição",
-   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPaEhUVC02Y3FoMmZ6cnNxM2NqQUx4Q19OeTQ3VUdWSjh0NjRUYU5hbE05NXpLRkVUVmwyb0RDdFZZaFl2OE9UeU5rV094M1l3cGc0ZU9QcGtudFpMT005cnFneEJOR0pWRUtEZTdRc29CYm1kNVRheWRjaF9GZzVmYnNvLXgySDh0YUxmLTJHRTBrcWk0ZG5DYWROS2xuTHo2bm1wckdiU2pULWtuVTBDTlZ2MFdtdGJVX2ZuVGlxWVNQbzNFVFNxbW13TTNTaC1CSDE3QWlGdUREaFFZZVlSRk5hOExlc3paZlHSAfgBQVVfeXFMTVFRRWFvNEN6MjlKajQtT0FtS09zdl9DV1VKc3JqUnhIeU5hZElIeG9ldUMyb1hoZDQzckxzbkJEYmt6UzU1NkhBM0J3dUwzSk1Tcl9mTzNNdUhYNkRaZ29GOHRfaVA2OTJHck5BS29Kay1aZWFCVWZ4aFRqdjg2NXdkUWd6eVZxWE1fSmEwVVR5c0pFOVk4elEzZU81SHd3dFlrSHlLdkVUREZKMGd5c3NjdjFXUGRheTlHODBuMG9KMS01c3dlUGZGaEdoYnM0T01leTVZbWM0LWJ0SEUwRlN0dkxkN3hSM0tGQ3YyTEhSaFFLaGhVTWw?oc=5",
-   "source": "Valor Econômico",
-   "date": "2026-11-23T19:29:18+00:00",
-   "summary": "",
-   "id": "b4c486b4a93691",
-   "topic": "garantias"
-  },
-  {
-   "title": "Dá para usar o mesmo imóvel como garantia em mais de um empréstimo? Entenda o que mudou com o Marco Legal das Garantias",
-   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQNWl0ZDlVbThqeGxMSHJlcDkzSDF1TEZlWlRrdFltZWdJU1lEdk9oOG1QZGJBSTh3ekpoUk9kUjNuc3QxN2lRMVFLNkd3cTlYeXBqa0JXWFk4dWJKZWlSbFNJSnlnMk1ZVGZMR2lZaC1FOVhZc25SQ3FONjV4enhtYXhQQjMyQms4RnhSamJTSzlIN1dXcnhnYm9qc2xxejB4ajdDdWo1dWcwb0FZSGtZUXRMMFg2ZzFiUFl4NWNIZExLSjVfQjA3RHV5OW9WNmh2Q09Bclp4TFFtR1EzSVhMQVgxVXRmY1AzM3hTajZVNVRzWTc1UmE5UmVVVTdjendiLS15MEJR?oc=5",
-   "source": "Portal UAI",
-   "date": "2026-11-23T19:28:46+00:00",
-   "summary": "",
-   "id": "3d24413fb74538",
-   "topic": "imoveis"
-  },
-  {
-   "title": "Rádio Cultura - Advogado Leonardo Rafael Fornara Lemos explica diferenças entre compra e venda direta e financiamento bancário com alienação fiduciária de imóveis",
-   "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxQclJGaGY4OEFINUJSQ3pMS1A4Vmx0NlZybFlZaThjWHA5TWJaZEkwRnVxWVdTVkloZ2huUVBwSmtZX2hxalkzX1JnTmVHTEtDcGhqUU1sTHZpOHpMX1pqRklHR0xlbGtvZXk4TW9OaDlJeWxObmtMNkhMRGNoRWZ0QWdzWE5WbHNOWkUzX2F0QmhxZkx3RXZIX2NQa2dyOElxYUdwaklTTm40OXJQVjB4NHJuVkNBajU2Wi11SEFBRUtXN2ljQ21URDBDRXhaLTZha0xCaGJ0MERJN1B5b3IyLWlxODRycjVBQURJb3E0OXhMV2tGSzBLdzhLak9WWXJQZEhzeTByZU5ObmJWYi1CS09DaHl2NHpKQjBWZm5B?oc=5",
-   "source": "Rádio Cultura Campos Novos",
-   "date": "2026-11-23T18:20:54+00:00",
-   "summary": "",
-   "id": "a7844a9840906f",
-   "topic": "imoveis"
   }
  ],
  "normas": [
@@ -2350,7 +2350,7 @@
    "label": "CDI anualizado",
    "value": "13,65",
    "unit": "% a.a.",
-   "date": "21/12/2026",
+   "date": "22/12/2026",
    "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/telaCvsSelecionarSeries.paint?serie=4389"
   },
   {
@@ -2358,7 +2358,7 @@
    "label": "TR (diária)",
    "value": "0,1688",
    "unit": "% a.m.",
-   "date": "21/12/2026",
+   "date": "22/12/2026",
    "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/telaCvsSelecionarSeries.paint?serie=226"
   },
   {
