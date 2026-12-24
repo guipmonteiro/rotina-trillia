@@ -1,16 +1,43 @@
 {
- "updatedAt": "2026-12-23T22:49:54.023361+00:00",
- "checkedAt": "2026-12-23T22:49:54.023361+00:00",
+ "updatedAt": "2026-12-24T16:23:09.104382+00:00",
+ "checkedAt": "2026-12-24T16:23:09.104382+00:00",
  "fontes": {
-  "Google Notícias": "ok (+88)",
+  "Google Notícias": "ok (+87)",
   "Banco Central": "ok (+0)",
-  "Diário Oficial": "erro: https://www.in.gov.br/consulta/-/buscar/dou?q=gravame&s=todos&exactDate=ano&sortType=0… -> Remote end closed connection without response (+0)",
+  "Diário Oficial": "erro: https://www.in.gov.br/consulta/-/buscar/dou?q=gravame&s=todos&exactDate=ano&sortType=0… -> HTTP Error 502: Bad Gateway (+0)",
   "Câmara": "ok (+0)",
   "Senado": "ok (+0)",
   "Atos na imprensa": "ok (+0)",
-  "Banco Central SGS": "erro: https://api.bcb.gov.br/dados/serie/bcdata.sgs.226/dados/ultimos/1?formato=json… -> HTTP Error 304: Not Modified"
+  "Banco Central SGS": "ok (6)"
  },
  "news": [
+  {
+   "title": "Financiamento de imóvel com poupança sobe 26,9% em novembro",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNU3dMaXVtcVMwZFJLTGM1aDJLcWJqaG5RMThlZHZWellQNEd2TGRGdl9sUTVQaVY2RHFNV3l2Y0NHVGtMSVQ2SGJJaFE0eVgtd0tOclBveHYtRThqSEU2NGFBcjA5WDJLb0k4aWkwUjNFNk13VWxMRElqVWNzQVBGUi1UcUtpYmkxS1pzWXR3TGY?oc=5",
+   "source": "Let's Money",
+   "date": "2026-12-24T12:38:11+00:00",
+   "summary": "",
+   "id": "2585ada481094a",
+   "topic": "imoveis"
+  },
+  {
+   "title": "Financiamento de caminhões e ônibus supera 207 mil unidades em 2026, aponta ANEF",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORHhNS1kzU0E2MjNIbTRtaU1ZUGZEU2tEZEdsU25YR1ZlUE1JanV3N2NSUFdrNVI0OFpIT3BGOHhsQ3RJZ1VyQjVLRkxqcndMWHVvSTZOSmpodWRVQlE2ZGloM1ZTTHFTQ2JVU3RadmVXVkNudC05Vk8ycFJJZ19za1czcDNCNVBVZlNsdUo0eThxY0Q3S1VvZXU5RDZrUnAyTU9kRUZVTzFfUkVSM1hZenl6dw?oc=5",
+   "source": "Transporte Mundial",
+   "date": "2026-12-24T12:37:32+00:00",
+   "summary": "",
+   "id": "58ef8bfd4ac1b4",
+   "topic": "trillia"
+  },
+  {
+   "title": "Crédito imobiliário cresce 26,9% em novembro, mas saques da poupança se intensificam",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOOVVLSEFKbFJxTWh2a3NWcUxNa3pPZWZucWRjUzkySDI4YmJUVklubmxIMFMtR3hMd1VLTUlQcm1uUm5weWE4VEZqa251bXJBRlpLT0g5eUJMdmphazUtMEhuemFkNWYzZmoyNENGLXpIWVMxVmQ1OXRINU5fVDVkeUtlaEJjcWRsZzk2MEs2d181Nm85QUVyS0FrM2RodXhwSWJESWRxVG5NcFE1eWFjT2tLRQ?oc=5",
+   "source": "Paraíba Business",
+   "date": "2026-12-23T23:00:00+00:00",
+   "summary": "",
+   "id": "51f67f39073c9c",
+   "topic": "imoveis"
+  },
   {
    "title": "Financiamento com poupança salta 27% e soma R$ 176,9 bi",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTjFTVFQ5SllTZ2EzSjN5ZG5oaGlRNUk0N0M3Z0JuZlNRTUtrNnFJTjV5aDNkRFNmelZQa3FXYVdUR2ZiM1VpSEVkODlvc016MGwwck1IQ1I1WWF2YnVPNVhMU0dkTmJhaWxncmZSOFBORy1vc2JVTXNtSjJVQVV2SnltX3p5b1Vz?oc=5",
@@ -18,6 +45,15 @@
    "date": "2026-12-23T20:37:03+00:00",
    "summary": "",
    "id": "86308d8ae90758",
+   "topic": "imoveis"
+  },
+  {
+   "title": "Crédito imobiliário sobe 26,9% em novembro de 2026",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOWJsaWJCMWc3Sl9uUEsyNFN3RUF3ZEZ6Wk96eDVxNlBMTURpMjJTcGJ4X1hlSVk2Y2Y5VTN6S0dxTGlvd0NPeXdUcVdpbjVWZ3JfeUo3TFR3WFNpY2lCN3dYeFdVbkZLR01QVUFhN1BINEVLeG50c0hsWDFWc2E4R0wwOFpVcUxQZ2lYYWpyeW8xUQ?oc=5",
+   "source": "www.guairanews.com",
+   "date": "2026-12-23T20:31:37+00:00",
+   "summary": "",
+   "id": "42eb238ecaebe5",
    "topic": "imoveis"
   },
   {
@@ -1920,6 +1956,15 @@
    "topic": "imoveis"
   },
   {
+   "title": "Feirão do Sicredi oferece financiamento de veículos com taxas a partir de 1,29% ao mês",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPY2FmYTVKOUhBNHNmSHFiVkh1SUx1bi1PY3pTSlJhZVRxdFpJaWpSUDRCV3hNeWpnbnZSdl8wUEJ0VVlvUmEyVGl4eExuUUw2QTFfQUdlb283Ny1oS0liYUxmYmVVeXdWbnFSMmRlTGVPWkxla2F4bUhJaUN0QmtYcVdNaW1ZQlJXQW10Wm1keDVVZUU2cUF6RC1QSTdxU2Z5ZTRMeGk1ZVAwNF9WeUNkTw?oc=5",
+   "source": "Acre Jornal",
+   "date": "2026-11-25T13:18:26+00:00",
+   "summary": "",
+   "id": "338f487c9683f7",
+   "topic": "veiculos"
+  },
+  {
    "title": "Financiamento de veículos pode quase triplicar no Brasil com novas regras de retomada por inadimplência; entenda",
    "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNSGJQOUFqZW9XMklyclNHNlJVQTNfWGxEd0c3aEZaMW9vNzRpbTN4Z3JGdkkwbmF5Tjd5cGI5QnVvZVBWdU55YmxtSDRCY25ua3hBaVlPeUpsYVRzbXRoSzVSa2Ftd0Job2hDTC1ZcldCR2hEWWZOelM5d2hUV25YVXNSNkZjZ3ZfTzE5aE5jRTFNdFI4UHBEMGVfX1hKZDRSQmJaX19aajduUFBVY1U2QnZ6WkFYYVNNSklvcnE1dURqcXhCazFnTEVqR0pGd1JYUFR2OGl0dDF3dFU1R2RvdWNqM2xHZF9zOVFNZjY2bm5qbGJoYmlIOXZRLVl4VzdnOWh0N3hZRFQtSVU?oc=5",
    "source": "Repórter PB",
@@ -1945,51 +1990,6 @@
    "summary": "",
    "id": "112bde674185f0",
    "topic": "imoveis"
-  },
-  {
-   "title": "Dívida rural: como proteger máquinas da busca e apreensão",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOLVNTeXlQR1RDZzBRMERmbFBzcmlKVzljc2QweFlrNWI4SHVvVnNSeWxMdHhCZFctdzVsX0JWRE0wazRSV1JTZi1PWlQ2T3hRU2V3N01qTThqT1RiWk1YNlk2dy1INjlhNUl5eDl1c21uZjUxdlphcWVjVWZfNzd1T0hwaWc0V0VDUjZ3bml6MFVJWkpWY3NtZWgzbjhKNDR2Z2Y4WWtsM19GWkk2YnN6NTdRNjI5blh5YS1CdVY0YnlIdjZoc3NHTEx30gHKAUFVX3lxTE5ENzVEdGRDY2lFTGJnS1R5Rmo3MEhzOTNKWExBMFl3NmdCd2lOWUlWR09xbk9Jb3dFZV9NMUx1enpVZmhoYUZVOXlON1NWLXAyREJFMFFkOGpQMkp5VUEzYm80Z2VibnZRT3YxZUgwUWtGazdqdE5xa284SHp6VkdwdF9GbldJUHJra1A2a3d3N0dNV2hBbE9qZEZXakxYV08yaVR1RFltbHRlN1F1YXVORk9ZVmJIcTE4enBOX1pWQ3Q4S2VkZFN2cnc?oc=5",
-   "source": "Campo Grande News",
-   "date": "2026-11-25T08:00:00+00:00",
-   "summary": "",
-   "id": "540ee1f2e8b990",
-   "topic": "garantias"
-  },
-  {
-   "title": "Itaú entra no Minha Casa, Minha Vida e avança sobre mercado dominado pela Caixa",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWEJ3dGM4TmlHX1J5eVZKOHF6NWM3aE5tQlQ5Z0VlR2FNVThIY1U5OUFsRnA4b0hMdmxMMFptU2Y3cERuRE5jTzlJTUNtNERkZGRNekgtYzR0blVUNzdlcEc3WldEOFh0SGpITjc2SWdUeGFWTVlaMmFfMGxOZnkxV2pWLU9KZ21SX3d4cksyUS0xYVBoWFVjeVNTdmgwS1dCN09lTnNBczU0RTFRcmc?oc=5",
-   "source": "feebpr.org.br",
-   "date": "2026-11-25T08:00:00+00:00",
-   "summary": "",
-   "id": "68ba3f2c5275e9",
-   "topic": "imoveis"
-  },
-  {
-   "title": "Crédito habitação: se tem 60% ou mais de incapacidade pode pagar menos juros com apoio do Estado",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBBT1NuRWk3eFkweWRQSGhoa2hCbUxFXy11WC1mWUowOUlJeGNkbEQwbWtMaGtzbThZLTl0U3A1clpRb0FIVzE0NmRoMFVEb1l0NldfcXNBS2RwNXVQWmpManNXSXBnMWVldHZVSGVMS3VKd0FjWWc?oc=5",
-   "source": "Ekonomista",
-   "date": "2026-11-25T08:00:00+00:00",
-   "summary": "",
-   "id": "bcaf5de08e9572",
-   "topic": "imoveis"
-  },
-  {
-   "title": "B3 mostra avanço do crédito para veículos eletrificados no Brasil",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUzJLNTRNY2hIZE1GQVZjb2RVaURxVmpXUDB2Q0pvMkxrOVY1OGt4VVBaRUIyZGphUEdVZEF4cThnLS05dndQeVVHYXd5S1c3MXRBNW1ZTE9SbXVmem53Z0RlZ2U0UC1VcWF2VDZRU1ZWUUpzTmNQZ2l3QjE5RDdKRkkxSDBEMU1XQkVrWmY1U0ZuOWpiMmJSSXlESEc?oc=5",
-   "source": "Traders Union",
-   "date": "2026-11-25T08:00:00+00:00",
-   "summary": "",
-   "id": "ef0ab0e42bfac9",
-   "topic": "veiculos"
-  },
-  {
-   "title": "Financiamento de veículos pode saltar para r$ 1,5 trilhão no país",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVUxJVDVGSlhSaHpkTG5TdXZMOGd2YUUwVkp1aXpfUjFxZHZibVZ1Tjg0dWJPUUZkbk9nUmNHRmQ0TjdjSnhQbUN2bm81Q2RGcWVPdlVGWDc1UnIzN2dQcjdZNUVkTzlObUpXSnpNbi03cE4wUUJHUElXblRfZGpzRFZhNEVVSWw1WERVdXY2OHcwV1I3QWV2UzNKajY3eXpZYk5vUTFB?oc=5",
-   "source": "Agora Litoral",
-   "date": "2026-11-25T05:47:15+00:00",
-   "summary": "",
-   "id": "09e36a93c33791",
-   "topic": "veiculos"
   }
  ],
  "normas": [
@@ -2350,8 +2350,16 @@
    "label": "CDI anualizado",
    "value": "13,65",
    "unit": "% a.a.",
-   "date": "22/12/2026",
+   "date": "23/12/2026",
    "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/telaCvsSelecionarSeries.paint?serie=4389"
+  },
+  {
+   "id": "sgs-226",
+   "label": "TR (diária)",
+   "value": "0,1686",
+   "unit": "% a.m.",
+   "date": "23/12/2026",
+   "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/telaCvsSelecionarSeries.paint?serie=226"
   },
   {
    "id": "sgs-20749",
