@@ -1,14 +1,14 @@
 {
- "updatedAt": "2026-12-25T16:28:32.118605+00:00",
- "checkedAt": "2026-12-25T16:28:32.118605+00:00",
+ "updatedAt": "2026-12-25T22:45:39.491236+00:00",
+ "checkedAt": "2026-12-25T22:45:39.491236+00:00",
  "fontes": {
   "Google Notícias": "ok (+85)",
   "Banco Central": "ok (+0)",
   "Diário Oficial": "ok (+0)",
-  "Câmara": "ok (+0)",
+  "Câmara": "erro: https://dadosabertos.camara.leg.br/api/v2/proposicoes?keywords=financiamento+de+ve%C3%ADcu… -> <urlopen error timed out> (+0)",
   "Senado": "ok (+0)",
   "Atos na imprensa": "ok (+0)",
-  "Banco Central SGS": "erro: https://api.bcb.gov.br/dados/serie/bcdata.sgs.4389/dados/ultimos/1?formato=json… -> HTTP Error 304: Not Modified"
+  "Banco Central SGS": "erro: https://api.bcb.gov.br/dados/serie/bcdata.sgs.226/dados/ultimos/1?formato=json… -> HTTP Error 304: Not Modified"
  },
  "news": [
   {
@@ -111,12 +111,12 @@
    "topic": "veiculos"
   },
   {
-   "title": "Detran defende parceria de R$ 97 milhões ligada à Rede Bridge",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdVFTMmlWcl91RWFEd3pob25VYWhSUnpJS0ZDb0hkZk5hX2c0ZUlGVW5OMERoZS1haDFJMWcySzFZLTdrazl2SEUxQkhBWGJkX281em5BYllrcklHUHNIM0tHWEpSMlhNSDVTTTR5bGx2WHBpeC1xZG1RT2JFOHF1Y0VkaHZNNFc0a2ZYT3ExUGU0RkEzNi1Ba0pvaGtIU3pEcENHWWFPUkdyQXNmaXc?oc=5",
-   "source": "Francês News",
-   "date": "2026-12-23T14:34:00+00:00",
+   "title": "Detran-AL contesta reportagem sobre parceria de R$ 97 milhões entre Itec e Rede Bridge",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWkVaUWoxVnYzRUU2OEJiVVRQYzF6LWNQOTNjOFUxMTdTMzQ1OXFqVHBUVk15WHlIUVE0c2NYM05wZTl6YXAyaVlYWE9qUVh6dXQ5ZnVjMG90QW80WkNvZ3NyMGRPWFBoaTZkWkRzWWp4XzEzUTFDTU9SSmhybHY1ODFaWW11R2lOZ3NlaWlLMTBRa0xvM08xd0tJNVJwLVdYazJ4d1p1QmdRZjVTVlpTRzhBQ2tQUlB5MmZ5d2REODdTM1FiZVHSAcsBQVVfeXFMTVMyanFmOWthamJfUUVyd0VCQXlkRkZhQm51ZVFZaTRJQURwM3QxZFpKTzBKMWQ0WFRVNEQxaTR5QjUzWE85T01nMzU2XzNxR1MzWXFwVEczdzBRbGptdWlFRnN0MFdSejNtUWJteHhCU0JKSGs1UFJZQnFzWVVsQmFEQkJJeE4xa2xZTVN6UlQyUEpjN3IweGlwM09sODRsTU5ZYmZUdF9QTElJWEpOTElFcVAyY3N0UUg1ZFdmd2VPbEZ1YkctaDJIRWs?oc=5",
+   "source": "Folha de Alagoas",
+   "date": "2026-12-23T15:10:15+00:00",
    "summary": "",
-   "id": "58ac4472bb3ff6",
+   "id": "68f0b15a9b5bce",
    "topic": "veiculos"
   },
   {
@@ -3138,12 +3138,12 @@
    "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/telaCvsSelecionarSeries.paint?serie=13522"
   },
   {
-   "id": "sgs-226",
-   "label": "TR (diária)",
-   "value": "0,1686",
-   "unit": "% a.m.",
+   "id": "sgs-4389",
+   "label": "CDI anualizado",
+   "value": "13,65",
+   "unit": "% a.a.",
    "date": "23/12/2026",
-   "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/telaCvsSelecionarSeries.paint?serie=226"
+   "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/telaCvsSelecionarSeries.paint?serie=4389"
   },
   {
    "id": "sgs-20749",
