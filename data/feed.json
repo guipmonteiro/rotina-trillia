@@ -1,16 +1,25 @@
 {
- "updatedAt": "2026-12-24T22:45:51.557428+00:00",
- "checkedAt": "2026-12-24T22:45:51.557428+00:00",
+ "updatedAt": "2026-12-25T16:28:32.118605+00:00",
+ "checkedAt": "2026-12-25T16:28:32.118605+00:00",
  "fontes": {
-  "Google Notícias": "erro parcial: https://news.google.com/rss/search?q=registro+de+contratos+Detran+financiamento+when%3A45d… -> HTTP Error 429: Too Many Requests",
+  "Google Notícias": "ok (+85)",
   "Banco Central": "ok (+0)",
-  "Diário Oficial": "ok (+66)",
+  "Diário Oficial": "ok (+0)",
   "Câmara": "ok (+0)",
   "Senado": "ok (+0)",
   "Atos na imprensa": "ok (+0)",
-  "Banco Central SGS": "ok (6)"
+  "Banco Central SGS": "erro: https://api.bcb.gov.br/dados/serie/bcdata.sgs.4389/dados/ultimos/1?formato=json… -> HTTP Error 304: Not Modified"
  },
  "news": [
+  {
+   "title": "Abecip aponta crédito imobiliário pelo SBPE de R$ 15,7 bi em novembro com alta de 26,9%",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcVJJZTBXd09KVFNwcnBoVmY3UzRmTTM4UTdmc3kta2lQZEhKWFVic3JXZWR2dVJ3WTNLWEVuSmdCcE82RFZqRmlBdUlKUUl4NjFUUjlPWWNQRnZfOUp2SGx4Ri1PcVYtdE53MHBGZHdfVXU4aFo2WGxIY01UVzBvdjdpc0pzOC12SHlMSmtRZmUxcmM2YTlNUUtJcFZWSTlqU0drRlVyRkNGdVBvRS0zT1lyam4?oc=5",
+   "source": "Brasil Inovador",
+   "date": "2026-12-25T10:50:07+00:00",
+   "summary": "",
+   "id": "309991157dba21",
+   "topic": "imoveis"
+  },
   {
    "title": "Financiamento de imóvel com poupança sobe 26,9% em novembro",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNU3dMaXVtcVMwZFJLTGM1aDJLcWJqaG5RMThlZHZWellQNEd2TGRGdl9sUTVQaVY2RHFNV3l2Y0NHVGtMSVQ2SGJJaFE0eVgtd0tOclBveHYtRThqSEU2NGFBcjA5WDJLb0k4aWkwUjNFNk13VWxMRElqVWNzQVBGUi1UcUtpYmkxS1pzWXR3TGY?oc=5",
@@ -28,6 +37,15 @@
    "summary": "",
    "id": "58ef8bfd4ac1b4",
    "topic": "trillia"
+  },
+  {
+   "title": "Crédito imobiliário com recursos da poupança atinge R$ 15,7 bilhões em novembro, diz Abecip",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcGtxNE9DTHlyQjNFWXQ0SXBDcDg2RGFuYzliYVBxTk5hNGZJZm4wNTBPNDI3RzlsQkFkM0ZGX0VzMkp5WndhbDMxZGtuVXFmZXhhTmFySmYydTV2djJqUkt5OU9wT3BMWk9zV0lsSEp2cVNRY0FnanBKSHo1OVNHOHhCTjZtNkNSQkZGd1ZtN3BlM2lCQ2ZQNklVb3FIX2pjd011TUJwWDZTM0dhUjBMVQ?oc=5",
+   "source": "Rádio Guaíba",
+   "date": "2026-12-24T11:15:00+00:00",
+   "summary": "",
+   "id": "32857d1ac0288c",
+   "topic": "imoveis"
   },
   {
    "title": "Crédito imobiliário cresce 26,9% em novembro, mas saques da poupança se intensificam",
@@ -63,15 +81,6 @@
    "date": "2026-12-23T19:45:28+00:00",
    "summary": "",
    "id": "390bce1840ba5c",
-   "topic": "imoveis"
-  },
-  {
-   "title": "Financiamento imobiliário com recursos da poupança cresce 27% em novembro, diz Abecip",
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQVDN6Mks1SDhwdHdWRDlaN0gxaE41TGwxS3hTVzh0STkxcXpTYmt2VXdIcmdrbFNGbE9RelBvV05fVHZBTUJxTDZaSE44dm9KN3RFclI2UktMZUxqaWVZNVlJeXY5SDhsLWlldl8zcGpqNDc5ZU1mMXlvblB3Z1I1X0VNMm9qeGJYNlpGVWZKdWtRNUY4Nk9mT3NKNjhLMDNGem9oRnY4TmQtdHgxWHM3MFNDWnp1bHZGWC1sUUg2dC1EUURDbHRHY0RYOXVCcjBrLUZObEdFblk3RHppTlpUNGVXUnNIRjZDcEJWRktfUdIB_gFBVV95cUxPWHVqd2xPMzNaNkJVVndVOEJFNGRWWHM1RXRSU3RaQ3NzYmQ2RExKNFgydWMtWV9peS1ndnZta3d1OHRFTDdJZjhaV2VGQnhneHk1SE1vLTlQVFhhYm03c1hsdkVCdnJmemNBMFE1MzN4TU9vUnBGeXJwa0ZnZnhvQjFmSnd0X2pZYnRteU4xRmNROEpTMGtMRTZJMVQta2JNMlVQaUxYVTR5R19hcWowMzhWb1JGOEo1X1FzS2tSUk9Sa3RNZFJvbXFiVzFlQmxycXpuTDdnSzAwUGdiQks4Mm1VLUNLbXJ4b1B0MHB4ejhqdFR5cUY1a0lBeGRKQQ?oc=5",
-   "source": "Valor Econômico",
-   "date": "2026-12-23T19:02:33+00:00",
-   "summary": "",
-   "id": "0dc5728c946a27",
    "topic": "imoveis"
   },
   {
@@ -1981,15 +1990,6 @@
    "summary": "",
    "id": "480588c648118d",
    "topic": "veiculos"
-  },
-  {
-   "title": "Crédito Habitação Jovem: Aproveitar os apoios em 2026 ou arriscar esperar por 2027?",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMUkwZDh1TGd5d1h3SzBabmU3ODJTVDFoekFZTWdCVGRpOUs1eEZlRFFuYjU1V3UtOWREQ25hV3c3Q0YwWFpXaGZQYVVzR1lBYTVZZWs4ak1HTU1pR29ySlJiZDJVd09HVDhJc0IyNGxDZjJLZkxtYUxWSG91eEJvRzNjRVd5VFZsSlg5VzdTRlhKa1ppX0Y0UEtXZnFpNmdncEJGWTRKanF6QUlYbnpnZV9MNFZWdElQdGw4Y19WdHk2aVh1VGVjTEh2UndTd3B5?oc=5",
-   "source": "Doutor Finanças",
-   "date": "2026-11-25T08:00:00+00:00",
-   "summary": "",
-   "id": "112bde674185f0",
-   "topic": "imoveis"
   }
  ],
  "normas": [
@@ -3136,14 +3136,6 @@
    "unit": "%",
    "date": "01/11/2026",
    "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/telaCvsSelecionarSeries.paint?serie=13522"
-  },
-  {
-   "id": "sgs-4389",
-   "label": "CDI anualizado",
-   "value": "13,65",
-   "unit": "% a.a.",
-   "date": "23/12/2026",
-   "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/telaCvsSelecionarSeries.paint?serie=4389"
   },
   {
    "id": "sgs-226",
