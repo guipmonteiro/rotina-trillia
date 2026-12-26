@@ -1,16 +1,34 @@
 {
- "updatedAt": "2026-12-25T22:45:39.491236+00:00",
- "checkedAt": "2026-12-25T22:45:39.491236+00:00",
+ "updatedAt": "2026-12-26T15:38:55.332757+00:00",
+ "checkedAt": "2026-12-26T15:38:55.332757+00:00",
  "fontes": {
   "Google Notícias": "ok (+85)",
   "Banco Central": "ok (+0)",
   "Diário Oficial": "ok (+0)",
-  "Câmara": "erro: https://dadosabertos.camara.leg.br/api/v2/proposicoes?keywords=financiamento+de+ve%C3%ADcu… -> <urlopen error timed out> (+0)",
+  "Câmara": "ok (+0)",
   "Senado": "ok (+0)",
   "Atos na imprensa": "ok (+0)",
-  "Banco Central SGS": "erro: https://api.bcb.gov.br/dados/serie/bcdata.sgs.226/dados/ultimos/1?formato=json… -> HTTP Error 304: Not Modified"
+  "Banco Central SGS": "ok (6)"
  },
  "news": [
+  {
+   "title": "Consórcio, financiamento ou 100% CDI: qual custa menos em 2027 para imóvel e veículo?",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWTU5eVd1bl95dWwwYVFVcDJ0MG1KV2xjRHFsSHB2VGpzM1Z0blNTTS1Zc2dTcmQwQ3ZGdl9aRUpqeGpQSUQyWm1QRXVzWU9Vd0pBdnFERmpUR3pMcEpKeEFZaURJVzdiMWttZFFhQWhfQ3ZseVNJYUoxeFEyQmVIMDhiQWZKb0ZTQnlQSkZXTzdVNVB1RGhJNzg5REdoZzQ?oc=5",
+   "source": "PIRANOT",
+   "date": "2026-12-26T07:39:38+00:00",
+   "summary": "",
+   "id": "7067096b107e70",
+   "topic": "veiculos"
+  },
+  {
+   "title": "Leilão de imóveis em 2027 supera 100% do CDI com o ITBI do STJ Tema 1.113?",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdVB5VkNhZE1US0JrRTJGeW1VREdrcGZxaUJTQzZsUVZnUUY0NUgtZGU1N2JxRXp6RmhhTTNHX1ZlNGpVNjBaZ2ZmdzdUR0NYRHBGUWtsZHQ4bjAtaFRFVWdBVmxFeDd0akFyMW9qaWNRN3NmTGpVNzVLNV9sVy1FY2pvamI3dU5oOHdNWjlXMm95T2lvbkpRczZwY2VyOXBqb0lXY0lCNEc?oc=5",
+   "source": "PIRANOT",
+   "date": "2026-12-26T05:50:00+00:00",
+   "summary": "",
+   "id": "efa4a75c7910c4",
+   "topic": "imoveis"
+  },
   {
    "title": "Abecip aponta crédito imobiliário pelo SBPE de R$ 15,7 bi em novembro com alta de 26,9%",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcVJJZTBXd09KVFNwcnBoVmY3UzRmTTM4UTdmc3kta2lQZEhKWFVic3JXZWR2dVJ3WTNLWEVuSmdCcE82RFZqRmlBdUlKUUl4NjFUUjlPWWNQRnZfOUp2SGx4Ri1PcVYtdE53MHBGZHdfVXU4aFo2WGxIY01UVzBvdjdpc0pzOC12SHlMSmtRZmUxcmM2YTlNUUtJcFZWSTlqU0drRlVyRkNGdVBvRS0zT1lyam4?oc=5",
@@ -117,6 +135,15 @@
    "date": "2026-12-23T15:10:15+00:00",
    "summary": "",
    "id": "68f0b15a9b5bce",
+   "topic": "veiculos"
+  },
+  {
+   "title": "O Departamento Estadual de Trânsito de Alagoas (Detran-AL) divulgou, nesta quarta-feira (23), uma nota de esclarecimento em resposta à reportagem do portal Francês News sobre uma parceria firmada entre o Instituto de Tecnologia em Informática e Infor",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE41YVdlMWJaaEI3Yy1PenRvMjZOS2FVbXhoTGN4NzBRUENPYlF6ZGlwbHhfMU50VmdCUTRRaklNM3BaRk81eE1Mclk4LWZrZWZ4aWc?oc=5",
+   "source": "Instagram",
+   "date": "2026-12-23T14:26:22+00:00",
+   "summary": "",
+   "id": "1f53727586ec64",
    "topic": "veiculos"
   },
   {
@@ -1963,33 +1990,6 @@
    "summary": "",
    "id": "f3be9158326521",
    "topic": "imoveis"
-  },
-  {
-   "title": "Feirão do Sicredi oferece financiamento de veículos com taxas a partir de 1,29% ao mês",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPY2FmYTVKOUhBNHNmSHFiVkh1SUx1bi1PY3pTSlJhZVRxdFpJaWpSUDRCV3hNeWpnbnZSdl8wUEJ0VVlvUmEyVGl4eExuUUw2QTFfQUdlb283Ny1oS0liYUxmYmVVeXdWbnFSMmRlTGVPWkxla2F4bUhJaUN0QmtYcVdNaW1ZQlJXQW10Wm1keDVVZUU2cUF6RC1QSTdxU2Z5ZTRMeGk1ZVAwNF9WeUNkTw?oc=5",
-   "source": "Acre Jornal",
-   "date": "2026-11-25T13:18:26+00:00",
-   "summary": "",
-   "id": "338f487c9683f7",
-   "topic": "veiculos"
-  },
-  {
-   "title": "Financiamento de veículos pode quase triplicar no Brasil com novas regras de retomada por inadimplência; entenda",
-   "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNSGJQOUFqZW9XMklyclNHNlJVQTNfWGxEd0c3aEZaMW9vNzRpbTN4Z3JGdkkwbmF5Tjd5cGI5QnVvZVBWdU55YmxtSDRCY25ua3hBaVlPeUpsYVRzbXRoSzVSa2Ftd0Job2hDTC1ZcldCR2hEWWZOelM5d2hUV25YVXNSNkZjZ3ZfTzE5aE5jRTFNdFI4UHBEMGVfX1hKZDRSQmJaX19aajduUFBVY1U2QnZ6WkFYYVNNSklvcnE1dURqcXhCazFnTEVqR0pGd1JYUFR2OGl0dDF3dFU1R2RvdWNqM2xHZF9zOVFNZjY2bm5qbGJoYmlIOXZRLVl4VzdnOWh0N3hZRFQtSVU?oc=5",
-   "source": "Repórter PB",
-   "date": "2026-11-25T12:51:00+00:00",
-   "summary": "",
-   "id": "2367197690c818",
-   "topic": "veiculos"
-  },
-  {
-   "title": "Consórcio, Carros, Planejamento Financeiro, Mercado Automotivo, Financiamento, Manutenção Automotiva",
-   "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxObU5MZENiYUJYbEp5WnNTT0JzdkxYN2F4WmFLcU9sWXRlbUJLb3ljbzlTamVIOExqYlZDSVpHa3ZIT3BlQXVuSVFXd1o1X1FkX2ZzWGE1YXpnUGZDQklPOE9iR1NfcGctdkhkSXp4NURRLXZIWWNvZFpVTEstUEJPajNQd0NESHVMM1ZFeWI1RkRLN0lHazJtZkxQb1VfVUlseW0xUGFCbGNkX1N6TmlwNWY4YW9BOWhKTTBtWGxPYm42aHBsTU1rcmhUWTQyVlNaQzhmdHB4ZmdYMzI5REQ2ZFlBVmFCSGY2TDlxNG1wZ1EzU1VSaDZNSmJ2OXdzNFlucHlHcnpySHoyYVVtZzdDR3FjbXdFX1BPZVE?oc=5",
-   "source": "Mecânica Online",
-   "date": "2026-11-25T11:20:32+00:00",
-   "summary": "",
-   "id": "480588c648118d",
-   "topic": "veiculos"
   }
  ],
  "normas": [
@@ -3023,18 +3023,6 @@
    "firstSeen": "2026-11-04T02:45:12.405418+00:00"
   },
   {
-   "id": "camara-2573925",
-   "kind": "PDL",
-   "number": "844/2025",
-   "title": "Susta os efeitos da Resolução CCFGTS nº 1.130, de 7 de outubro de 2025, que altera a Resolução CCFGTS nº 958, de 24 de abril de 2020, que regulamenta a alienação ou cessão fiduciária do direito ao saque aniversário da conta vinculada do FGTS.",
-   "date": "2025-10-21",
-   "status": "Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)",
-   "url": "https://www.camara.leg.br/propostas-legislativas/2573925",
-   "source": "Câmara dos Deputados",
-   "topic": "garantias",
-   "firstSeen": "2026-11-04T02:45:12.405418+00:00"
-  },
-  {
    "id": "n-bb4c73b7ec55a5",
    "kind": "Resolução CMN",
    "number": "5.255/2025",
@@ -3144,6 +3132,14 @@
    "unit": "% a.a.",
    "date": "23/12/2026",
    "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/telaCvsSelecionarSeries.paint?serie=4389"
+  },
+  {
+   "id": "sgs-226",
+   "label": "TR (diária)",
+   "value": "0,1686",
+   "unit": "% a.m.",
+   "date": "23/12/2026",
+   "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/telaCvsSelecionarSeries.paint?serie=226"
   },
   {
    "id": "sgs-20749",
