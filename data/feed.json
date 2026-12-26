@@ -1,16 +1,25 @@
 {
- "updatedAt": "2026-12-26T15:38:55.332757+00:00",
- "checkedAt": "2026-12-26T15:38:55.332757+00:00",
+ "updatedAt": "2026-12-26T21:41:18.145757+00:00",
+ "checkedAt": "2026-12-26T21:41:18.145757+00:00",
  "fontes": {
-  "Google Notícias": "ok (+85)",
+  "Google Notícias": "ok (+83)",
   "Banco Central": "ok (+0)",
   "Diário Oficial": "ok (+0)",
-  "Câmara": "ok (+0)",
-  "Senado": "ok (+0)",
+  "Câmara": "erro: https://dadosabertos.camara.leg.br/api/v2/proposicoes?keywords=financiamento+de+ve%C3%ADcu… -> <urlopen error timed out> (+0)",
+  "Senado": "erro: https://legis.senado.leg.br/dadosabertos/materia/pesquisa/lista?palavraChave=financiamento… -> <urlopen error timed out> (+0)",
   "Atos na imprensa": "ok (+0)",
-  "Banco Central SGS": "ok (6)"
+  "Banco Central SGS": "erro: https://api.bcb.gov.br/dados/serie/bcdata.sgs.226/dados/ultimos/1?formato=json… -> HTTP Error 304: Not Modified"
  },
  "news": [
+  {
+   "title": "Blockchain Revoluciona Financiamento de Veículos nos EUA",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTHh4RkNJTUVROUU1Y1NDWG00enhFLUd1OGFxaWozNVl4cFhneDEzNHhEd0VHejdYOWhqZ0sxdl9rZHBzTnFkb0tDVnNUajlsVUx1X2dTNVV3YURlRDZBZWdXQ3h3R0ZnTVRoQVNvQW9DcEo3eXRGX245RndtRXZwS2Y4d2xFZm5pMWtsS2FHa0pLcDNwcE9pbm9zQUMwSkRRQzQ1eTA3ZHJBbnE2eExCWmtpZGYzaW8?oc=5",
+   "source": "Portal Hortolândia",
+   "date": "2026-12-26T15:36:20+00:00",
+   "summary": "",
+   "id": "1573420a901c8a",
+   "topic": "veiculos"
+  },
   {
    "title": "Consórcio, financiamento ou 100% CDI: qual custa menos em 2027 para imóvel e veículo?",
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWTU5eVd1bl95dWwwYVFVcDJ0MG1KV2xjRHFsSHB2VGpzM1Z0blNTTS1Zc2dTcmQwQ3ZGdl9aRUpqeGpQSUQyWm1QRXVzWU9Vd0pBdnFERmpUR3pMcEpKeEFZaURJVzdiMWttZFFhQWhfQ3ZseVNJYUoxeFEyQmVIMDhiQWZKb0ZTQnlQSkZXTzdVNVB1RGhJNzg5REdoZzQ?oc=5",
@@ -1981,15 +1990,6 @@
    "summary": "",
    "id": "30e647ddc27777",
    "topic": "veiculos"
-  },
-  {
-   "title": "CEO do Bradesco vê crédito imobiliário subir até 10% em 2027",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPT0VNYS1rU0tvekhLR0RLVFl1OHlEaElaTUo2MEVvS2ctRzRYRFotOWRXQXRGMDg2UVh5LURQV3hrUFJXSnBLaWFfR3p3Nk80X2o0WG9rNmdRaFljd3dqVnZEZHVXcnRfN3NrSkNfN3pIMWpFbGp4VDdNbkJ6NjNNaHdUcEZDZw?oc=5",
-   "source": "Let's Money",
-   "date": "2026-11-25T13:38:24+00:00",
-   "summary": "",
-   "id": "f3be9158326521",
-   "topic": "imoveis"
   }
  ],
  "normas": [
@@ -3132,14 +3132,6 @@
    "unit": "% a.a.",
    "date": "23/12/2026",
    "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/telaCvsSelecionarSeries.paint?serie=4389"
-  },
-  {
-   "id": "sgs-226",
-   "label": "TR (diária)",
-   "value": "0,1686",
-   "unit": "% a.m.",
-   "date": "23/12/2026",
-   "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/telaCvsSelecionarSeries.paint?serie=226"
   },
   {
    "id": "sgs-20749",
