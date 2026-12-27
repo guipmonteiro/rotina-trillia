@@ -1,16 +1,25 @@
 {
- "updatedAt": "2026-12-27T16:01:34.641583+00:00",
- "checkedAt": "2026-12-27T16:01:34.641583+00:00",
+ "updatedAt": "2026-12-27T22:07:16.198587+00:00",
+ "checkedAt": "2026-12-27T22:07:16.198587+00:00",
  "fontes": {
-  "Google Notícias": "erro parcial: https://news.google.com/rss/search?q=registro+eletr%C3%B4nico+de+im%C3%B3veis+ONR+when%3A4… -> HTTP Error 429: Too Many Requests",
+  "Google Notícias": "ok (+78)",
   "Banco Central": "ok (+0)",
   "Diário Oficial": "ok (+0)",
-  "Câmara": "erro: https://dadosabertos.camara.leg.br/api/v2/proposicoes?keywords=financiamento+de+ve%C3%ADcu… -> <urlopen error timed out> (+0)",
-  "Senado": "erro: https://legis.senado.leg.br/dadosabertos/materia/pesquisa/lista?palavraChave=financiamento… -> <urlopen error timed out> (+0)",
+  "Câmara": "ok (+0)",
+  "Senado": "ok (+0)",
   "Atos na imprensa": "ok (+0)",
-  "Banco Central SGS": "erro: https://api.bcb.gov.br/dados/serie/bcdata.sgs.226/dados/ultimos/1?formato=json… -> HTTP Error 304: Not Modified"
+  "Banco Central SGS": "erro: https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados/ultimos/1?formato=json… -> HTTP Error 304: Not Modified"
  },
  "news": [
+  {
+   "title": "Consórcio, financiamento ou poupar no CDI em 2027? Estudo com juros reais do Banco Central mostra economia de R$ 71,9 mil no carro e R$ 836 mil no imóvel",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQTQ1azFfZ2RwYXN4d3BZT01wLVZJeHNpNHZsaFZ1ZHVuVnNMSlpZbGVEQTRKYXp3ZXppQmNKM0pEXzZ3VnByTDg0VzVWWVAxNG00anVQd3Y4bHFoVllTbUhNNzBDb3ZHNnJXNVJxSkFWc2U4LXlXLWQtcVJrT3Q2RDFTTUdabWlOZUppdUpTYkp4YVVm?oc=5",
+   "source": "PIRANOT",
+   "date": "2026-12-27T15:57:46+00:00",
+   "summary": "",
+   "id": "0ac6f30dcabd16",
+   "topic": "veiculos"
+  },
   {
    "title": "Com crédito imobiliário mais caro, compra da casa própria vai exigir mais planejamento em 2027",
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNN3F2eXhvT2pKZlg1a01mVXRHV0lka3BVRGlYcTMzdDZwTTg4LTRoS2V4NGRrWlF6TWVnTXdYMXFSSGdYTnBXZE5DVW5BOU5FeHlwMVBpdTE4d1hrMS1PY29lRU8ydFFHbzVXM0ZrbG5IcHpLUEd4R3MyU1Iyal9EZUZWNjhiWnV4SWNUUzdkajNzZ3B3ZWtlTjRKWGhGdWotNmFOZHM0ZFB4RldaQ2swSU1TTEVMaUZ0THfSAb8BQVVfeXFMTXl4ZWNpU3BGWEYyRUd6WWtBblo0bjJCWThSY2RlcEt0VmZSR2hiZmF4cWhPWjlBeUdlREoxeENWZEtQTGVCQzFwRF9sLXE2N1R1bjRadFNjbGhucTV6aXZVZ3FzMC1pN2x2aG1lVnpVN09wY2M0dnE1aTZFSWtSOHdhcE4wMTFGRWpMaFY0elVTS3k2NWlaSTFkeG9uQ240WlhEM21qc29HN09SQnFwYVFJT2R2bUxrX1c3dGg0Qkk?oc=5",
@@ -253,6 +262,15 @@
    "summary": "",
    "id": "78b22c16b190d7",
    "topic": "veiculos"
+  },
+  {
+   "title": "Minha Casa, Minha Vida em 2027: o que muda nos limites dos imóveis e nas taxas de juros",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPTkxZTElSSlRWNy1tUF9zM1owcTRzcUNhTkpCWGN2MlFCQUw0S3JCRG16elNYZ2FreWh6UmtDck1MMVBsWWphODZ3cXYzXzlsYUlFV1ctUVVQbDI1LWsxUl8wMnJUN3piZDJVY2tOYkxaWmxrcjE0SUx2NUJZeHVvLXNrYTRnQWRCN1FmV095OTV3ZTFxaWlSYnE5NC1tTUJvNGlaZV9GNzV6Q1Jpb192SlNjazNqWnA5dzZsaE5SbXZUNWNod2FhaVB3NzlhXzV1UDZMSkVB?oc=5",
+   "source": "CNN Brasil",
+   "date": "2026-12-22T12:00:36+00:00",
+   "summary": "",
+   "id": "c69e7b109f3676",
+   "topic": "imoveis"
   },
   {
    "title": "Brasileiro leva dois anos a mais para trocar carro zero do que usado, aponta Trillia",
@@ -1972,24 +1990,6 @@
    "summary": "",
    "id": "d4a7848e88db19",
    "topic": "imoveis"
-  },
-  {
-   "title": "Hipoteca entre construtora e banco não atinge comprador que quitou imóvel",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPV3NPUGZ1dURzV1N0M1E2QVZ6UmpMWE90TE1aaS1Pc3FCY2p3SkFHQ1VoZDZfTldoMDdkWk1UN0NicHV1aGxoZFh6OTR5YnlMdHE0TlczREk1U1JWYnZMT01NWS1vd2k3RlNELVQxSzBvUFNLVHlya3NfTUhFNW5mZm5VSDctVm5LRUJLSGNjd0ExUGJfZGhJQkc4THhJdk1FWWF4QUFIWGM?oc=5",
-   "source": "Consultor Jurídico",
-   "date": "2026-11-25T15:17:21+00:00",
-   "summary": "",
-   "id": "1aa917aca3a042",
-   "topic": "imoveis"
-  },
-  {
-   "title": "Impasse no STF trava execução do Marco Legal das Garantias",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQXzlXa01iaUpaXy1Ya1QyZG1sNHhVeDZPQ18zMDFiN3NlZEl3LWVUb05FenFpOFdyNGJfWTQ3NlFqVE5yZzVuVXEyQnVlRG5PNEhkSXl6bzh0YjlkRGhFaFR1RUI2SU4zZ2Y0azVvMHVXckpqdG1kV25WdjVHUzhleFI2NktDNnZfTzMtS0pIWU9BOXBCX093OFVrRkY1RlBPR0xHWHVwSFZ0ZFVxMHFCTXpQa3E?oc=5",
-   "source": "AutoData Editora",
-   "date": "2026-11-25T14:00:00+00:00",
-   "summary": "",
-   "id": "2ca07bb3514135",
-   "topic": "garantias"
   }
  ],
  "normas": [
@@ -3110,14 +3110,6 @@
  ],
  "indicadores": [
   {
-   "id": "sgs-432",
-   "label": "Selic (meta)",
-   "value": "13,75",
-   "unit": "% a.a.",
-   "date": "27/01/2027",
-   "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/telaCvsSelecionarSeries.paint?serie=432"
-  },
-  {
    "id": "sgs-13522",
    "label": "IPCA 12 meses",
    "value": "4,82",
@@ -3132,6 +3124,14 @@
    "unit": "% a.a.",
    "date": "23/12/2026",
    "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/telaCvsSelecionarSeries.paint?serie=4389"
+  },
+  {
+   "id": "sgs-226",
+   "label": "TR (diária)",
+   "value": "0,1686",
+   "unit": "% a.m.",
+   "date": "23/12/2026",
+   "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/telaCvsSelecionarSeries.paint?serie=226"
   },
   {
    "id": "sgs-20749",
