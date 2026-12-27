@@ -1,8 +1,8 @@
 {
- "updatedAt": "2026-12-26T21:41:18.145757+00:00",
- "checkedAt": "2026-12-26T21:41:18.145757+00:00",
+ "updatedAt": "2026-12-27T16:01:34.641583+00:00",
+ "checkedAt": "2026-12-27T16:01:34.641583+00:00",
  "fontes": {
-  "Google Notícias": "ok (+83)",
+  "Google Notícias": "erro parcial: https://news.google.com/rss/search?q=registro+eletr%C3%B4nico+de+im%C3%B3veis+ONR+when%3A4… -> HTTP Error 429: Too Many Requests",
   "Banco Central": "ok (+0)",
   "Diário Oficial": "ok (+0)",
   "Câmara": "erro: https://dadosabertos.camara.leg.br/api/v2/proposicoes?keywords=financiamento+de+ve%C3%ADcu… -> <urlopen error timed out> (+0)",
@@ -11,6 +11,15 @@
   "Banco Central SGS": "erro: https://api.bcb.gov.br/dados/serie/bcdata.sgs.226/dados/ultimos/1?formato=json… -> HTTP Error 304: Not Modified"
  },
  "news": [
+  {
+   "title": "Com crédito imobiliário mais caro, compra da casa própria vai exigir mais planejamento em 2027",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNN3F2eXhvT2pKZlg1a01mVXRHV0lka3BVRGlYcTMzdDZwTTg4LTRoS2V4NGRrWlF6TWVnTXdYMXFSSGdYTnBXZE5DVW5BOU5FeHlwMVBpdTE4d1hrMS1PY29lRU8ydFFHbzVXM0ZrbG5IcHpLUEd4R3MyU1Iyal9EZUZWNjhiWnV4SWNUUzdkajNzZ3B3ZWtlTjRKWGhGdWotNmFOZHM0ZFB4RldaQ2swSU1TTEVMaUZ0THfSAb8BQVVfeXFMTXl4ZWNpU3BGWEYyRUd6WWtBblo0bjJCWThSY2RlcEt0VmZSR2hiZmF4cWhPWjlBeUdlREoxeENWZEtQTGVCQzFwRF9sLXE2N1R1bjRadFNjbGhucTV6aXZVZ3FzMC1pN2x2aG1lVnpVN09wY2M0dnE1aTZFSWtSOHdhcE4wMTFGRWpMaFY0elVTS3k2NWlaSTFkeG9uQ240WlhEM21qc29HN09SQnFwYVFJT2R2bUxrX1c3dGg0Qkk?oc=5",
+   "source": "Jornal O Sul",
+   "date": "2026-12-27T12:54:03+00:00",
+   "summary": "",
+   "id": "f328977d5e1900",
+   "topic": "imoveis"
+  },
   {
    "title": "Blockchain Revoluciona Financiamento de Veículos nos EUA",
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTHh4RkNJTUVROUU1Y1NDWG00enhFLUd1OGFxaWozNVl4cFhneDEzNHhEd0VHejdYOWhqZ0sxdl9rZHBzTnFkb0tDVnNUajlsVUx1X2dTNVV3YURlRDZBZWdXQ3h3R0ZnTVRoQVNvQW9DcEo3eXRGX245RndtRXZwS2Y4d2xFZm5pMWtsS2FHa0pLcDNwcE9pbm9zQUMwSkRRQzQ1eTA3ZHJBbnE2eExCWmtpZGYzaW8?oc=5",
@@ -1981,15 +1990,6 @@
    "summary": "",
    "id": "2ca07bb3514135",
    "topic": "garantias"
-  },
-  {
-   "title": "Retomada de carro pelo Detran teve 70% de acordos em piloto",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZWt4MV9CU0VrcHZrNmtjRmtSSGQ5TGdHdGFleTR1ejNLVFhHQUZHMnFTQnVQeWlfZnAtWkZweUdPRmFLRDBLNC0zd2x0bFRFSVZmTGQyOUNsWTEwZEQ5MnZCNnZrcDBSNkJNUmxhYm0xcVM3c09NN1lEOTRmdmNyR0JEVzk2WS1idG84Rw?oc=5",
-   "source": "Let's Money",
-   "date": "2026-11-25T13:38:29+00:00",
-   "summary": "",
-   "id": "30e647ddc27777",
-   "topic": "veiculos"
   }
  ],
  "normas": [
