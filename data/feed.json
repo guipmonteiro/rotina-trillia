@@ -1,16 +1,52 @@
 {
- "updatedAt": "2026-12-27T22:07:16.198587+00:00",
- "checkedAt": "2026-12-27T22:07:16.198587+00:00",
+ "updatedAt": "2026-12-28T19:57:46.842977+00:00",
+ "checkedAt": "2026-12-28T19:57:46.842977+00:00",
  "fontes": {
-  "Google Notícias": "ok (+78)",
+  "Google Notícias": "ok (+71)",
   "Banco Central": "ok (+0)",
-  "Diário Oficial": "ok (+0)",
+  "Diário Oficial": "ok (+1)",
   "Câmara": "ok (+0)",
-  "Senado": "ok (+0)",
+  "Senado": "erro: https://legis.senado.leg.br/dadosabertos/materia/pesquisa/lista?palavraChave=financiamento… -> HTTP Error 400: Bad Request (+0)",
   "Atos na imprensa": "ok (+0)",
-  "Banco Central SGS": "erro: https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados/ultimos/1?formato=json… -> HTTP Error 304: Not Modified"
+  "Banco Central SGS": "ok (6)"
  },
  "news": [
+  {
+   "title": "Detran-MS revê regras e volta a exigir vistoria para inclusão e retirada de gravame",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5lMWFkMkdkdzI3ellKUWNRU3Jmb0JQUXAtN2JwYTJLV0JmZ2tvc2UtdTA4X1VPY3BpTnZMWlQwQktRaWdZV255RWZtcjRoQjBPMWhvOGR3bWEzZDY5NHh4X1RjS3lXYzQ?oc=5",
+   "source": "A Crítica de Campo Grande",
+   "date": "2026-12-28T16:45:00+00:00",
+   "summary": "",
+   "id": "bfe1f51afaf26c",
+   "topic": "veiculos"
+  },
+  {
+   "title": "Crédito habitacional cresce 13,7% em 12 meses e alcança R$ 1,476 trilhão",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQb2NIR210MFhQX1VScFVMeHdpTlp4MmhFdmpSd1BldjY1NTNpUHBYZFljdzdvNkVkYXlSLVlNN0lkODBGeVhjYlNSWFZwdUhuX3VDTUFydVpmWFJBaGZNNHFkSkdUeVlkNlhESlBtVnJhRHNOY2drWGhRb1hTZlEyNi1NU3MtT09oYWdUUldrZDdDN0ZMcUprbVgzY1R0NGNjRzJ2LVRZdmNGQQ?oc=5",
+   "source": "Portal IN - Pompeu Vasconcelos",
+   "date": "2026-12-28T13:11:00+00:00",
+   "summary": "",
+   "id": "352adb1e2b6aef",
+   "topic": "imoveis"
+  },
+  {
+   "title": "Financiamento de veículos cresce 10,3% no Ceará",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNR3AtUzRYRXd2YVFKaElkRFlUemtuMEd5dVVNbTU5ZUVVQ1BHV0RDOWJOMm44NjlTSlZnc3pLbTlxYUp3dG5pWUtWc0t4dVVZVWNKUVEzUHFuM3RZUk9leXNCQ1hVVm9HTUlhbG9kOEhVVG5acTlLZ0NOYkJTR1JuUWw1LVdKOE1kMm01Z0tPUkM4VHp4eURXc1FNZVVkbURPUF9oMTB3?oc=5",
+   "source": "O Otimista",
+   "date": "2026-12-28T12:02:04+00:00",
+   "summary": "",
+   "id": "81ba7361874a7e",
+   "topic": "veiculos"
+  },
+  {
+   "title": "Crédito imobiliário: mudança prevista para 2027 entra em revisão",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTjYwNWRBYkxOSEhyRDJQUWdUYm10M2xPUVIxZWN0OTBWTzJsZWNCT2ZBd0RJUzNmMlpraFh3YU4wbGR4SmdjcXAyWGZWWkNjQjVOWXY2Unh3aDhaNE1kektfTDV6ZHhJZzhYNk5kVDZ2ZmpjYkhxWDBQeXJtLUtQV2JGMkRES1hHaDdOSzNlVkZfVHp2U1k1WEZQYw?oc=5",
+   "source": "Paraíba Business",
+   "date": "2026-12-28T10:01:00+00:00",
+   "summary": "",
+   "id": "6291c42e1c7896",
+   "topic": "imoveis"
+  },
   {
    "title": "Consórcio, financiamento ou poupar no CDI em 2027? Estudo com juros reais do Banco Central mostra economia de R$ 71,9 mil no carro e R$ 836 mil no imóvel",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQTQ1azFfZ2RwYXN4d3BZT01wLVZJeHNpNHZsaFZ1ZHVuVnNMSlpZbGVEQTRKYXp3ZXppQmNKM0pEXzZ3VnByTDg0VzVWWVAxNG00anVQd3Y4bHFoVllTbUhNNzBDb3ZHNnJXNVJxSkFWc2U4LXlXLWQtcVJrT3Q2RDFTTUdabWlOZUppdUpTYkp4YVVm?oc=5",
@@ -54,6 +90,15 @@
    "date": "2026-12-26T05:50:00+00:00",
    "summary": "",
    "id": "efa4a75c7910c4",
+   "topic": "imoveis"
+  },
+  {
+   "title": "Minha Casa, Minha Vida terá juros menores e limites maiores para financiamento",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcXlMLXM5UXV0X1RCX1BKR1hTODU4eml2Z1pXaGNOZzRwZktJWjdQenMzSHBHQm51VVJibTFCY2NSLVVqOHZRUEtVeVNmby05VjIwTEMtVlpLaFh3OU9qLU8waWNuVkU1R3RUZVF3STdvbU5ENmw3WndDU21ISndnRHJOODBhYmtoV3hDdlpfR2l6MXdFMjhoeGtzY05uSmJ3TzBkYkxSTGpaR0JTMGlFenhIYlF3T3RZ?oc=5",
+   "source": "Folha do Mate",
+   "date": "2026-12-25T17:11:51+00:00",
+   "summary": "",
+   "id": "916f7e28e92574",
    "topic": "imoveis"
   },
   {
@@ -135,15 +180,6 @@
    "date": "2026-12-23T17:52:25+00:00",
    "summary": "",
    "id": "e9273b6591a26c",
-   "topic": "veiculos"
-  },
-  {
-   "title": "Financiamento de veículos cresce 8,1% em Minas Gerais em 2026",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSU9lOW9GZXRIazU1d1h1SmNHQ2VfNHZkY1lfTnVFNVBoWmJIRkFEVGVTMFVtSzV1cVVwTE9wX1VnZi1hV0dkZjJDdFpiQ3VTb0xnbGNRemlocEhyWnYyY2tuSklWRVBONkp5aXVRa2dtV0ZkQUljd1FEREhlRWVRVldQellSaGpPZkhmY2RuVHYtVFl2RE5ERjNlbWdLMXB1ZDZJbTkzd3FHblMyV1FSVkVR?oc=5",
-   "source": "Vrum",
-   "date": "2026-12-23T16:11:00+00:00",
-   "summary": "",
-   "id": "6643d6931312cc",
    "topic": "veiculos"
   },
   {
@@ -489,21 +525,12 @@
    "topic": "veiculos"
   },
   {
-   "title": "Detran-MS volta a exigir vistoria para inclusão e exclusão de gravame em veículos",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPaDVpcjd6eHN0d25hVTZmSDRVRGpLd0pJYkdKTFhoZTlhZlJJV0tuVnZkV2h6bVZiZXRiNGd3Q2VfZ2RKMGM1Z3dQcVNUcWZ5NzhzdXhjSE42VXJhUDZzTzlIQmNtdjBQTkJCUFBiWjN0OVVaVWVxNHNIb2RyNmhmb3VsTXQ2bVJ1NHpTRXdsbHhSaGdzQUpwTWlFSjRoY0pKNkNQb3VZaU5YY2ZXSVVSeklpbmJISGRoNTFRVE1hUTU3RGo4TkpnV19FUEpjQXZJ?oc=5",
-   "source": "Capital do Pantanal",
-   "date": "2026-12-18T12:53:00+00:00",
+   "title": "Inteligência artificial no Registro de Imóveis: Quem impõe os limites à máquina?",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeUhoeHY0M1NiczhLVUdUVFotaFFfbkZCaElGODNQSS1XbGpGRGFYSmg1MTE5SVV5MXQ3X1huSTRucGV5eFhwNGlRY01EelRlS0sxVjVNMGs3YjUwZEZ4bHI4VFNaRVprVEpCVGd5cnQ1aTNSMkZLUlRyamtPX3hCTXZxY0lLMWRvbU5McXotcHBSejN3MXQzSjloaW5RV3RvdFdvRm93UE1XRG1HQmg4?oc=5",
+   "source": "Migalhas",
+   "date": "2026-12-18T08:00:00+00:00",
    "summary": "",
-   "id": "1707aab295f683",
-   "topic": "veiculos"
-  },
-  {
-   "title": "Minha Casa, Minha Vida: entenda como ficam financiamento e juros",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNX3RNaGU1TGlPbFIwTU9rVm11VDJQSWNIeVNIdTlMc0U0cjF0THBEOUkxRmU5eURJSE13TDRiWTJ2TWk2aElBSzVYTmFXOWxIU0c0dW9lS2xCcGtvMk9CTTJDTGVfR3Z0alRBZmFLYTZINTRaTHBsUF9NTVZxX2I3Sl93TDRrODFRdmQ1VEdQdFpTT2FLRXQ3cDRSZVlNdzFLU1E?oc=5",
-   "source": "A Tribuna RJ",
-   "date": "2026-12-18T12:25:00+00:00",
-   "summary": "",
-   "id": "0c98a355fe35d0",
+   "id": "db7c886eed1221",
    "topic": "imoveis"
   },
   {
@@ -577,6 +604,15 @@
    "summary": "",
    "id": "89367000a51653",
    "topic": "imoveis"
+  },
+  {
+   "title": "Melhor consórcio do Brasil: ranking 2027 e como escolher!",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBxbFc0YXRyNnNnbnRyWWFjMVZDQTlYQ1otTkR5dk1aYnhPVHZZaU9yM1JfREZReEU4bm0wR19WWXpjTTU4MVN6Yk1LS3FBYTRoQTFoMGlpSTNnak1jSURmMjhQTHE0b0xhUkUyVEtPQlpINDhvREE?oc=5",
+   "source": "iDinheiro",
+   "date": "2026-12-17T08:00:00+00:00",
+   "summary": "",
+   "id": "c643a70bd87f6b",
+   "topic": "credito"
   },
   {
    "title": "Banco do Brasil vê alienação fiduciária como benéfica ao produtor; Aprosoja-MT se preocupa: \"Risco elevado\"",
@@ -1251,6 +1287,15 @@
    "date": "2026-12-07T08:00:00+00:00",
    "summary": "",
    "id": "1c8d50838a3881",
+   "topic": "imoveis"
+  },
+  {
+   "title": "Como escolher o melhor crédito habitação?",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNa0hud1MtRVA4aGZ6UldubFVNNlVOMlp6QmZ6d0ZsT2VIT0kzM3F3eEJ4dV9jcmpsVkRWbmRQX3daYkNsenVMck9rdjU4SFY0UHFnSDFXYWFLUkYzMDc2UWZCVENTYVV2OU96ODdfOEhpQk40Y2p5V3RXbFpjNVgxWkxPQWQ?oc=5",
+   "source": "Doutor Finanças",
+   "date": "2026-12-07T08:00:00+00:00",
+   "summary": "",
+   "id": "85773f7e9234eb",
    "topic": "imoveis"
   },
   {
@@ -1945,54 +1990,21 @@
    "summary": "",
    "id": "fad8e8e8e58d51",
    "topic": "imoveis"
-  },
-  {
-   "title": "Projetos-pilotos mostram custos menores em recuperação extrajudicial de veículos via Detran, diz estudo",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQY2VubFBNM2RTbnl0RmxCdEZ1cGw3VDZkWHBZLTFITHVrQTl0OHhEODI1MlYteG84QllNcUlRQUdzMVNjSmdFa2Y3YVp3UjczcGdnWFhKRlNHdHJxMnpDQ0hCWUZjcmFtZEIxck1OSnlGMkdQSWpQZDJRcGp6eC0wd3Vza2wwenhDcERoS3J5NklWb3V0YTNFYlNKNEZVU1lSWUhURll6ek9uTC1qQksxZUhVQ05TSThFeklsX0tucEh1WW94dGZfbllhbjE?oc=5",
-   "source": "JOTA Info",
-   "date": "2026-11-25T17:06:22+00:00",
-   "summary": "",
-   "id": "69c3e66979dc6a",
-   "topic": "veiculos"
-  },
-  {
-   "title": "Anef: financiamento de veículos recua em outubro",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVGd5TDBFeXMzYjVoTEd1N2UyZ0RmQmJWem40NTF3LU8yOWRlRXlfUUNGcV9adkRxSWlJeDk4V0tIX1BWS2Qzem9kTk1SUFRLQVZfOWc2OTBONkxrYlpsVFpYYjQ3dTJodGtWRXJaelJSUlplOHkxRERDaFppSXFFcFlVVUNDTFRBRExObWQ0OTlxRTBxTWQtcUlR?oc=5",
-   "source": "Automotive Business",
-   "date": "2026-11-25T16:54:50+00:00",
-   "summary": "",
-   "id": "202ab8f57ec304",
-   "topic": "veiculos"
-  },
-  {
-   "title": "Alienação fiduciária de safra futura: proteção e desafios na recuperação do crédito",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOS2hCT2p5YnFqYnVIWXZhWW51LTBBQU9FVGhXNVVmbzYxSmxSNV81NFZQYWpaUmxPbDhCdTF4OFdxWXVJcnZkRzZaYW9oT2s5RkxMTVBwdk1oamtfVzhZbjFPVzZZTURtX2I2U05XZ05URTZlWDMwamhka1NXVGg4alRDNHdHbk1JQzVZVGNnaE5JX2dqQnF2b1pXcWJEUmFiVElNNUJDZ2hrXzQxY2FxT0UtdnVTZVYtcldiNW9XMFU1RjI3Vk5GWEM2RkFEX200ZlVOZ18xVVFhZUlWc2M5cm9QWmFyQWJq0gHuAUFVX3lxTFByTXBhaG5WUUxJZXRUcHBGX2tTQVB5bVE5SW1VVXBMRXFhU1J1OWFJRXdONWtzTVNvclRRangzVl9kY2J0cURqVm9yQXhSaUZIRm1JaVU0XzFILTdOVzRqNlRnSHNhT0E3eUxLd2FKMXBYemxrV081OUtxMGkydzFSa2FRNjkxUklTWl9tM2ZDNm11YlJQRjJ2M0lIVnFlem9WNEd4OUU4SkRZc2swMmNJMkc5cGhYSndub1U4Yk5wNmxLZUNaSzVtZGQzQkhyTm1pRWl2djhrY0VEMmhtSllkazhQY1RaS0VzdDU1T0E?oc=5",
-   "source": "Notícias Agrícolas",
-   "date": "2026-11-25T16:39:33+00:00",
-   "summary": "",
-   "id": "1852360d21086f",
-   "topic": "garantias"
-  },
-  {
-   "title": "Teto de juros do financiamento imobiliário \"vai ser resolvido\", acredita presidente do Bradesco",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOM3JsRjdzUnBLQ0IxZmxMR1I0MnlaZGlmMmU3WWxZbGJGb2JScXQ5Y09qY1VROVFtN1VEQzNDTnVUb3ZLdUpHTnAtSFpxTTBkN2hpM1J3SUd4TjNzXzA0UWhhNi1xQ1V5MVdnMkVrMUZrT1J5aUl4UDBmQnh2Sm02eHZRZDltUUFJSHBreFNmT0JzcF93Ti1rdnBwYlBWSVlRU05jU3hrdnlTWl9vcEhjUGo5VkVOQQ?oc=5",
-   "source": "SECOVI-SP",
-   "date": "2026-11-25T15:42:04+00:00",
-   "summary": "",
-   "id": "e159f11fc032d3",
-   "topic": "imoveis"
-  },
-  {
-   "title": "Radar corporativo: Itaú avança no crédito habitacional, Banco do Brasil esclarece IPOs e Nvidia redefine comando",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbjVKRXozQ1RldVdwczVKV0lYeUdLb295eEg0OVRyaXZ0TU9wSjhOUkZmempNRjJUOWJjUjI0VkF1RmtZVGdreFZHMk5QTGJtYkZ6a1NxRmFuLXBTeUtOTUhKcXdxYVdkbnJCSHhSS3VsY2xnRmpHcnowd3V4NW9obEJVNlR5bGVmTVZRaA?oc=5",
-   "source": "Gazeta Mercantil",
-   "date": "2026-11-25T15:21:47+00:00",
-   "summary": "",
-   "id": "d4a7848e88db19",
-   "topic": "imoveis"
   }
  ],
  "normas": [
+  {
+   "kind": "Edital",
+   "number": "",
+   "title": "EDITAL Nº 1/2026, DE 24 de dezembro de 2026",
+   "ementa": "Cédula de Crédito Bancário e títulos de crédito imobiliário (Lei nº 10.931, de 2 de agosto de 2004). 1. DAS DISPOSIÇÕES PRELIMINARES 1.1 O Concurso Público regido por este Edital, pelos diplomas legais e regulamentares, por seus anexos e posteriores retificações, caso existam, visa ao preenchimento de 100 (cem) vagas para o cargo de Auditor d...",
+   "date": "2026-12-28",
+   "url": "https://www.in.gov.br/web/dou/-/edital-n-1/2026-de-24-de-dezembro-de-2026-752803951",
+   "source": "DOU · Banco Central do Brasil/Área de Administração/Departamento de Gestão de Pessoas,",
+   "id": "t-de6e16b92a632e",
+   "topic": "imoveis",
+   "firstSeen": "2026-12-28T19:57:46.842977+00:00"
+  },
   {
    "kind": "Aviso de alteração",
    "number": "",
@@ -3110,6 +3122,14 @@
  ],
  "indicadores": [
   {
+   "id": "sgs-432",
+   "label": "Selic (meta)",
+   "value": "13,75",
+   "unit": "% a.a.",
+   "date": "27/01/2027",
+   "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/telaCvsSelecionarSeries.paint?serie=432"
+  },
+  {
    "id": "sgs-13522",
    "label": "IPCA 12 meses",
    "value": "4,82",
@@ -3122,31 +3142,31 @@
    "label": "CDI anualizado",
    "value": "13,65",
    "unit": "% a.a.",
-   "date": "23/12/2026",
+   "date": "24/12/2026",
    "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/telaCvsSelecionarSeries.paint?serie=4389"
   },
   {
    "id": "sgs-226",
    "label": "TR (diária)",
-   "value": "0,1686",
+   "value": "0,1392",
    "unit": "% a.m.",
-   "date": "23/12/2026",
+   "date": "24/12/2026",
    "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/telaCvsSelecionarSeries.paint?serie=226"
   },
   {
    "id": "sgs-20749",
    "label": "Juros PF – aquisição de veículos",
-   "value": "26,32",
+   "value": "27,20",
    "unit": "% a.a.",
-   "date": "01/10/2026",
+   "date": "01/11/2026",
    "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/telaCvsSelecionarSeries.paint?serie=20749"
   },
   {
    "id": "sgs-20772",
    "label": "Juros PF – financiamento imobiliário (mercado)",
-   "value": "14,05",
+   "value": "14,45",
    "unit": "% a.a.",
-   "date": "01/10/2026",
+   "date": "01/11/2026",
    "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/telaCvsSelecionarSeries.paint?serie=20772"
   }
  ],
