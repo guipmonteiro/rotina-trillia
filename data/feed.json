@@ -1,16 +1,25 @@
 {
- "updatedAt": "2026-12-29T17:08:48.814350+00:00",
- "checkedAt": "2026-12-29T17:08:48.814350+00:00",
+ "updatedAt": "2026-12-29T23:27:21.808162+00:00",
+ "checkedAt": "2026-12-29T23:27:21.808162+00:00",
  "fontes": {
-  "Google Notícias": "ok (+71)",
+  "Google Notícias": "ok (+66)",
   "Banco Central": "ok (+0)",
   "Diário Oficial": "ok (+0)",
   "Câmara": "ok (+0)",
   "Senado": "ok (+0)",
   "Atos na imprensa": "ok (+0)",
-  "Banco Central SGS": "erro: https://api.bcb.gov.br/dados/serie/bcdata.sgs.226/dados/ultimos/1?formato=json… -> HTTP Error 304: Not Modified"
+  "Banco Central SGS": "ok (6)"
  },
  "news": [
+  {
+   "title": "Financiamento de veículos em 2027: juros e inadimplência",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOOUpnd2U2Z09aYlhsdC1feWRMbnd3Wkp6dnZ0ZDRhbG92dEFERm1nV3g2YzNTSWpaWF9uTWVSclFuM1dLTTZIT1dUOEo1LWZ4THkzMUlyOGwzZWNsQnczUm5pYXZCcnBYTXlCQXc3ZVNTQ0M4VUtWOVE1VjFZcHZvWFZnVWs5U1RoMXY0?oc=5",
+   "source": "Safra",
+   "date": "2026-12-29T17:31:02+00:00",
+   "summary": "",
+   "id": "94e875789e3727",
+   "topic": "veiculos"
+  },
   {
    "title": "Cartórios de SP oferecem serviço para comparar juros de financiamento imobiliário",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcURia1pOMnlPNjFnWVVTdnh6eXFBdFBXLTgwdWxvT3l1UDBzNDEzaExPS0xjaUhVbG9XX1RZQlV2eDhVTUJjdVhCNHZYaVM5SGt6QVFwMHkydTVRSEl2X0xPbzFxeDY1UHdQRmhqaGN2aTA5MnZXT3JjcnRJal9SQlRuLTkwSnpT?oc=5",
@@ -1981,15 +1990,6 @@
    "summary": "",
    "id": "dfd86ca6efb0c6",
    "topic": "trillia"
-  },
-  {
-   "title": "O financiamento de veículos atinge novos níveis recorde",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTEdqcWVfWmRHd0xuMXNhYkRoVEpXS3JWWnI0NG9vRFRDNXNXeHVIcjdZaEIxR0hxajNTYWFCMGNpemJ3bHNBT3Q5RW94S21Kdl93UGVRY1dxLWVEaWNGVXBmM0t3X3pCRWRVN1J2aGllT081eWlwVjRoRzVKNDJQcldodlBoaGZYTWI2OS1nd0FBSlBjNWxVeGFKaW0zRENUdjZPS2E5UTBmdnZTNWFBeVg5Z2pVMm5XQ1E?oc=5",
-   "source": "The Portugal News",
-   "date": "2026-11-26T10:54:42+00:00",
-   "summary": "",
-   "id": "20b70c69a8271d",
-   "topic": "veiculos"
   }
  ],
  "normas": [
@@ -3144,6 +3144,14 @@
    "unit": "% a.a.",
    "date": "28/12/2026",
    "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/telaCvsSelecionarSeries.paint?serie=4389"
+  },
+  {
+   "id": "sgs-226",
+   "label": "TR (diária)",
+   "value": "0,1705",
+   "unit": "% a.m.",
+   "date": "28/12/2026",
+   "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/telaCvsSelecionarSeries.paint?serie=226"
   },
   {
    "id": "sgs-20749",
