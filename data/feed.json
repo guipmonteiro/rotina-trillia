@@ -1,23 +1,77 @@
 {
- "updatedAt": "2026-12-29T03:36:56.230378+00:00",
- "checkedAt": "2026-12-29T03:36:56.230378+00:00",
+ "updatedAt": "2026-12-29T17:08:48.814350+00:00",
+ "checkedAt": "2026-12-29T17:08:48.814350+00:00",
  "fontes": {
-  "Google Notícias": "ok (+70)",
+  "Google Notícias": "ok (+71)",
   "Banco Central": "ok (+0)",
   "Diário Oficial": "ok (+0)",
   "Câmara": "ok (+0)",
-  "Senado": "erro: https://legis.senado.leg.br/dadosabertos/materia/pesquisa/lista?palavraChave=financiamento… -> HTTP Error 400: Bad Request (+0)",
+  "Senado": "ok (+0)",
   "Atos na imprensa": "ok (+0)",
-  "Banco Central SGS": "ok (6)"
+  "Banco Central SGS": "erro: https://api.bcb.gov.br/dados/serie/bcdata.sgs.226/dados/ultimos/1?formato=json… -> HTTP Error 304: Not Modified"
  },
  "news": [
   {
-   "title": "Mônica Bergamo: Cartórios de SP passam oferecer ajuda para comparar juros de financiamento imobiliário",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQZ2RjMVVnYXdRRGFTVUZCNGtUV295UkdsR0pOVmllVWluZVFZMV81NVB5bC1FZEdrZ3VWS3NpYlExUmkwUVdhSFBrN2VmWUtxN05iNXJLUWRqRUFkVG1zaGhkVWZzc1VndHhMbXE2ZnVrQ3hrREppTEozajZjUEowZUdvM3FySmR5ZzZ2MEdBM2V3U2tnVENaYmFZRVhHMS0yYlpFQXJMUmVvcUhoMk82RFd5eDhyZ0JCYVd2UXQ0aVQ5MzFZTm5Cc1JKRmdOclpnd3NZaDBjd0M4SXBMSVZGWm9ZbXNISXc?oc=5",
-   "source": "Folha de S.Paulo",
-   "date": "2026-12-28T23:00:00+00:00",
+   "title": "Cartórios de SP oferecem serviço para comparar juros de financiamento imobiliário",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcURia1pOMnlPNjFnWVVTdnh6eXFBdFBXLTgwdWxvT3l1UDBzNDEzaExPS0xjaUhVbG9XX1RZQlV2eDhVTUJjdVhCNHZYaVM5SGt6QVFwMHkydTVRSEl2X0xPbzFxeDY1UHdQRmhqaGN2aTA5MnZXT3JjcnRJal9SQlRuLTkwSnpT?oc=5",
+   "source": "Gazeta Mercantil",
+   "date": "2026-12-29T15:33:45+00:00",
    "summary": "",
-   "id": "d68042aaee2356",
+   "id": "623db2301c7e19",
+   "topic": "imoveis"
+  },
+  {
+   "title": "Crédito imobiliário avança em Minas, mas acesso ao financiamento segue limitado",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQc3F5YW5tT0JubnpFbzY2NFMxLXhfU0hJekt3WUFIbUVUQllCNnhwbENlTlV1cjhlZW1mdDlvb0ZsOElLdHVBTkFOZ2xhZjc3T0lNMkNnMmpWNUtWU0lYdUZDVmdtNUViblFlTzJ3RGxxdWQ1aGVEZUxwdFNKZHNoQnJPQXJ3NmlfNFI5Q1JWeEo4RVpMUHg5dFhRbjRDUDdHOV9DS3kwTkhFdWkzY0M1ZXVqRlNnWGNWNkhGb2VBZWFJUGh1SmFOa2FJRGxWdWlSbUFZM2hrZ2lJX3c?oc=5",
+   "source": "Rádio Itatiaia",
+   "date": "2026-12-29T13:58:14+00:00",
+   "summary": "",
+   "id": "83c67bc847afb8",
+   "topic": "imoveis"
+  },
+  {
+   "title": "Crédito imobiliário pela poupança cresce 27% e financia quase 500 mil imóveis em 2026",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4tSEphczVVYzYwdkx2RURlT2UwUzhRYl91Sk82M2tHZFBqRmlKWEpzUF82UGFZc2UtZC1JRFNGVWNlNy1aLWJjbG9FajZDQUFQT0VUd2RYM3hidmg4UGdaRWxrUG9idFF0Q09kQjk2SGZMRVE?oc=5",
+   "source": "portas.com.br",
+   "date": "2026-12-29T12:33:59+00:00",
+   "summary": "",
+   "id": "ebd0397799d0e3",
+   "topic": "imoveis"
+  },
+  {
+   "title": "Juro alto não freia crédito para veículos na Paraíba",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOb1JfRndpMVpSRXVQTE4zQzVxN0RFYXlvdzRQNl96RFZxSDV2ZXFDUmtTOHZJNGVwY2tDZV84ckpjR2VqYk03N194SnFnUmFXaTRVdWpWcS1SWlBLUkxiTFh3amtrb1ZXRTk3cml4UTdISFVVeHBNTGRGMDFRcXFjYzVEXzl5ZmVhYklSNw?oc=5",
+   "source": "Paraíba Business",
+   "date": "2026-12-29T12:00:00+00:00",
+   "summary": "",
+   "id": "d72220d25d8b8b",
+   "topic": "veiculos"
+  },
+  {
+   "title": "Crédito imobiliário sobe 13,7%, enquanto inadimplência bate recorde",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNU2RicGlKamk5dUpTRUlwaXJya1pCbGZtM0syVlhyd1lEd3VzX1JHZzF3T3dUSEtQVG1mMzhCV1hpX0VjV21pMUU0NmxMZ2lBWlV1MDF3Y0s2Tk84QmlPanM5NklxdDN6NkNUeURDMlJ4eTlFMEFmb1RkbEFYQ2c5cFk1RTgxcmJOOF9PbjJfZElmb19lWkc4UGpMREo?oc=5",
+   "source": "Paraíba Business",
+   "date": "2026-12-29T11:00:00+00:00",
+   "summary": "",
+   "id": "6dc82a981b368a",
+   "topic": "imoveis"
+  },
+  {
+   "title": "Minha Casa, Minha Vida 2027: veja o que muda nas regras de financiamento",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNT2tRUlhZQUdmbmhUR0tkeDhBMVJDVGlhbmVCRDRCejNKNW9XQlhLUW5KUmR4TE9CQW45ak5KRk1fUFQtOURJTGFPN0xKaFJqOXkyMnZVc2RoR0NMQVd0OElTbFg4SHQ0Y1FSVE50Wjh3X1o1bzdsVkJyNTlnT2I1cmFKcHZLdVNIVzlMRlBJVms0Q3ppaVZPYzhVaU16Q3BYZ2cyTGdnWEV5dy1pUWc?oc=5",
+   "source": "Exame",
+   "date": "2026-12-29T09:53:32+00:00",
+   "summary": "",
+   "id": "f21c4b75a76428",
+   "topic": "imoveis"
+  },
+  {
+   "title": "Crédito imobiliário cresce 19,6% em Minas, mas fica abaixo do ritmo nacional",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE95OXVSbjVvVFdRWi1OWnRCTmh3Q3RQZkdRb1N6T2NWREs3ZlNLUl9HOWdqclhpLVQwbU04WXdWWl9vdDFmeXA0NU1pOUd3S2V0NVNaWS1zRml2Q2ZtRXlJOWpuZnRMNVNDWXlvWGVES25mUDJVanc?oc=5",
+   "source": "Diário do Comércio",
+   "date": "2026-12-29T08:02:00+00:00",
+   "summary": "",
+   "id": "f802b00ad60d7a",
    "topic": "imoveis"
   },
   {
@@ -117,6 +171,15 @@
    "date": "2026-12-25T10:50:07+00:00",
    "summary": "",
    "id": "309991157dba21",
+   "topic": "imoveis"
+  },
+  {
+   "title": "Mega da Virada: veja quanto rende o prêmio de R$ 1 bilhão na poupança",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQelBnQ2lONmpaZUtJYjhWOHZna3Y3TDI1N2ZJQlpOQU1lOW5wQ0lqWDF6OFdnYWQ3emM0c1B0N2JIdUtJbXM0QmFuNXhRbmJBXzhoc0JuNTlSNW1tU2kyT1JBWHFkYXQ1YjFLSWVnSllJTVdhSlV4bWliMWtaOElQOGdsQi01dm5Gc0FVRG05X2pjclc3UzBPTjM2c1ltazBMZndtSjNSMC1OVGRvNVlSc2JObzlQV0NGdjBBWk8wZTdMX2JxTkZnaVRB?oc=5",
+   "source": "Diário do Nordeste",
+   "date": "2026-12-24T23:00:19+00:00",
+   "summary": "",
+   "id": "712bd3b6b491f2",
    "topic": "imoveis"
   },
   {
@@ -1927,69 +1990,6 @@
    "summary": "",
    "id": "20b70c69a8271d",
    "topic": "veiculos"
-  },
-  {
-   "title": "Sete em cada dez imóveis financiados pelo SBPE são usados",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNb3RrZ3UtdGViRDB3OE5yT2xVdXpQMmZCQXBOS05HSkRZUFZqWHhBRjRyQ2ZnR2xNQU9tQ3VSWXVXTkV1c09MUEtTSTZOcEEzVkdBOEZOVDZKX0pvTXQwc3RKOFpRbnZQcFhxbGp0Q01hdVRJWDg1aHZqdHd6VXRpa3BhNXAzNjFtVnNubUF0MENvLVE?oc=5",
-   "source": "portas.com.br",
-   "date": "2026-11-26T08:00:00+00:00",
-   "summary": "",
-   "id": "c73eb21f5da8ae",
-   "topic": "imoveis"
-  },
-  {
-   "title": "Bancos não confirmam aperto no crédito imobiliário e esperam estabilidade até o fim de 2026",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNa1Y1SVAyUjU3REk2bU5DZERUMzlGYVd2Q0syOVNVejlEbjE1dWI5djdkelA4OEpwVHBBNGM5d3NiQWN4SEszMkFPX1R3VXFoYTZVRkF1S2dpbnVwbkNub1lNQ2NVc29WakNvTVljOEdEeFVobjBqcnZCaS1oRW5kZDF3RWRkNDhNbjczWmNMSHp0QnlI?oc=5",
-   "source": "portas.com.br",
-   "date": "2026-11-26T08:00:00+00:00",
-   "summary": "",
-   "id": "070362c5885a43",
-   "topic": "imoveis"
-  },
-  {
-   "title": "Órgão regulador do Reino Unido identifica erros no cálculo da indenização por financiamento de veículos em meio a uma disputa judicial",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAzNktwUFlLdkJvdWZicVRsV2JVZWVNcVUxa0tlX2liVXpmSE5QNEgtdEw4RHplRHlrYTNoVmYzMXVDdTg4Y3ZsWC1id0Vza1hQLUFfakhsdXAyN3Nhbk92emIyM0d0X3RDaTJzcG81UXI5VkdhTkdz?oc=5",
-   "source": "TradingView",
-   "date": "2026-11-26T07:35:00+00:00",
-   "summary": "",
-   "id": "00ef2be85951d0",
-   "topic": "veiculos"
-  },
-  {
-   "title": "Alienação fiduciária, doença grave e leilão: Dra. Tatiane Garcia revela como salvar o imóvel",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQM0ZfVlBXV3FPVXI3QVdscmFQY3Buai0yMkhra25PcU1XbkhDekltY3RiNy1hWEtNZUFsY2ZQZk0ybUhWMDVrMnJFVE9YbnpJQnpvb3RwX0Flekp5QTRsZ1lNV28xOTNhaE1SMVNhVnpzT2pnd1VuelFSQW5sd1JMbGlkVVJnYnEwVFNFVzFR?oc=5",
-   "source": "SB24HORAS",
-   "date": "2026-11-25T19:53:00+00:00",
-   "summary": "",
-   "id": "85522266edbbff",
-   "topic": "imoveis"
-  },
-  {
-   "title": "Justiça ordena busca e apreensão de veículo de produtora ligada a filme sobre Bolsonaro",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxObnBSZW5meXZyQUM4Y1pBZ2o1Z1p2Qi1rclotUGdLUVFIeFd3ODB4N2txZ0lrVXV5bVRpWmVIV3A1R1NJS0kzbXZYbUZ2c0JwRi15dTRqdjVJaHBqUjIweGtWVVNhTE1jZDVlVjluV0s5dmtiZkpoeXhITk1qb2x0alE2NkFvcGIyRk15YlNLNTZqR1l1Tk5XVEVSbTltMzh4UVEwdG5JeVdXQkxIRU5yc29ka09ReWlvUmM5Z2IyN3pqYlRUT21ibHJ3c1NKQQ?oc=5",
-   "source": "Plantão Brasil",
-   "date": "2026-11-25T19:24:53+00:00",
-   "summary": "",
-   "id": "ae9878fc167d35",
-   "topic": "veiculos"
-  },
-  {
-   "title": "Alienação fiduciária, doença e leilão extrajudicial: Dra Tatiane Garcia explica como proteger o patrimônio familiar",
-   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPOWJSMFJSbnBoeFJRdWpXTTdlbmd2bWUtN2JmV2ZvVXFmR3J5S1dxTmhUTlFLZ2E4SVZaZGt1aVhNVlNnYm92UUZ4cnV0X1BwazNub2t6dmJCa2Z6WjUzVTlDemRkNmdHMW5FMGROYVJPOVRVT0taTlN5VHpXcDVOeWpVWVJZR2RjcGs4NFRhQXdMdGNpblFjNVBrU2pXNl9majJGZnowaVo4NzNJcUxsU3lLdnR5M3JpMVVzb1NCVGtrSU9xbkprMVRNYmRTbFJaMThnWTYyVzVfZTVfMERVVTJhdmVZeXhNTno5TE5VWlZldDJacDBfamhGQlI3d0R3WkRGVFJwYzZQQQ?oc=5",
-   "source": "Jornal de Brasília",
-   "date": "2026-11-25T19:21:05+00:00",
-   "summary": "",
-   "id": "7b9eb829ac9263",
-   "topic": "garantias"
-  },
-  {
-   "title": "Financiamento de carros elétricos dispara 142% no Brasil e derruba preço de usados",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRmQyTTNJUUE3blNna3NxTzFhMVVZNU1zbWpjRWZ0ZElybkNNZjRzeDhOTmhNMDBLcHZHVXJmcWNjYmdPYlo4aEczLUdYSFowNEVmOXhySnVVRjFiTlVJRkFMajdQV3N5WEdzelRFWG5LQWNjSDhxeTZMQU1mV3FXcWZoYTFSdXZoUjBLeGFWOUxDbWprbGNlWWRSalBUV1VXN1YxVDhnU0QyRGN1dXlnYUVnVmlZM2RqVE1BZXlDSzNNZDVNZUhJ?oc=5",
-   "source": "O Tempo",
-   "date": "2026-11-25T17:52:37+00:00",
-   "summary": "",
-   "id": "6a9458e915a855",
-   "topic": "veiculos"
   }
  ],
  "normas": [
@@ -3142,16 +3142,8 @@
    "label": "CDI anualizado",
    "value": "13,65",
    "unit": "% a.a.",
-   "date": "24/12/2026",
+   "date": "28/12/2026",
    "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/telaCvsSelecionarSeries.paint?serie=4389"
-  },
-  {
-   "id": "sgs-226",
-   "label": "TR (diária)",
-   "value": "0,1392",
-   "unit": "% a.m.",
-   "date": "24/12/2026",
-   "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/telaCvsSelecionarSeries.paint?serie=226"
   },
   {
    "id": "sgs-20749",
