@@ -1,16 +1,34 @@
 {
- "updatedAt": "2026-12-28T19:57:46.842977+00:00",
- "checkedAt": "2026-12-28T19:57:46.842977+00:00",
+ "updatedAt": "2026-12-29T03:36:56.230378+00:00",
+ "checkedAt": "2026-12-29T03:36:56.230378+00:00",
  "fontes": {
-  "Google Notícias": "ok (+71)",
+  "Google Notícias": "ok (+70)",
   "Banco Central": "ok (+0)",
-  "Diário Oficial": "ok (+1)",
+  "Diário Oficial": "ok (+0)",
   "Câmara": "ok (+0)",
   "Senado": "erro: https://legis.senado.leg.br/dadosabertos/materia/pesquisa/lista?palavraChave=financiamento… -> HTTP Error 400: Bad Request (+0)",
   "Atos na imprensa": "ok (+0)",
   "Banco Central SGS": "ok (6)"
  },
  "news": [
+  {
+   "title": "Mônica Bergamo: Cartórios de SP passam oferecer ajuda para comparar juros de financiamento imobiliário",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQZ2RjMVVnYXdRRGFTVUZCNGtUV295UkdsR0pOVmllVWluZVFZMV81NVB5bC1FZEdrZ3VWS3NpYlExUmkwUVdhSFBrN2VmWUtxN05iNXJLUWRqRUFkVG1zaGhkVWZzc1VndHhMbXE2ZnVrQ3hrREppTEozajZjUEowZUdvM3FySmR5ZzZ2MEdBM2V3U2tnVENaYmFZRVhHMS0yYlpFQXJMUmVvcUhoMk82RFd5eDhyZ0JCYVd2UXQ0aVQ5MzFZTm5Cc1JKRmdOclpnd3NZaDBjd0M4SXBMSVZGWm9ZbXNISXc?oc=5",
+   "source": "Folha de S.Paulo",
+   "date": "2026-12-28T23:00:00+00:00",
+   "summary": "",
+   "id": "d68042aaee2356",
+   "topic": "imoveis"
+  },
+  {
+   "title": "Financiamento de veículos eletrificados cresce 140% no Brasil até outubro",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQ2J6QWNfWGNuRHFTa1JNUExKWUlJSUhYbFRMS1Q0NUVQbGhmYlhLSFRSOXVmaGZzbk5zRVIzbzBrVnZHaG8zSnNlbE4yV1I5SVpVRFI3TUJ3WmQ4NHdwOWM0dVAzRXZKSS0yUWtla3ZkaG04SGw0QTNkb0txLVVWYlVZUjNEWlJaN2kxX050Rm9wc3RmRkFGZg?oc=5",
+   "source": "Traders Union",
+   "date": "2026-12-28T20:21:58+00:00",
+   "summary": "",
+   "id": "dd6480cf3991a3",
+   "topic": "veiculos"
+  },
   {
    "title": "Detran-MS revê regras e volta a exigir vistoria para inclusão e retirada de gravame",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5lMWFkMkdkdzI3ellKUWNRU3Jmb0JQUXAtN2JwYTJLV0JmZ2tvc2UtdTA4X1VPY3BpTnZMWlQwQktRaWdZV255RWZtcjRoQjBPMWhvOGR3bWEzZDY5NHh4X1RjS3lXYzQ?oc=5",
@@ -28,15 +46,6 @@
    "summary": "",
    "id": "352adb1e2b6aef",
    "topic": "imoveis"
-  },
-  {
-   "title": "Financiamento de veículos cresce 10,3% no Ceará",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNR3AtUzRYRXd2YVFKaElkRFlUemtuMEd5dVVNbTU5ZUVVQ1BHV0RDOWJOMm44NjlTSlZnc3pLbTlxYUp3dG5pWUtWc0t4dVVZVWNKUVEzUHFuM3RZUk9leXNCQ1hVVm9HTUlhbG9kOEhVVG5acTlLZ0NOYkJTR1JuUWw1LVdKOE1kMm01Z0tPUkM4VHp4eURXc1FNZVVkbURPUF9oMTB3?oc=5",
-   "source": "O Otimista",
-   "date": "2026-12-28T12:02:04+00:00",
-   "summary": "",
-   "id": "81ba7361874a7e",
-   "topic": "veiculos"
   },
   {
    "title": "Crédito imobiliário: mudança prevista para 2027 entra em revisão",
@@ -180,6 +189,15 @@
    "date": "2026-12-23T17:52:25+00:00",
    "summary": "",
    "id": "e9273b6591a26c",
+   "topic": "veiculos"
+  },
+  {
+   "title": "Financiamento de veículos cresce 8,1% em Minas Gerais em 2026",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSU9lOW9GZXRIazU1d1h1SmNHQ2VfNHZkY1lfTnVFNVBoWmJIRkFEVGVTMFVtSzV1cVVwTE9wX1VnZi1hV0dkZjJDdFpiQ3VTb0xnbGNRemlocEhyWnYyY2tuSklWRVBONkp5aXVRa2dtV0ZkQUljd1FEREhlRWVRVldQellSaGpPZkhmY2RuVHYtVFl2RE5ERjNlbWdLMXB1ZDZJbTkzd3FHblMyV1FSVkVR?oc=5",
+   "source": "Vrum",
+   "date": "2026-12-23T16:11:00+00:00",
+   "summary": "",
+   "id": "6643d6931312cc",
    "topic": "veiculos"
   },
   {
@@ -1972,24 +1990,6 @@
    "summary": "",
    "id": "6a9458e915a855",
    "topic": "veiculos"
-  },
-  {
-   "title": "Consórcio de veículos movimenta R$ 115,81 bilhões em 2026",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUmwyMC04Y0Rha05MaHQtMUVSU1pweGI1XzNydDlGR2d0U3dsei0zeE9JVV9fY2ZxVDB5aDZEckRvUjMwV1M0UUJVOGI5dHR0a2JlVWVuS1RSTVhNamVKbW5XVURPLVR1YjhKYWpsdUtKTU9EdzhiV2x0TWFiSzM0TU9zMEtfR0xhS2RfYkhsM3BpQlVXZkg5VU9R?oc=5",
-   "source": "Mecânica Online",
-   "date": "2026-11-25T17:18:00+00:00",
-   "summary": "",
-   "id": "c8ec5868fea9b7",
-   "topic": "veiculos"
-  },
-  {
-   "title": "Itaú entra no Minha Casa, Minha Vida para rendas de até R$ 12 mil; veja o impacto e quem tem direito",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxObDBqaEcwWHN0YnRJRHFNcjZFRmdEdkQ2c0NOOThINnlvcTVmVnNibk5hNVI2UzV1YnBqU0xUSDFsd1F0VjhxSkl3dXg1LVRkNENQcVN6dnhlOElpUmJyRlI0MFpmQlVZc3pMZVVXSVV2X1p4WFRmY1NncW1hSTZldlM3ZllSX3FlOVBOYXNWZkRrZnRqYW1uMzZ1VTBzdThZVDdnSlA0NFMtUXVNSHh3dlk2a2d4cDhvaE9ObE9FV1R2YWZycWs0LVpjalY1aTQ?oc=5",
-   "source": "NSC Total",
-   "date": "2026-11-25T17:11:23+00:00",
-   "summary": "",
-   "id": "fad8e8e8e58d51",
-   "topic": "imoveis"
   }
  ],
  "normas": [
