@@ -1,16 +1,34 @@
 {
- "updatedAt": "2026-12-30T16:56:32.383220+00:00",
- "checkedAt": "2026-12-30T16:56:32.383220+00:00",
+ "updatedAt": "2026-12-30T23:30:45.048133+00:00",
+ "checkedAt": "2026-12-30T23:30:45.048133+00:00",
  "fontes": {
-  "Google Notícias": "ok (+66)",
+  "Google Notícias": "ok (+64)",
   "Banco Central": "ok (+0)",
-  "Diário Oficial": "ok (+1)",
+  "Diário Oficial": "ok (+0)",
   "Câmara": "ok (+0)",
   "Senado": "ok (+0)",
   "Atos na imprensa": "ok (+0)",
-  "Banco Central SGS": "erro: https://api.bcb.gov.br/dados/serie/bcdata.sgs.226/dados/ultimos/1?formato=json… -> HTTP Error 304: Not Modified"
+  "Banco Central SGS": "ok (6)"
  },
  "news": [
+  {
+   "title": "Cartórios do Grande ABC ampliam apoio ao crédito imobiliário em meio a juros altos",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTUpuNm5IaW9fWFIwVWMtejZTRFBKRGp6MzktOER3RXF6X1F3UlFwU0d4dGVDalotSllGZS0wM1VhaDJIUDB5TzNRdTRDV1hMMHJDSmtnLVdnWmtIdkluMzBYM0NtdlY2MkZ3WVk0YjBSdzFJM0hTTEJ4dk5sczVtN1dJLVUwMm1peGxxRlNlcVdkaTBkMll4enhCM21abjhieXdGdVRFbWRPanFZQXN4UkVGZkdBeXkxUWpDbElHRDg?oc=5",
+   "source": "Diário do Grande ABC",
+   "date": "2026-12-30T19:00:00+00:00",
+   "summary": "",
+   "id": "7ff6a718a6f985",
+   "topic": "imoveis"
+  },
+  {
+   "title": "LCI e LCA passam a pagar IR de 5% em 2027; veja o que muda",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMVA4b3Y0bEo3bWdSTmR5QWxQNEx0ZWdFNlNBSUpUVjFTWWlFX1hNbjdvOEhwV2xRX1c3N21KdnlwZkNTajV0d2JPUUQwVUVERVVMUjdtdjlNenZvbUhQZ0NwcFRSbU0ya2xYUFlQY25hVXMwU09Ld1dCamZMUzRNajI5UUloRHNwclROcThLMjlIZlVOdnJIdHlWOTl6MkltbE9oUkJtSDRNMFlfam1QcXln?oc=5",
+   "source": "Agência Brasil",
+   "date": "2026-12-30T11:06:00+00:00",
+   "summary": "",
+   "id": "beb00e9da5473b",
+   "topic": "imoveis"
+  },
   {
    "title": "Motorista paga a última parcela do carro usado, combina a venda e esbarra no prazo que o banco tem para avisar o Detran",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBscHlyQ1p4dmlrUlZUSmhDT1p2anV3X3VjWmtJT2dfbnpTelBuTWRGVUoxNE1xMkVYN3BPSEhsdndZWnFoNmJNeXA0VDk1Nmk4TGFwOTdvelJKOHNJeXVFemw3dy1BMXNS?oc=5",
@@ -657,6 +675,15 @@
    "date": "2026-12-18T08:00:00+00:00",
    "summary": "",
    "id": "db7c886eed1221",
+   "topic": "imoveis"
+  },
+  {
+   "title": "Novo crédito imobiliário 2025: entenda como vai funcionar",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBsQXo1QUEwVGpYd0F5ckczdHFKWHZRakExN3NQZXRUYnp1aWZjRHhjelQtczM1Ym9iZ3VDSzFCV2ppOVhiU1R5VzVxSTlkV19iNE15c0N6SGNmdy03c3pneTZDOEVBR0Y2Z1JQS2JaanZaZw?oc=5",
+   "source": "Serasa",
+   "date": "2026-12-18T08:00:00+00:00",
+   "summary": "",
+   "id": "71b5c75e4bde15",
    "topic": "imoveis"
   },
   {
@@ -1963,33 +1990,6 @@
    "summary": "",
    "id": "0a5a8dfefd68e4",
    "topic": "imoveis"
-  },
-  {
-   "title": "A Caixa que se cuide: Bradesco (BBDC4) e Santander (SANB11) avaliam entrar na disputa pelo Minha Casa Minha Vida",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNaFc4U3hWVVFfQ2M5a0ZUTl9SR1U2T04xVU9td0NVMUVsaXd0SFVHeGZOZVlmeTRtaVRrZEgwN2p1RFhQWWtHdTRieU9WcDd3NktqZGJ0T1BQREl1Nm9VMjBFRlFyR3pHVHZfb3gzZGRUZ1BjbXB6czVxZUwxOFNCb1ZubDktNnJ5TTFzUE1rM2tYQ0NnNHkwRkIwbXRBczlnUkwwaW1JRkR5VnVUSkVQVGRMMmRIODNSTnl6V1d3MXFWbnBRcE1SQjV3?oc=5",
-   "source": "Seu Dinheiro",
-   "date": "2026-11-26T19:41:25+00:00",
-   "summary": "",
-   "id": "24b58373e75088",
-   "topic": "imoveis"
-  },
-  {
-   "title": "Financiamento imobiliário mais caro: veja quando dá para desistir da compra",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZ1JxN214UkZ4ZnhXSHZwdkN4UkV2c3VYYmVKNXczSS1YM2NENnBGOG9zSnlXUUFIb1NaWG8zWmozV1JNMXdzMDNyakJvNE12YjZrNDV2dVRvUlZhWDJyRS1OUHVsVkdwVWVaN2xTcFhraExWaFdTUlpWSWVVNHN2bmFSNDlib2ZqdDktRWd0NkNtQlN1U25mdXNVUndOM2RsQTA1a1ZlMEc4T3RveGxnZVEtN1E0UQ?oc=5",
-   "source": "Revista Ana Maria",
-   "date": "2026-11-26T19:30:07+00:00",
-   "summary": "",
-   "id": "7578a3542e6cb7",
-   "topic": "imoveis"
-  },
-  {
-   "title": "Redução de recursos da poupança abre espaço para fundo imobiliário acessar praças premium, diz XP Asset",
-   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQTjk2d0M3V1pDQ2FFX0NzeFNzeUJSdnRBeXJtWnZMTGlYS0xsMzdXYlRvWi1OUlhyVmFkMzlaVVNNWmVPUy1oaDVpZnZFVEFJbWZQcDdXeHBQbUJiYjh3ZHVtMEpCaVB1bFpqZFNMLXU3bHJnc2RCTnlUNWJKcmJ6ZjJ4aEx6Uk8taG52cWZQRjhDQ0pxek5PNHJvRTBSakF3dW1yUWVXOUlDV1VuMnB4Z2xmeExmTTEydnc0Smlra1pHeEtlUXoxTTd3czI4YVVqQm1FOFM5OE9TdDlkYmRVc2hJZnJOLWlxRFHSAfgBQVVfeXFMTWdXOHAwQlVhWUh4eXVUYzY2a3ZMQXVwY2JsQzE1Tms3aE84d01iWlZXX1FVODM4dThzcXFFVVRWYXJ5cjlqR2pVdExqcEZaaXM3cWp5XzNONEJhTEttcGwtdFhpemNrOWlldTVxZDZPelMyNGJMYk5TVF9kcHFTaGhaaEFwTEFySWdqU3V4bS1iQWRqbzV3VHlYOFpsMWtmQ2VaXzNGZUlaZGktam1kRDVqeFRGRUdmamRGVk9iampNa0poR3dpNllBWDRDMWhpaWhuanVRNHdkMUdrcHZxb2JqUDNuMEpLWmN3aXBDak1BV3VGUC1RdHA?oc=5",
-   "source": "Valor Econômico",
-   "date": "2026-11-26T19:28:16+00:00",
-   "summary": "",
-   "id": "05aad4ca260c69",
-   "topic": "imoveis"
   }
  ],
  "normas": [
@@ -3156,6 +3156,14 @@
    "unit": "% a.a.",
    "date": "29/12/2026",
    "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/telaCvsSelecionarSeries.paint?serie=4389"
+  },
+  {
+   "id": "sgs-226",
+   "label": "TR (diária)",
+   "value": "0,1707",
+   "unit": "% a.m.",
+   "date": "29/12/2026",
+   "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/telaCvsSelecionarSeries.paint?serie=226"
   },
   {
    "id": "sgs-20749",
