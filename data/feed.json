@@ -1,16 +1,34 @@
 {
- "updatedAt": "2026-12-29T23:27:21.808162+00:00",
- "checkedAt": "2026-12-29T23:27:21.808162+00:00",
+ "updatedAt": "2026-12-30T16:56:32.383220+00:00",
+ "checkedAt": "2026-12-30T16:56:32.383220+00:00",
  "fontes": {
   "Google Notícias": "ok (+66)",
   "Banco Central": "ok (+0)",
-  "Diário Oficial": "ok (+0)",
+  "Diário Oficial": "ok (+1)",
   "Câmara": "ok (+0)",
   "Senado": "ok (+0)",
   "Atos na imprensa": "ok (+0)",
-  "Banco Central SGS": "ok (6)"
+  "Banco Central SGS": "erro: https://api.bcb.gov.br/dados/serie/bcdata.sgs.226/dados/ultimos/1?formato=json… -> HTTP Error 304: Not Modified"
  },
  "news": [
+  {
+   "title": "Motorista paga a última parcela do carro usado, combina a venda e esbarra no prazo que o banco tem para avisar o Detran",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBscHlyQ1p4dmlrUlZUSmhDT1p2anV3X3VjWmtJT2dfbnpTelBuTWRGVUoxNE1xMkVYN3BPSEhsdndZWnFoNmJNeXA0VDk1Nmk4TGFwOTdvelJKOHNJeXVFemw3dy1BMXNS?oc=5",
+   "source": "Crusoé",
+   "date": "2026-12-29T23:22:00+00:00",
+   "summary": "",
+   "id": "5ce9478de03349",
+   "topic": "veiculos"
+  },
+  {
+   "title": "Alienação fiduciária no agro: o risco de perder a fazenda e como a Justiça pode proteger o produtor rural",
+   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPbnBnUG4zZ1VuX1RWbFFlMzhFNG16bm4zajNYRlBZUXd4b21mYmoxOWtwTGJlaHFwcU1xTXNWTVpCNThZSkRSdzVLem56OWd5NTV0YlBZdC11X1Z1TmozMzk4QUNYSmRPRFNCdHpLOVRpNzNINklGMkk2TkxfMHBfa0w5Ni1xWGxuZUdTTm1IaDkzNnpQNlZvLVRiMWkwVjF5VVZQQl9oOVQ5cnZiTno5WnlnRGRuQU9JakF6THJXc2ZsRThDcVdjU1RTTlpQM3B0aWhkSURyanNnUDJhX1NqcjVCejhzdy1ZbTNRWFg3ZDlOdG52YV82UHNvYU1QYkc5VHd1WmlCU1QyVy0zUkxoOW9oRVbSAaMCQVVfeXFMT29jaG5pSzk2MGZOdUxzMmZELWE2S3J6RWJ2QTVkb3FDRThMakNDSjg3Mk1Ycm85RU5kUTZpcVBieUxMbjRXOHRTSmhpVkV6WWxYV3ZJQ19MYi05ZTZXVHNveEFyX1dzTThEeGJPaVI4VU9mUE1tWDEtZkxpODJhTno5Z1YxTjlsZnJudGlpR1FVUndpdmpRem1UbDBIbHlPV2JZTFhhN0tfY0FGdnB6Yl9sQ0lmZ3lNRHQxLXFDc2NEMUFUMVdLX19PalNmRmVISkpieTZCNWNJWmpXcGRIaFZBMWtMODFBUU8yOFoxSExJbkRsS2dxTTVhMjNzbnpUb1RSY3RVdzZHV1Y5T1BOeUwzRlRnNV8zVkpMREZEMHFhN1dR?oc=5",
+   "source": "Globo Rural",
+   "date": "2026-12-29T19:57:34+00:00",
+   "summary": "",
+   "id": "8b4323d95c9529",
+   "topic": "garantias"
+  },
   {
    "title": "Financiamento de veículos em 2027: juros e inadimplência",
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOOUpnd2U2Z09aYlhsdC1feWRMbnd3Wkp6dnZ0ZDRhbG92dEFERm1nV3g2YzNTSWpaWF9uTWVSclFuM1dLTTZIT1dUOEo1LWZ4THkzMUlyOGwzZWNsQnczUm5pYXZCcnBYTXlCQXc3ZVNTQ0M4VUtWOVE1VjFZcHZvWFZnVWs5U1RoMXY0?oc=5",
@@ -27,6 +45,15 @@
    "date": "2026-12-29T15:33:45+00:00",
    "summary": "",
    "id": "623db2301c7e19",
+   "topic": "imoveis"
+  },
+  {
+   "title": "Financiamento imobiliário cresce 19,6% em MG",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNN2dUUkxvZW56YTZwRFJDN3ZMREtqdHcyc2JEbms5V2VhX2k3Q01Cb093TXM1bUZQYzNlcVFfTzVkOFRuLWtOMGZwOE05WV9rVk9yempIZjlDSloxZTlsUmZOVzh6OXM5UnZfZ2U5VHJIeS1lSExGUWhMWVUwWUdkWGNn?oc=5",
+   "source": "n3news.com.br",
+   "date": "2026-12-29T14:24:00+00:00",
+   "summary": "",
+   "id": "bf0bb2c7c95c88",
    "topic": "imoveis"
   },
   {
@@ -162,6 +189,15 @@
    "date": "2026-12-26T05:50:00+00:00",
    "summary": "",
    "id": "efa4a75c7910c4",
+   "topic": "imoveis"
+  },
+  {
+   "title": "Financiamento imobiliário em 2027: quando comprar e como reduzir o custo dos juros",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbGZrdk11RnBzWGZacE1pNmdzeHdhbGpkQ25HYmlOM2l5ektvUWNQNXZ6eU1VejVfaWZ6a0ttV2UyTDMxcUVuZkJpbFY1WV9ocTlDN1VHYlJwN1lnQ0kwRXk4a1llcVg3UTRNU0pyZ01LVkd5WWkydC0tTF9QdnhaN0h4VVlaZXVCOWMtZEtBQnJuSm9MeXhaY2ZhdGpDQQ?oc=5",
+   "source": "Diário do Centro do Mundo",
+   "date": "2026-12-25T17:35:00+00:00",
+   "summary": "",
+   "id": "db9524bd824fc5",
    "topic": "imoveis"
   },
   {
@@ -1137,6 +1173,15 @@
    "topic": "imoveis"
   },
   {
+   "title": "Ajuste fiscal: cobrança de IOF sobre LCI pode encarecer crédito e reduzir acesso à moradia, diz Abrainc",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOHRseUx2cXJsUFIyUWRJamFWMUd1SUdLVTJPZ3g4dkxVelJDbXZmUGdGTk9ib0llZ2pGeC1pdEtvZTJwcXY1V1NOTjhqWGtuQXJWZFkzZUpSSndjWTJYZXRyYjR2UVdEMkQ2eDFnNDJHTGVqR3BIVTJWTllTX3o0YzR5bVRGdFpFeVE4N3NILUtJSmRQeGh2TGZGelFGQmZHMVlNa3dUNmNtV0Rtd3RyNA?oc=5",
+   "source": "portas.com.br",
+   "date": "2026-12-10T08:00:00+00:00",
+   "summary": "",
+   "id": "a20c5ee59fb5fb",
+   "topic": "imoveis"
+  },
+  {
    "title": "A Ford Vietnam lança a Ford Finance, oferecendo taxas de juros para financiamento de veículos a partir de 6,9% ao ano.",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeVFyX2ZLUmZ5dTZNNFkzM3FHWHE4RmZmZEcyOERFMmY1bXFlaFc5UFlQcW5zbHN0aFRHR2xhOElYNEplTTlFWTl0SUxSeXY0MDR1YnNlR05PamlPYWExdHk0cWtic2R0cEVvN21WX1gySUx5Zm5md3pkdW82VE0xaU8wZTlzZWhRWEJrZ2d4U3d0eUM4?oc=5",
    "source": "Vietnam.vn",
@@ -1945,54 +1990,21 @@
    "summary": "",
    "id": "05aad4ca260c69",
    "topic": "imoveis"
-  },
-  {
-   "title": "Trillia amplia segmentação de campanhas de Black Friday com IA e dados da B3",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObE4wYkhKQjlhV3p3MG1tYzFpd3hjNEVjdWFIZUZ3Z1cydHZzLXd0QnhwemdBTjB1aVd1UnpVempMR29JZVVYRG9hNzZEUDNBdzh1c0Nub3ZlRVZJWlRoNXVTYTl1U00weDFBRW9vOWZFVktTdHkzT3dmRUFoUHNYazNvdkxPYnhYeDRTX1A0Xy1hbVRLWWpnWVpfNEc?oc=5",
-   "source": "Traders Union",
-   "date": "2026-11-26T18:21:51+00:00",
-   "summary": "",
-   "id": "306d7135410cb8",
-   "topic": "trillia"
-  },
-  {
-   "title": "Financiamento de carros elétricos e híbridos mais que dobra em 2026",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1INWJtSzJTWnRqZUlkWlJfOVh5Uko3bEV4ODNiOEJnMEdvcG9BZ2cwTThfTy1sWmszMXJfdThVNk9VUU1DM0NxZll5aXZldDNPN285cENmRnN1cjE4b2RxV2JFTFl6LXVpWTVPS1Z0UEFBZHM?oc=5",
-   "source": "Canal VE",
-   "date": "2026-11-26T18:19:58+00:00",
-   "summary": "",
-   "id": "5ab31efb83717d",
-   "topic": "veiculos"
-  },
-  {
-   "title": "Crédito para financiamento de veículos pode triplicar e alcançar R$ 1,5 trilhão, aponta estudo",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNT0w4bDBmek1acld1NjM3Sjl0TlJ6UnVZYndrOXNWM2dPRmpKQ0dVektELTV5bkFZUWlGSnZWQ1pKZ3NYbWZfQnlsLUdZbVNYLThHdXA5anVfcFdGNzJRQ3o4aUxfbGVvS21vV1hOaG1LeTl0ZC12NUJqdDV5UXBrYmp2Q3JsZEpDMjl5MUNIbExIQXpUMjJaQ01jd2JiSk1XeTJCYjBUVnpjeXJQb2JBVXBYSWsxaTRTblJxblN1YnBqRXhpTUg1NQ?oc=5",
-   "source": "Gazeta de São Paulo",
-   "date": "2026-11-26T17:05:18+00:00",
-   "summary": "",
-   "id": "98d84b0dcd4854",
-   "topic": "veiculos"
-  },
-  {
-   "title": "Rádio Decidendi discute IPTU em imóvel com alienação fiduciária",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQ3BpUFk4WWpOZWlsRWpIQXpya01NUV9VamVMVDEzX2ZaSXh5OVhaRHZKSmRJUnFEakJCTnBHUHp3ZkltQlREcjVjS0I1bDlrLTZPNmUzamFVZUFZMWRWb3E0WWVWaGJLenloVUJTQ3dvb0VxWUdCdjYtYU1ZM0dCMlYyVHlmNVRIT0NLYzlZWnd0dTBrb2lRQTVrZzZ6WkoxYzNn?oc=5",
-   "source": "Grupo Portal de Notícias",
-   "date": "2026-11-26T15:12:33+00:00",
-   "summary": "",
-   "id": "63822a8cefa540",
-   "topic": "imoveis"
-  },
-  {
-   "title": "Financiamento de veículos elétricos e híbridos mais que dobra até outubro, aponta Trillia",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZUFQcVZFcmRPZVlLNmsycHExeW9iLUp0Vk9oY3FWcFc5QUdicFZwYWFSQnZILVZGcGloaDZIZEZTMHZWUEtYSUg1dm5iUUxSSkREdWl0b3YwMFhoTWdEd25oaTVxT29jTjdTb1k4cUtXS0JhQk9wNXY2SW0wZG4yZ2RUMmJFSVAyQ2h0U01FYnRXeXljcVJMOA?oc=5",
-   "source": "Rádio Guaíba",
-   "date": "2026-11-26T13:30:00+00:00",
-   "summary": "",
-   "id": "dfd86ca6efb0c6",
-   "topic": "trillia"
   }
  ],
  "normas": [
+  {
+   "kind": "Aviso",
+   "number": "",
+   "title": "EDITAL DE CONVOCAÇÃO",
+   "ementa": "e os empregados em Bancos Comerciais, Bancos de Investimentos, Financeiras, Cadernetas de Poupança, Crédito ... Imobiliário e Cooperativas de Crédito de Amambai, Antônio João, Aral Moreira, Bela Vista, Caracol, Coronel ... pretendida - empregados em Bancos Comerciais, Bancos de Investimentos, Financeiras, Cadernetas de Poupança, Crédito ... Imobiliário e Cooperativas de Crédito.",
+   "date": "2026-12-30",
+   "url": "https://www.in.gov.br/web/dou/-/edital-de-convocacao-753277029",
+   "source": "DOU · Ineditoriais/SINDICATO DOS EMPREGADOS EM ESTABELECIMENTOS BANCÁRIOS DE PONTA POR",
+   "id": "t-09713d02cd1efa",
+   "topic": "imoveis",
+   "firstSeen": "2026-12-30T16:56:32.383220+00:00"
+  },
   {
    "kind": "Edital",
    "number": "",
@@ -3142,16 +3154,8 @@
    "label": "CDI anualizado",
    "value": "13,65",
    "unit": "% a.a.",
-   "date": "28/12/2026",
+   "date": "29/12/2026",
    "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/telaCvsSelecionarSeries.paint?serie=4389"
-  },
-  {
-   "id": "sgs-226",
-   "label": "TR (diária)",
-   "value": "0,1705",
-   "unit": "% a.m.",
-   "date": "28/12/2026",
-   "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/telaCvsSelecionarSeries.paint?serie=226"
   },
   {
    "id": "sgs-20749",
