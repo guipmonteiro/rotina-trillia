@@ -1,16 +1,43 @@
 {
- "updatedAt": "2026-12-30T23:30:45.048133+00:00",
- "checkedAt": "2026-12-30T23:30:45.048133+00:00",
+ "updatedAt": "2026-12-31T17:06:41.904472+00:00",
+ "checkedAt": "2026-12-31T17:06:41.904472+00:00",
  "fontes": {
-  "Google Notícias": "ok (+64)",
+  "Google Notícias": "ok (+70)",
   "Banco Central": "ok (+0)",
-  "Diário Oficial": "ok (+0)",
+  "Diário Oficial": "ok (+7)",
   "Câmara": "ok (+0)",
   "Senado": "ok (+0)",
   "Atos na imprensa": "ok (+0)",
   "Banco Central SGS": "ok (6)"
  },
  "news": [
+  {
+   "title": "E-mail sem confirmação de leitura pode abrir caminho para busca e apreensão do carro",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOa0h5enUwdDFsS181NXpPOUxpZGV4d1E5MUM3R242X2g1c3pXQ1hMOUVST2VpM0FpV2xZb1E2R25nbVFHUmh5a2Y0RGxPT3pFcGJqaERfbUd1YXJUN25LM1VCN29tM2FIRVp5MUlIZjRoZUI1dk1ZZFV4Z2ZSRUpGTUp3WFMwdElTd1RsN1ZzWjdjM3NwTW9uQ2NnZWZveFd2b0JyemY4aC1iSjFfS1RKeWwwVTNQU0VxV3JORzRCYVVONjdOb2Ew?oc=5",
+   "source": "Ultima Hora Online",
+   "date": "2026-12-31T09:56:26+00:00",
+   "summary": "",
+   "id": "32a6a3bc67a4f0",
+   "topic": "veiculos"
+  },
+  {
+   "title": "Governo reduz juros do Minha Casa, Minha Vida para beneficiários",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWTlSaEdINEhUamRYanpkMzRYQThZVEtEVUVkV3pUczNJZnVYel9jSl9GaEtjRzc4c190T2Rqa0pmOGpEMlAxbVYwc01LZGx1QUgyZzJCTkhTTGdTd2hzdkh4WFdEdEpUX3lwWTZoanpraExvMEV0aXhFa1JkZm9qUWxiUS1wTDlPOFN4MUxkX21kOXItdW1DcnlUWGFrZm9pYkpKMjBuRl9uQ0E?oc=5",
+   "source": "Poder360",
+   "date": "2026-12-31T00:01:46+00:00",
+   "summary": "",
+   "id": "a5ecb37e5561e1",
+   "topic": "imoveis"
+  },
+  {
+   "title": "Poupança suada dos brasileiros: governo acaba com isenção em LCI e LCA a partir de 2027",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1TTHRkbFdQbFA0emFQZkN1WDY1YjkyQkltYVdjU01pbFZBWFd1Rm9pbWgtTS1GUi16SkNhcmtIYl9vS3U4bUw4blJMbTEyOEdSM2Ftc3BRQVZlaDlDTWIzdG9wYjE1VnlhMTBFTFU4WC1fQ3JR?oc=5",
+   "source": "pravdapt.com",
+   "date": "2026-12-30T20:07:00+00:00",
+   "summary": "",
+   "id": "5d4ef039566960",
+   "topic": "imoveis"
+  },
   {
    "title": "Cartórios do Grande ABC ampliam apoio ao crédito imobiliário em meio a juros altos",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTUpuNm5IaW9fWFIwVWMtejZTRFBKRGp6MzktOER3RXF6X1F3UlFwU0d4dGVDalotSllGZS0wM1VhaDJIUDB5TzNRdTRDV1hMMHJDSmtnLVdnWmtIdkluMzBYM0NtdlY2MkZ3WVk0YjBSdzFJM0hTTEJ4dk5sczVtN1dJLVUwMm1peGxxRlNlcVdkaTBkMll4enhCM21abjhieXdGdVRFbWRPanFZQXN4UkVGZkdBeXkxUWpDbElHRDg?oc=5",
@@ -64,6 +91,15 @@
    "summary": "",
    "id": "623db2301c7e19",
    "topic": "imoveis"
+  },
+  {
+   "title": "Busca e apreensão de veículo: o que muda quando o carro já foi apreendido",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMGJwMVdPSER2MWFYZzJSOHZPQ29nenF1dWxFdW5xOExzNFBoZUlZNnlxTmZvYXlpV3NpNzM5dWlyam9QZVp3THYxWld0bGhERXhJS2poWmc4LWtlUlVseUNLakh1VTdEZ081dmRrbkpEbzFINEVCWVZzTFBfWWt4Q0dfc2FwSUNEVG5HWGhOV0c4RW1abzl3bjNoTWNmVW53R0gtUHJHLW1rR1JmdGtIVV9iM0otdw?oc=5",
+   "source": "Jornal do Brás",
+   "date": "2026-12-29T14:30:25+00:00",
+   "summary": "",
+   "id": "ee39132df7eb63",
+   "topic": "veiculos"
   },
   {
    "title": "Financiamento imobiliário cresce 19,6% em MG",
@@ -696,15 +732,6 @@
    "topic": "imoveis"
   },
   {
-   "title": "Conselho do FGTS eleva limite e reduz juros do Minha Casa, Minha Vida",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPc2RqM0o4bVFib1lkMWVYQ1QtS21JQ2JiVDhJcjZMX215VVBDUWVuU0NablRBRjNocjhtZW45Y3pyNXAycWhfWkM2TXRoTHRNWlR5cnRhMHlsSlYycjFJTDFZbF90Wi00TWdFemdfeWh3MXllbjM1OG0yTlFuVTZZc05uYXVoeXlld0tGemhUVzgxdlFiUGVyOWJCUVVubGd0akI3NUZMVHlVMm9CdVpmNHo5dGhvekU0VnlwYWF3MENKMVFK?oc=5",
-   "source": "Agência Brasil",
-   "date": "2026-12-17T21:11:00+00:00",
-   "summary": "",
-   "id": "8cbc6bc530e506",
-   "topic": "imoveis"
-  },
-  {
    "title": "CashMe compara tipos de crédito e destaca garantia de imóvel",
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdkFMWnR1M3ZjMlhtUThLN3ZUb1NUdGV1MVdidkFJZ2dCRjU0dlRYcmFuTGhxREZXc244WHVFV05jRF85ODI4RV9FeUpOYk5HV1IzYmdIZGRVcEZRdGJodVFwejFuVmF1TjBYem1lN1JyUmpLdXlLTFJwUERzbDhJRHZZUHBLb1lFbDRDSms3UFNRWmtjZzhNYS1OanFua1U0WHFqVTRLQ1c3Q25PaUxRZHZDWG9NMDV0Rm44dTB1SHgzdHdnaTln0gHWAUFVX3lxTE01T3lOb2N1ZUtKS215UmRnNDhjbndLT25DcFhLMmJXdnhWM1VNeTQ0ZUlrSkRRMlRZQWV6ajlqZmstZjI4d2dJLTJyS2JSbWlmZ3hTaFA2TDg3QmYxRWVrcG9EU0c0TmJMemZTUEV4MlFkSUQ0by1xM2d6TGFIQWhDMlNaOGxPZFNKdHRCcTBoNWs1Ym1HdXFrdmxvZ3dMajQ0X3o4MWVZaXVJbTdReUV3TFVZMnJKV3VhVmdJMUxGbEZGMkJicTVOd19ma3g1RWptZURpX2c?oc=5",
    "source": "Valor Econômico",
@@ -766,6 +793,15 @@
    "summary": "",
    "id": "c643a70bd87f6b",
    "topic": "credito"
+  },
+  {
+   "title": "Conselho do FGTS reduz juros do Minha Casa, Minha Vida e aumenta teto de valor para imóveis",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPYzl2R0EyRDR5N3pMZ01Gd21UeGJYZGNYYUs3QTV2TmVINzk4cFFCcDFELUVSSWxOREpPU21RUkRRNmhQMFhlcmxRN3ZhakdxajFDZzkwTmZ0aHNuMFAxUEd6blUxM01RVE10RHZ0YUNBVkdtMnp5ZXU4Y2hoRURrV1NoOFlEMnRHSzdDMU5ZT0lMZm01SWtUVEFRa2F1U0hjRW9HOXVyQkRvWFlZdWlrNkdwQkVBQkw1UHMwV0xXZE1JVGFSNkZCb2c2aUFFVmRfZDJaWGVKM2ozUUhlLXfSAewBQVVfeXFMTmNuNDJCZU9iSDZ6WWpnWkk4NFZheUtubDJzblhnSHZJOFdVOE5XemRKamtsei12TDI4LXliTFpCOWp6SnE4Qjl0eU05ckluQ0MwWTgtQ1hZRWxMT1ZDa3NWZXpoTFVkdEROS3EzYmdOaTIzYnhseEpxUW9hZUltVnB3VmFaVDlLeEJITnZzMVV5ODNTY0NfdVdmOERSU1pRR2h2MFVhSG5DMkI3ckVHNG9qcThGdlg0bjVyUnloWXFjeXk4WmROb0JZS0todzdYakVtY1pYTHZfQS1Oc1h4V0RwU043MmFPdzJsVVk?oc=5",
+   "source": "G1",
+   "date": "2026-12-17T08:00:00+00:00",
+   "summary": "",
+   "id": "d3b77405e6efec",
+   "topic": "imoveis"
   },
   {
    "title": "Banco do Brasil vê alienação fiduciária como benéfica ao produtor; Aprosoja-MT se preocupa: \"Risco elevado\"",
@@ -1954,45 +1990,93 @@
    "summary": "",
    "id": "a348aa4d9f5408",
    "topic": "imoveis"
-  },
-  {
-   "title": "Consórcio vendido como financiamento rende indenização de quase R$ 70 mil",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdmFEaEdwTU5selVvdW03ZWhxdS1BZ0c2akpzTjVyeUg4YTZvUlZZcFI4UE9uUFEyX0JPTlVrdGtTLWdJbnp2Nk1NUm05M0JpQ3ptOHRRUFhXTkdwbjlQenpNc2F1V2o4V2ZoR0Jzb3dtXzdCcjV3aTRQc0d0dG5jWTAzTF8yS1FFdDRsRno2cHR4aHFMSG9CM0FTWFlCODFwSVYwOE5URElDRklzNHY4NmlUcFc3U3VCbGtxakVray3SAcYBQVVfeXFMTVVtRjBxLTY0aTFELWpQaW1rR2pDMlAybllkUkxiNVQtQUlrYWJ2NU5nS3BiQkdxUkNDNlUzUHZuZVpYQVRkYjVBWWlTZmVwTGo1bU9pV3dlR0pBanFYbm1OZDVFQmNpZ2NXVkZrcXZLTG9pN2htZkRuU3lMTFI2UlFtOFh4OEhDT1pRdzJsaFJycGpTekJoOUtXZGt1MVR1TXhjZFpiQ3VTZWUwb2ZVUDFCR0oxMVJrUWI4MkJjWDZHZlJGTmhR?oc=5",
-   "source": "Estado de Minas",
-   "date": "2026-11-27T03:00:00+00:00",
-   "summary": "",
-   "id": "fbb760b658739f",
-   "topic": "imoveis"
-  },
-  {
-   "title": "Com menos recursos da poupança, fundos de crédito ampliam o financiamento de empreendimentos imobiliários",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWTd1cTFKQ05HZWtqX2xUWlk1MF9vYkMyY2pNSW1JR2toUGJoSW9qVWhvR1ZtcUx6d0lYSzZXcFIzQnJrdzRRN2kxX1ZpclJsWTJrVEFReHJKYVhMUUV3TjVEbG5RSmpOLUVGOGdvLXR4NEthMlJlOEVHQnZFbnFEdEx4TDJSVkNCS3M1TFFYTlZrVGVndkFyOWRvUFBZRTVCWWVv?oc=5",
-   "source": "A Crítica de Campo Grande",
-   "date": "2026-11-26T22:15:00+00:00",
-   "summary": "",
-   "id": "63f3cff31cbe8c",
-   "topic": "imoveis"
-  },
-  {
-   "title": "Consumidora que adquiriu consórcio achando ser financiamento imobiliário deve ser indenizada",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPbTBXdnl1dmpFZGdrSUw3Y0lWWDdWTGwtalU5S0ctcFRfbWprdklOX01fbzNSdksxcGVzUWo1Q3hzMUlnbFNvclk0aHZNaENBdm9rc2tUVXJJcm55cnduWUpzRk9HR0NUMFhITjNsYmdwU0tVTXlZQnI1SjIyZ0N3am5UaC1SbkJqb28wMXAwMWxaMGRCa0tpbkVOajE5V3k3OHBqak5ySDNZOGZ3NHJoSU5wMFQtY2FDOGEwNGxKZF9DWG01cUtDVVhCQXA3NWFPMXpsb2c3RHk?oc=5",
-   "source": "Portal TJMG",
-   "date": "2026-11-26T21:05:24+00:00",
-   "summary": "",
-   "id": "145fa780436d1f",
-   "topic": "imoveis"
-  },
-  {
-   "title": "Poupança perde força e abre novas oportunidades de investimento no mercado imobiliário",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZVJ3c1lWTGpCYzhNczh5b1M5MWFkZm5DYW5oWlZtLVdHZXZCMDZQZ3MtdUlEQmp1YUtTN2YzUjVrNGFkcWdpcWhFb0lwSEFmdjlvSnE0Y1h5NXF6NW5hdlZDMks4MFlYVnZSZ09nRFBzZl9NZkdpZThwc3ZheHdxMUdpY2pUTm5aRjZTQXo0YzBaVkc0QjZkdkZURV9qWjNVNW9PcmJ1dk5CVExna0hOVk95Yll5dFlTU0J4M0daWEQwOWV2OWkya3FpTlhESWNjQU5qUG12a9IB3AFBVV95cUxNSEVfV1RPengxeXoxYUhnTUJQWVN3RXVLNG1wdFBjeHNaMHhGRlFOTzVSWThvYml4UXRKU3RULVlYU1lzTGlrWkJqSHVXWGJobVI5TU00cExIUlUzVEJ1V0I3WkFHdHlCTkw1ZnBuZGZKOWRPS3V2Mko5OHdKRDFydE9Gdnc3eGVqM093bzI2MDdsZjRmbVMxRjVrUlY4cklLZlBxY2k1ajAxR1dlNWozQ2FRbVZYNDhHOTVzQ1U1ekdSZlRfUjMzeXdXaEo1eDJ3OFE1aGU3UWNERFRr?oc=5",
-   "source": "Estadão",
-   "date": "2026-11-26T21:00:00+00:00",
-   "summary": "",
-   "id": "0a5a8dfefd68e4",
-   "topic": "imoveis"
   }
  ],
  "normas": [
+  {
+   "kind": "Edital",
+   "number": "",
+   "title": "EDITAL AGU Nº 1 - PROCURADOR DO BANCO CENTRAL DO BRASIL, DE 29 DE dezembro DE 2026",
+   "ementa": "Títulos de crédito escriturais: desmaterialização, escrituração, registro, depósito centralizado e ônus e gravames EDITAL AGU Nº 1 - PROCURADOR DO BANCO CENTRAL DO BRASIL, DE 29 DE dezembro DE 2026 CONCURSO PÚBLICO PARA O PROVIMENTO DE VAGAS E A FORMAÇÃO DE CADASTRO DE RESERVA NO CARGO DE PROCURADOR DO BANCO CENTRAL DO BRASIL O ADVOGADO-GERAL ...",
+   "date": "2026-12-31",
+   "url": "https://www.in.gov.br/web/dou/-/edital-agu-n-1-procurador-do-banco-central-do-brasil-de-29-de-dezembro-de-2026-753678058",
+   "source": "DOU · Presidência da República/Advocacia-Geral da União",
+   "id": "t-d6799d7d6816d8",
+   "topic": "veiculos",
+   "firstSeen": "2026-12-31T17:06:41.904472+00:00"
+  },
+  {
+   "kind": "Portaria nº",
+   "number": "20",
+   "title": "PORTARIA Nº 20, DE 21 DE DEZEMBRO DE 2026",
+   "ementa": "Art. 2º Determinar que a aquisição se opere livre e desembaraçada de quaisquer ônus e/ou gravames , inclusivel rural denominado \"Fazenda Paraíso, Pedrão e Baixada da Laranja Parte\", com área de 2.188,0812 hectares, localizado no Município de Caldas Novas - GO, através de compra e venda, para fins de reforma agrária. O SUPERINTENDENTE REGIONAL ...",
+   "date": "2026-12-31",
+   "url": "https://www.in.gov.br/web/dou/-/portaria-n-20-de-21-de-dezembro-de-2026-753661958",
+   "source": "DOU · Ministério do Desenvolvimento Agrário e Agricultura Familiar/Superintendência Re",
+   "id": "n-adb2d30c631383",
+   "topic": "veiculos",
+   "firstSeen": "2026-12-31T17:06:41.904472+00:00"
+  },
+  {
+   "kind": "Edital",
+   "number": "",
+   "title": "EDITAL csagu Nº 1 - PFN, DE 29 DE DEZEMBRO DE 2026",
+   "ementa": "Alienação fiduciária . ... contratos bancários; cartão de crédito; fomento mercantil (factoring); arrendamento mercantil (leasing); alienação ... fiduciária em garantia; seguro empresarial. 7º, inciso I e parágrafo único, da Lei Comp...",
+   "date": "2026-12-31",
+   "url": "https://www.in.gov.br/web/dou/-/edital-csagu-n-1-pfn-de-29-de-dezembro-de-2026-753678301",
+   "source": "DOU · Presidência da República/Advocacia-Geral da União",
+   "id": "t-0c0c0e9542c720",
+   "topic": "garantias",
+   "firstSeen": "2026-12-31T17:06:41.904472+00:00"
+  },
+  {
+   "kind": "Edital",
+   "number": "",
+   "title": "EDITAL Nº 1 - AGU-ENAP, DE 29 DE DEZEMBRO DE 2026",
+   "ementa": "Alienação fiduciária em garantia no Código Civil. ... Alienação fiduciária em garantia no Código Civil. 1 DAS DISPOSIÇÕES PRELIMINARES 1.1 O exame será regido por este edital e executado pelo Centro Brasileiro de Pesquisa em Avaliação e Seleção e de Promoção de Eventos (Cebraspe) e pela ...",
+   "date": "2026-12-31",
+   "url": "https://www.in.gov.br/web/dou/-/edital-n-1-agu-enap-de-29-de-dezembro-de-2026-753678139",
+   "source": "DOU · Presidência da República/Advocacia-Geral da União",
+   "id": "t-ea5936a3260e0d",
+   "topic": "garantias",
+   "firstSeen": "2026-12-31T17:06:41.904472+00:00"
+  },
+  {
+   "kind": "Edital",
+   "number": "",
+   "title": "Edital - DPU/GABDPGF DPGU - Nº 1, DE 30 DE dezembro DE 2026",
+   "ementa": "garantias (art. 853-A do Código Civil). 14.9 Transação e compromisso. 14.10 Arrendamento mercantil e alienação ... fiduciária em garantia de bens móveis. 14.11 Contrato de financiamento estudantil (Lei nº 10.260/2001 ... fiduciária de coisa imóvel (Lei nº 9.514/1997): consolidação da propriedade, purgação da mora e leilão ... fiduciária . 15.4 Programa de Arrendamento Residencial (Lei nº 10.188/20",
+   "date": "2026-12-31",
+   "url": "https://www.in.gov.br/web/dou/-/edital-dpu/gabdpgf-dpgu-n-1-de-30-de-dezembro-de-2026-753620841",
+   "source": "DOU · Defensoria Pública da União/Gabinete da Defensora Pública-Geral Federal",
+   "id": "t-4367797782788c",
+   "topic": "imoveis",
+   "firstSeen": "2026-12-31T17:06:41.904472+00:00"
+  },
+  {
+   "kind": "Resolução",
+   "number": "254",
+   "title": "RESOLUÇÃO Nº 254, DE 30 DE DEZEMBRO DE 2026",
+   "ementa": "executada por ESTALEIRO MAUÁ S.A (CNPJ: 02.926.485/0001-74), EMPRESA BRASILEIRA DE REPAROS NAVAIS S A RENAVE RESOLUÇÃO Nº 254, DE 30 DE DEZEMBRO DE 2026 Aprova, ad referendum, prorrogação de prazo da concessão de prioridade, para fins de empréstimos com recursos do Fundo da Marinha Mercante - FMM. O PRESIDENTE DO CONSELHO DIRETOR DO FUNDO DA M...",
+   "date": "2026-12-30",
+   "url": "https://www.in.gov.br/web/dou/-/resolucao-n-254-de-30-de-dezembro-de-2026-753413152",
+   "source": "DOU · Ministério de Portos e Aeroportos/Conselho Diretor do Fundo da Marinha Mercante",
+   "id": "n-a89328f8c446e3",
+   "topic": "veiculos",
+   "firstSeen": "2026-12-31T17:06:41.904472+00:00"
+  },
+  {
+   "kind": "Circular",
+   "number": "1.137",
+   "title": "CIRCULAR Nº 1.137, DE 24 DE DEZEMBRO DE 2026",
+   "ementa": "contempla o aprimoramento das disposições relativas ao enquadramento de financiamento no âmbito do Sistema ... Financeiro de Habitação (SFH), com a adequação da definição de financiamentos concedidos fora do SFHabitação (SFH), com a...",
+   "date": "2026-12-30",
+   "url": "https://www.in.gov.br/web/dou/-/circular-n-1.137-de-24-de-dezembro-de-2026-753414599",
+   "source": "DOU · Ministério da Fazenda/Caixa Econômica Federal/Diretoria Fundos de Governo",
+   "id": "n-b1950f2aeb9c8c",
+   "topic": "imoveis",
+   "firstSeen": "2026-12-31T17:06:41.904472+00:00"
+  },
   {
    "kind": "Aviso",
    "number": "",
@@ -3154,15 +3238,15 @@
    "label": "CDI anualizado",
    "value": "13,65",
    "unit": "% a.a.",
-   "date": "29/12/2026",
+   "date": "30/12/2026",
    "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/telaCvsSelecionarSeries.paint?serie=4389"
   },
   {
    "id": "sgs-226",
    "label": "TR (diária)",
-   "value": "0,1707",
+   "value": "0,1705",
    "unit": "% a.m.",
-   "date": "29/12/2026",
+   "date": "30/12/2026",
    "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/telaCvsSelecionarSeries.paint?serie=226"
   },
   {
