@@ -1,16 +1,34 @@
 {
- "updatedAt": "2026-12-31T17:06:41.904472+00:00",
- "checkedAt": "2026-12-31T17:06:41.904472+00:00",
+ "updatedAt": "2027-01-01T17:16:46.166290+00:00",
+ "checkedAt": "2027-01-01T17:16:46.166290+00:00",
  "fontes": {
-  "Google Notícias": "ok (+70)",
+  "Google Notícias": "ok (+72)",
   "Banco Central": "ok (+0)",
-  "Diário Oficial": "ok (+7)",
+  "Diário Oficial": "ok (+0)",
   "Câmara": "ok (+0)",
   "Senado": "ok (+0)",
   "Atos na imprensa": "ok (+0)",
-  "Banco Central SGS": "ok (6)"
+  "Banco Central SGS": "erro: https://api.bcb.gov.br/dados/serie/bcdata.sgs.226/dados/ultimos/1?formato=json… -> HTTP Error 304: Not Modified"
  },
  "news": [
+  {
+   "title": "Cartórios de SP ampliam serviço de apoio ao crédito imobiliário em meio a juros altos",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQX25xVm5uSzJpc1hKWmJDaXYyWVp3VFpMMzZZSW9ZUmh2Nkd5SVp5YXlvWUdZOEVNeWNRRVFjOTNGVmdvMmJMUFFXaFVMVU9TTjlZZnoyOXhuWWxwSWh4d0ZXTm4xLXFPUTRPUzhJQWtSRk9oNXZQWDcwVjJJRkJjYjhZUEx1NVlMVUp4ZGpvMnFfNkFfYmFwWjhyb1NCRkE4VE5jS095VDV3X081NzFTV21GVVdVYTJFUkhYaXVuMWlxbGxaQUYteEdBWQ?oc=5",
+   "source": "BS9",
+   "date": "2027-01-01T16:34:17+00:00",
+   "summary": "",
+   "id": "3a4bd557fc6f9d",
+   "topic": "imoveis"
+  },
+  {
+   "title": "Casa própria: com alta dos juros, consórcio e leilões ganham espaço em 2027",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQa2xjQmwwWXFkd3ZHZndhVmhpdGdzQjFLR3JHTGkyNFNVX0pVUkxTNEMwMXhQNXFMTmdEdjFQT0swVnZ2NVN4eVcyQ1JFWmRiMXRwd1JHU2pGd2ZGREppVXo0Z2E3SURWc0lmRURwWlpWY25GLWVCU0hhUU1DZnMwV0lscUdmNnhCWElXSk9CQWtGU2xfVXRwbC1Ub3Vvb2JwU0RQa2d3QzFSOEpfSW1mYWRCemhvS1JpdWhxa2c5Q0RISnZha1E2UA?oc=5",
+   "source": "Movimento Econômico",
+   "date": "2027-01-01T07:46:00+00:00",
+   "summary": "",
+   "id": "d004832811c128",
+   "topic": "imoveis"
+  },
   {
    "title": "E-mail sem confirmação de leitura pode abrir caminho para busca e apreensão do carro",
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOa0h5enUwdDFsS181NXpPOUxpZGV4d1E5MUM3R242X2g1c3pXQ1hMOUVST2VpM0FpV2xZb1E2R25nbVFHUmh5a2Y0RGxPT3pFcGJqaERfbUd1YXJUN25LM1VCN29tM2FIRVp5MUlIZjRoZUI1dk1ZZFV4Z2ZSRUpGTUp3WFMwdElTd1RsN1ZzWjdjM3NwTW9uQ2NnZWZveFd2b0JyemY4aC1iSjFfS1RKeWwwVTNQU0VxV3JORzRCYVVONjdOb2Ew?oc=5",
@@ -36,15 +54,6 @@
    "date": "2026-12-30T20:07:00+00:00",
    "summary": "",
    "id": "5d4ef039566960",
-   "topic": "imoveis"
-  },
-  {
-   "title": "Cartórios do Grande ABC ampliam apoio ao crédito imobiliário em meio a juros altos",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTUpuNm5IaW9fWFIwVWMtejZTRFBKRGp6MzktOER3RXF6X1F3UlFwU0d4dGVDalotSllGZS0wM1VhaDJIUDB5TzNRdTRDV1hMMHJDSmtnLVdnWmtIdkluMzBYM0NtdlY2MkZ3WVk0YjBSdzFJM0hTTEJ4dk5sczVtN1dJLVUwMm1peGxxRlNlcVdkaTBkMll4enhCM21abjhieXdGdVRFbWRPanFZQXN4UkVGZkdBeXkxUWpDbElHRDg?oc=5",
-   "source": "Diário do Grande ABC",
-   "date": "2026-12-30T19:00:00+00:00",
-   "summary": "",
-   "id": "7ff6a718a6f985",
    "topic": "imoveis"
   },
   {
@@ -532,15 +541,6 @@
    "summary": "",
    "id": "ebc7d070700a08",
    "topic": "veiculos"
-  },
-  {
-   "title": "Casa própria em 2027: com juros altos, consórcio, parcelamento direto e leilões ganham espaço",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZ0hUenFXaEtYWExjOU02dEdTYnBKei0zY0Y2YWtyMGZxc1BxZTlxdUdvOU5lOWxITkp1Rk9tUURwTEFKakUtcjZXNkd6R1dIOFduXzJyNTg0S3NmV1BwYmcyMm9JNm44OXotVWZpVzMwV1VCeFhKcnVMTmE5aEFvWEt5UGxDdjJUQmk2YnRaX2pNS1VsM3AxY0FDZGpMMWJhaHFVd2ZEV3pBLUpjeC1zQ3NOUzZXc0pRSmQ1aTl3Vm5rbGdHTFHSAcABQVVfeXFMTmVlVUhKWDBYNTRIMFhxeDdWUDZtVGFMcEkteVFyZEg3TC1BMVp2dzZhclZjWjQ5LWh3Vkp0bnhHNXFhUWZOdDB0TDhubW1tSVBPUTFsdXdkbWhmdVpTZHZxWFFab2FfVk9YaVgxQnZqXzJRWlRhcGh6ZHI4MXRCZHhqV19admpNR280cWltWWNhLTl1eG5zRXltV2tLdEloZjJRWEhYZGwxZ04wSXpzM19QUUt1bVB0eWRGc2x2UThT?oc=5",
-   "source": "TNH1",
-   "date": "2026-12-21T18:05:14+00:00",
-   "summary": "",
-   "id": "3af4a8be225e50",
-   "topic": "imoveis"
   },
   {
    "title": "TJ/PE revoga busca e apreensão de carro por falha na entrega de e-mail",
@@ -1398,6 +1398,15 @@
    "topic": "imoveis"
   },
   {
+   "title": "Mais de cinco mil imóveis estarão disponíveis em um feirão imobiliário que começa nesta quarta-feira (9), em Salvador. A nona edição da Semana Minha Casa, Minha Vida segue até o dia 15 de dezembro, na IMOB Paralela. Os apartamentos custam entre R",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE82QW5JM1BFNDNjM1l3NkNVeDQta3BrT0Vha3JVOC1JWDJIbWp4QVVrMlBJWlh0d0ZlTVhpMVAxMVZyMEQ4dzNxTURtR0lYd0RFb2c?oc=5",
+   "source": "Instagram",
+   "date": "2026-12-08T08:00:00+00:00",
+   "summary": "",
+   "id": "bdf78eb08cf2a3",
+   "topic": "imoveis"
+  },
+  {
    "title": "Taxação de LCIs pode afetar fonte complementar de funding e encarecer crédito imobiliário, diz Abecip",
    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOTktCeGNpWUpYYUstek1aSkdUZXJtMGtJS1hmLUZuei1TXzc1c19RZkxQTE80SllmcWhJTzlwNGNCWGNGdnFEZFQ2TXFJNmFGT2VNem5ndktMU1RiWHZ5dTRJMV8yZW9kOVloMUx2TFNKcWVRQWZpUmpFTWk2MUhVaFQyeTNaZ3UxUTBMLTlpRHRGNExEUXNRRzlqT2ZBTTROdzNPVnFEUHhCMU1ZRHNsS1Bwd2tkeF8xYU42QUZjcWUyYXhETm5tSzZKTzFYOFUyemFTWk83UHcwUEpnU05Ta3VMZHFFXy0yRWfSAfgBQVVfeXFMT05pYVNsS21zSGE5VlVnYTVTSVZxLWV5WVdqNFBucjBOX0VTUEZKOHpLUUNIMVRRVnRXcGZGa0gzaXl5VlJHeV9EX18wZktzZE5aQzczOGtjUmF4Tm5zeTJPUXlsVXdwbWpKa09sUkhVWDZBT1Z6bnlSb0JSNzVDQXptR0ZQUVVFYjFhS2NRUkxZcW1OVTdISHJ0d0oydW5XZXp3LVVSQnA2LUstRVRLUGFWVzdzX21yZnQxOTdUQTlxR1FQX0QzbjRsRGpCdzNUVl9FMVZQUTM0U2VSR2w3UWZmdlhOQThNajNQZ09TM09oSTV3ZFVhMkE?oc=5",
    "source": "Valor Econômico",
@@ -1980,15 +1989,6 @@
    "date": "2026-11-27T08:35:45+00:00",
    "summary": "",
    "id": "93770fa19f3533",
-   "topic": "imoveis"
-  },
-  {
-   "title": "Itaú prepara entrada no Minha Casa, Minha Vida e amplia crédito imobiliário",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRGRXM3dWYU5JdEVXS0JNbDEyZzV3a1d6Q3I0cjRpYm56TEtxVnhacko4UWtuYWc5aEtLaTAtWFNocW52QjZ1NTl6QmxwR0paSWYtS0RGd1d5YTZRUktlNTFHZWxhZVFrVVZvaFp2YVBEZy02dXY3c3VoRndCNmk2eVZ3VElpdUpkanVnRXktMnVPYnF5Q2pZdm5WaVdNeThJSEtvTi1Ra2RRUQ?oc=5",
-   "source": "Paraíba Business",
-   "date": "2026-11-27T08:00:00+00:00",
-   "summary": "",
-   "id": "a348aa4d9f5408",
    "topic": "imoveis"
   }
  ],
@@ -3240,14 +3240,6 @@
    "unit": "% a.a.",
    "date": "30/12/2026",
    "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/telaCvsSelecionarSeries.paint?serie=4389"
-  },
-  {
-   "id": "sgs-226",
-   "label": "TR (diária)",
-   "value": "0,1705",
-   "unit": "% a.m.",
-   "date": "30/12/2026",
-   "url": "https://www3.bcb.gov.br/sgspub/consultarvalores/telaCvsSelecionarSeries.paint?serie=226"
   },
   {
    "id": "sgs-20749",
